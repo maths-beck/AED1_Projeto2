@@ -35,6 +35,10 @@ typedef struct {
     int altura;
 } METADADOS_INDICE;
 
+// Cria as pastas do caminho de um arquivo que ainda vai ser gravado
+// (ex.: "indices/ano.avl.idx" cria "indices/"). Pastas existentes são mantidas
+bool persistencia_criar_pastas(const char *caminho);
+
 // Preenche caminho, tamanho e data de modificação do arquivo de dados.
 // Retorna false se o arquivo não existir
 bool persistencia_identificar_dados(const char *caminho, METADADOS_INDICE *meta);

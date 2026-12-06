@@ -4,6 +4,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#include <errno.h>
 #include <sys/stat.h>
 
 #define MAGICO "AED1IDX"   // 7 letras + '\0' = 8 bytes
@@ -27,6 +28,26 @@ static bool confere_magico(FILE *arquivo, const char *magico) {
     memcpy(esperado, magico, strlen(magico));
     return fread(lidos, 1, TAMANHO_MAGICO, arquivo) == TAMANHO_MAGICO &&
            memcmp(lidos, esperado, TAMANHO_MAGICO) == 0;
+}
+
+bool persistencia_criar_pastas(const char *caminho) {
+    char pasta[PERSISTENCIA_MAX_NOME];
+
+    if (caminho == NULL || strlen(caminho) >= sizeof(pasta)) {
+        return false;
+    }
+    strcpy(pasta, caminho);
+    // cria cada pasta do caminho, da mais externa para a mais interna
+    // (a partir do segundo caractere, para não tratar a raiz "/" como pasta)
+    for (char *barra = strchr(pasta + 1, '/'); barra != NULL; barra = strchr(barra + 1, '/')) {
+        *barra = '\0';
+        if (mkdir(pasta, 0755) != 0 && errno != EEXIST) {
+            fprintf(stderr, "erro: nao foi possivel criar a pasta '%s'\n", pasta);
+            return false;
+        }
+        *barra = '/';
+    }
+    return true;
 }
 
 bool persistencia_identificar_dados(const char *caminho, METADADOS_INDICE *meta) {
@@ -73,6 +94,9 @@ bool persistencia_salvar(const char *caminho, METADADOS_INDICE *meta, const Indi
     meta->quantidade_chaves = indice_quantidade_chaves(indice);
     meta->altura = indice_altura(indice);
 
+    if (!persistencia_criar_pastas(caminho)) {
+        return false;
+    }
     arquivo = fopen(caminho, "wb");
     if (arquivo == NULL) {
         fprintf(stderr, "erro: nao foi possivel criar o indice '%s'\n", caminho);

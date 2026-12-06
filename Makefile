@@ -11,7 +11,8 @@ INCLUDES = $(addprefix -I, $(PASTAS))
 TARGET = trabalho
 
 # Todos os arquivos objeto
-OBJS = src/main.o src/cli.o src/consulta.o \
+# (o P4 acrescenta aqui o módulo de consultas, ex.: src/consulta.o)
+OBJS = src/main.o src/cli.o \
        src/leitura/item.o src/leitura/reader.o src/leitura/reader_nasa.o src/leitura/reader_imoveis.o \
        src/arvores/abb.o src/arvores/avl.o src/arvores/rubro_negra.o \
        src/indice/indice.o src/indice/chave.o src/indice/offsets.o \
