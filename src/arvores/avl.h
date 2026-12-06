@@ -30,4 +30,12 @@ METRICAS avl_metricas(const AVL *avl);
 // Confere a ordenação, as alturas guardadas e os fatores de balanceamento (depuração)
 bool avl_verificar(const AVL *avl);
 
+/* Persistência: os nós são gravados em pré-ordem, cada um com um byte de
+   flags (tem filho esquerdo / direito), a altura, a chave e os offsets.
+   Ler na mesma ordem reconstrói exatamente a mesma árvore, sem reinserir. */
+bool avl_salvar(const AVL *avl, FILE *arquivo);
+
+// Lê os 'quantidade_chaves' nós gravados por avl_salvar. NULL em caso de erro
+AVL *avl_carregar(FILE *arquivo, TipoColuna tipo, long quantidade_chaves);
+
 #endif

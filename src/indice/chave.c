@@ -1,4 +1,5 @@
 #include "chave.h"
+#include "binario.h"
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -123,6 +124,39 @@ void chave_liberar(CHAVE *chave) {
         free((char *)chave->valor.texto);
         chave->valor.texto = NULL;
     }
+}
+
+bool chave_salvar(FILE *arquivo, const CHAVE *chave) {
+    switch (chave->tipo) {
+        case COLUNA_INT: return bin_escreve_int64(arquivo, chave->valor.inteiro);
+        case COLUNA_REAL: return bin_escreve_double(arquivo, chave->valor.real);
+        case COLUNA_BOOL: return bin_escreve_byte(arquivo, chave->valor.booleano ? 1 : 0);
+        case COLUNA_TEXTO: return bin_escreve_texto(arquivo, chave->valor.texto);
+    }
+    return false;
+}
+
+bool chave_carregar(FILE *arquivo, TipoColuna tipo, CHAVE *chave) {
+    int64_t inteiro;
+    uint8_t byte;
+
+    chave->tipo = tipo;
+    switch (tipo) {
+        case COLUNA_INT:
+            if (!bin_le_int64(arquivo, &inteiro)) return false;
+            chave->valor.inteiro = inteiro;
+            return true;
+        case COLUNA_REAL:
+            return bin_le_double(arquivo, &chave->valor.real);
+        case COLUNA_BOOL:
+            if (!bin_le_byte(arquivo, &byte) || byte > 1) return false;
+            chave->valor.booleano = byte == 1;
+            return true;
+        case COLUNA_TEXTO:
+            chave->valor.texto = bin_le_texto(arquivo);
+            return chave->valor.texto != NULL;
+    }
+    return false;
 }
 
 void chave_imprimir(const CHAVE *chave) {

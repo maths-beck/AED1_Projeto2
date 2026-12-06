@@ -33,4 +33,12 @@ METRICAS rubro_negra_metricas(const RUBRO_NEGRA *arvore);
 // Confere a ordenação e as três regras da LLRB, com raiz preta (depuração)
 bool rubro_negra_verificar(const RUBRO_NEGRA *arvore);
 
+/* Persistência: os nós são gravados em pré-ordem, cada um com um byte de
+   flags (tem filho esquerdo / direito), a cor, a chave e os offsets.
+   Ler na mesma ordem reconstrói exatamente a mesma árvore, sem reinserir. */
+bool rubro_negra_salvar(const RUBRO_NEGRA *arvore, FILE *arquivo);
+
+// Lê os 'quantidade_chaves' nós gravados por rubro_negra_salvar. NULL em caso de erro
+RUBRO_NEGRA *rubro_negra_carregar(FILE *arquivo, TipoColuna tipo, long quantidade_chaves);
+
 #endif

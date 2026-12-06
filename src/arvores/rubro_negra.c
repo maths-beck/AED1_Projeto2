@@ -1,5 +1,10 @@
 #include "rubro_negra.h"
+#include "binario.h"
 #include <stdlib.h>
+
+// Flags gravadas antes de cada nó no arquivo de índice
+#define TEM_ESQ 1
+#define TEM_DIR 2
 
 /* A cor fica no nó e representa a ligação que chega do pai a ele
    (vermelho(h->esq) = a ligação de h ao filho esquerdo é vermelha).
@@ -266,4 +271,91 @@ bool rubro_negra_verificar(const RUBRO_NEGRA *arvore) {
     }
     return verificar_no(arvore->raiz, NULL, NULL, &contados) >= 0 &&
            contados == arvore->quantidade_chaves;
+}
+
+static bool salvar_no(const NO *h, FILE *arquivo) {
+    uint8_t flags;
+
+    if (h == NULL) {
+        return true;
+    }
+    flags = (h->esq != NULL ? TEM_ESQ : 0) | (h->dir != NULL ? TEM_DIR : 0);
+    return bin_escreve_byte(arquivo, flags) &&
+           bin_escreve_byte(arquivo, h->cor == VERMELHO ? 1 : 0) &&
+           chave_salvar(arquivo, &h->chave) &&
+           offsets_salvar(arquivo, &h->offsets) &&
+           salvar_no(h->esq, arquivo) &&
+           salvar_no(h->dir, arquivo);
+}
+
+bool rubro_negra_salvar(const RUBRO_NEGRA *arvore, FILE *arquivo) {
+    if (arvore == NULL || arquivo == NULL) {
+        return false;
+    }
+    return salvar_no(arvore->raiz, arquivo);
+}
+
+/* Lê um nó e, conforme as flags, as subárvores esquerda e direita (mesma
+   ordem da gravação). 'restantes' conta os nós que o cabeçalho ainda
+   permite ler. Em caso de erro, o que já foi lido continua ligado ao nó
+   devolvido, para ser liberado por quem chamou. */
+static NO *carregar_no(FILE *arquivo, TipoColuna tipo, long *restantes, bool *erro) {
+    NO *h;
+    uint8_t flags, cor;
+
+    if (*restantes == 0 || !bin_le_byte(arquivo, &flags) || flags > (TEM_ESQ | TEM_DIR) ||
+        !bin_le_byte(arquivo, &cor) || cor > 1) {
+        *erro = true;
+        return NULL;
+    }
+    h = malloc(sizeof(NO));
+    if (h == NULL) {
+        *erro = true;
+        return NULL;
+    }
+    offsets_iniciar(&h->offsets);
+    h->esq = NULL;
+    h->dir = NULL;
+    if (!chave_carregar(arquivo, tipo, &h->chave)) {
+        free(h);
+        *erro = true;
+        return NULL;
+    }
+    if (!offsets_carregar(arquivo, &h->offsets)) {
+        chave_liberar(&h->chave);
+        free(h);
+        *erro = true;
+        return NULL;
+    }
+    h->cor = cor == 1 ? VERMELHO : PRETO;
+    (*restantes)--;
+
+    if (flags & TEM_ESQ) {
+        h->esq = carregar_no(arquivo, tipo, restantes, erro);
+    }
+    if (!*erro && (flags & TEM_DIR)) {
+        h->dir = carregar_no(arquivo, tipo, restantes, erro);
+    }
+    return h;
+}
+
+RUBRO_NEGRA *rubro_negra_carregar(FILE *arquivo, TipoColuna tipo, long quantidade_chaves) {
+    RUBRO_NEGRA *arvore;
+    long restantes = quantidade_chaves;
+    bool erro = false;
+
+    if (arquivo == NULL || quantidade_chaves < 0) {
+        return NULL;
+    }
+    arvore = rubro_negra_criar();
+    if (arvore == NULL || quantidade_chaves == 0) {
+        return arvore;
+    }
+    arvore->raiz = carregar_no(arquivo, tipo, &restantes, &erro);
+    arvore->quantidade_chaves = quantidade_chaves - restantes;
+    if (erro || restantes != 0) {
+        rubro_negra_apagar(&arvore);
+        return NULL;
+    }
+    return arvore;
 }

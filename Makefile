@@ -4,7 +4,7 @@ CC = gcc
 CFLAGS = -Wall -Wextra -pedantic -g -O2 -D_FILE_OFFSET_BITS=64 $(INCLUDES)
 
 # Pastas do código-fonte: com -I, os #include usam só o nome do arquivo
-PASTAS = src src/leitura src/arvores src/indice
+PASTAS = src src/leitura src/arvores src/indice src/persistencia
 INCLUDES = $(addprefix -I, $(PASTAS))
 
 # Executável final
@@ -14,7 +14,8 @@ TARGET = trabalho
 OBJS = src/main.o src/cli.o src/consulta.o \
        src/leitura/item.o src/leitura/reader.o src/leitura/reader_nasa.o src/leitura/reader_imoveis.o \
        src/arvores/abb.o src/arvores/avl.o src/arvores/rubro_negra.o \
-       src/indice/indice.o src/indice/chave.o src/indice/offsets.o
+       src/indice/indice.o src/indice/chave.o src/indice/offsets.o \
+       src/persistencia/persistencia.o src/persistencia/binario.o
 
 # Todos os headers: se qualquer .h mudar, os .o são recompilados
 HEADERS = $(foreach pasta, $(PASTAS), $(wildcard $(pasta)/*.h))

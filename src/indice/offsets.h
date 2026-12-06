@@ -2,6 +2,7 @@
 #define OFFSETS_H
 
 #include <stdbool.h>
+#include <stdio.h>
 #include <sys/types.h>
 
 /* Coleção de offsets (posições em bytes dos registros no arquivo de dados).
@@ -20,5 +21,11 @@ void offsets_iniciar(OFFSETS *offsets);
 bool offsets_adicionar(OFFSETS *offsets, off_t offset);
 
 void offsets_liberar(OFFSETS *offsets);
+
+// Grava a quantidade (int64) seguida dos offsets (int64 cada)
+bool offsets_salvar(FILE *arquivo, const OFFSETS *offsets);
+
+// Lê uma coleção gravada por offsets_salvar (aloca o tamanho exato)
+bool offsets_carregar(FILE *arquivo, OFFSETS *offsets);
 
 #endif

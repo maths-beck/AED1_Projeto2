@@ -1,5 +1,10 @@
 #include "avl.h"
+#include "binario.h"
 #include <stdlib.h>
+
+// Flags gravadas antes de cada nó no arquivo de índice
+#define TEM_ESQ 1
+#define TEM_DIR 2
 
 typedef struct no_ NO;
 
@@ -273,4 +278,91 @@ bool avl_verificar(const AVL *avl) {
 
     return verificar_no(avl->raiz, NULL, NULL, &contados) >= 0 &&
            contados == avl->quantidade_chaves;
+}
+
+static bool salvar_no(const NO *raiz, FILE *arquivo) {
+    uint8_t flags;
+
+    if (raiz == NULL)
+        return true;
+
+    flags = (raiz->esq != NULL ? TEM_ESQ : 0) | (raiz->dir != NULL ? TEM_DIR : 0);
+    return bin_escreve_byte(arquivo, flags) &&
+           bin_escreve_int32(arquivo, raiz->altura) &&
+           chave_salvar(arquivo, &raiz->chave) &&
+           offsets_salvar(arquivo, &raiz->offsets) &&
+           salvar_no(raiz->esq, arquivo) &&
+           salvar_no(raiz->dir, arquivo);
+}
+
+bool avl_salvar(const AVL *avl, FILE *arquivo) {
+    if (avl == NULL || arquivo == NULL)
+        return false;
+
+    return salvar_no(avl->raiz, arquivo);
+}
+
+/* Lê um nó e, conforme as flags, as subárvores esquerda e direita (mesma
+   ordem da gravação). 'restantes' conta os nós que o cabeçalho ainda
+   permite ler. Em caso de erro, o que já foi lido continua ligado ao nó
+   devolvido, para ser liberado por quem chamou. */
+static NO *carregar_no(FILE *arquivo, TipoColuna tipo, long *restantes, bool *erro) {
+    NO *no;
+    uint8_t flags;
+    int32_t altura;
+
+    if (*restantes == 0 || !bin_le_byte(arquivo, &flags) || flags > (TEM_ESQ | TEM_DIR) ||
+        !bin_le_int32(arquivo, &altura) || altura < 1) {
+        *erro = true;
+        return NULL;
+    }
+    no = (NO *) malloc(sizeof(NO));
+    if (no == NULL) {
+        *erro = true;
+        return NULL;
+    }
+    offsets_iniciar(&no->offsets);
+    no->esq = NULL;
+    no->dir = NULL;
+    if (!chave_carregar(arquivo, tipo, &no->chave)) {
+        free(no);
+        *erro = true;
+        return NULL;
+    }
+    if (!offsets_carregar(arquivo, &no->offsets)) {
+        chave_liberar(&no->chave);
+        free(no);
+        *erro = true;
+        return NULL;
+    }
+    no->altura = altura;
+    (*restantes)--;
+
+    if (flags & TEM_ESQ)
+        no->esq = carregar_no(arquivo, tipo, restantes, erro);
+    if (!*erro && (flags & TEM_DIR))
+        no->dir = carregar_no(arquivo, tipo, restantes, erro);
+
+    return no;
+}
+
+AVL *avl_carregar(FILE *arquivo, TipoColuna tipo, long quantidade_chaves) {
+    AVL *avl;
+    long restantes = quantidade_chaves;
+    bool erro = false;
+
+    if (arquivo == NULL || quantidade_chaves < 0)
+        return NULL;
+
+    avl = avl_criar();
+    if (avl == NULL || quantidade_chaves == 0)
+        return avl;
+
+    avl->raiz = carregar_no(arquivo, tipo, &restantes, &erro);
+    avl->quantidade_chaves = quantidade_chaves - restantes;
+    if (erro || restantes != 0) {
+        avl_apagar(&avl);
+        return NULL;
+    }
+    return avl;
 }

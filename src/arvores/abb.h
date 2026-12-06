@@ -30,4 +30,12 @@ METRICAS abb_metricas(const ABB *abb);
 // Confere a ordenação e a altura guardada (depuração)
 bool abb_verificar(const ABB *abb);
 
+/* Persistência: os nós são gravados em pré-ordem, cada um com um byte de
+   flags (tem filho esquerdo / direito), a chave e os offsets. Ler na mesma
+   ordem reconstrói exatamente a mesma árvore, sem reinserir. */
+bool abb_salvar(const ABB *abb, FILE *arquivo);
+
+// Lê os 'quantidade_chaves' nós gravados por abb_salvar. NULL em caso de erro
+ABB *abb_carregar(FILE *arquivo, TipoColuna tipo, long quantidade_chaves);
+
 #endif
