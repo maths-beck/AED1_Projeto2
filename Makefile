@@ -1,17 +1,23 @@
 # Compilador e Flags obrigatórias
 # _FILE_OFFSET_BITS=64: off_t de 64 bits em fseeko/ftello (offsets acima de 2 GB)
 CC = gcc
-CFLAGS = -Wall -Wextra -pedantic -g -O2 -D_FILE_OFFSET_BITS=64
+CFLAGS = -Wall -Wextra -pedantic -g -O2 -D_FILE_OFFSET_BITS=64 $(INCLUDES)
+
+# Pastas do código-fonte: com -I, os #include usam só o nome do arquivo
+PASTAS = src src/leitura src/arvores src/indice
+INCLUDES = $(addprefix -I, $(PASTAS))
 
 # Executável final
 TARGET = trabalho
 
 # Todos os arquivos objeto
-OBJS = cli.o item.o reader.o reader_nasa.o reader_imoveis.o \
-       chave.o offsets.o abb.o avl.o rubro_negra.o indice.o consulta.o main.o
+OBJS = src/main.o src/cli.o src/consulta.o \
+       src/leitura/item.o src/leitura/reader.o src/leitura/reader_nasa.o src/leitura/reader_imoveis.o \
+       src/arvores/abb.o src/arvores/avl.o src/arvores/rubro_negra.o \
+       src/indice/indice.o src/indice/chave.o src/indice/offsets.o
 
 # Todos os headers: se qualquer .h mudar, os .o são recompilados
-HEADERS = $(wildcard *.h)
+HEADERS = $(foreach pasta, $(PASTAS), $(wildcard $(pasta)/*.h))
 
 # Regra principal
 all: $(TARGET)
