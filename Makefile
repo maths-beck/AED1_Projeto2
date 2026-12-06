@@ -8,7 +8,7 @@ TARGET = trabalho
 
 # Todos os arquivos objeto
 OBJS = cli.o item.o reader.o reader_nasa.o reader_imoveis.o \
-       abb.o avl.o rubro_negra.o indice.o consulta.o main.o
+       chave.o offsets.o abb.o avl.o rubro_negra.o indice.o consulta.o main.o
 
 # Todos os headers: se qualquer .h mudar, os .o são recompilados
 HEADERS = $(wildcard *.h)
