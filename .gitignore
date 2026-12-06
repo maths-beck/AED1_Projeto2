@@ -1,0 +1,6 @@
+# Compilados
+*.o
+trabalho
+
+# Índices gerados (podem ser reconstruídos a partir de dados/)
+indices/
