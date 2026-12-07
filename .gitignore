@@ -4,3 +4,8 @@ trabalho
 
 # Índices gerados (podem ser reconstruídos a partir de dados/)
 indices/
+
+# Saídas de busca e dos experimentos (podem ser regeneradas)
+resultados/
+experimentos/indices/
+experimentos/resultados/
