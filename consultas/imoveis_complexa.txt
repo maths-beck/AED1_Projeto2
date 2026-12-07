@@ -1,0 +1,3 @@
+KEY|uf|RJ
+KEY|municipio|Rio de Janeiro
+KEY|municipio|Recife

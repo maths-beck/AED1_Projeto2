@@ -7,6 +7,7 @@
 #include "reader.h"
 #include "indice.h"
 #include "persistencia.h"
+#include "consulta.h"
 
 // Nomes aceitos em --tree (também impressos em TREE=)
 static const struct { const char *nome; TipoArvore tipo; } ARVORES[] = {
@@ -159,9 +160,7 @@ fim:
    executar as consultas de args->query_path e gravar os registros em
    args->output_path. */
 static bool executa_busca(const ARGS *args) {
-    (void)args;
-    fprintf(stderr, "Erro: --mode search ainda nao implementado.\n");
-    return false;
+    return consulta_executar(args);
 }
 
 int main(int argc, char *argv[]) {
