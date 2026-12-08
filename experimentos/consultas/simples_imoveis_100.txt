@@ -1,0 +1,100 @@
+KEY|municipio|NAO_EXISTE_311888
+KEY|municipio|Rio Bonito
+KEY|municipio|Massaranduba
+KEY|municipio|Barra do Choca
+KEY|municipio|NAO_EXISTE_311888
+KEY|municipio|Aguiarnopolis
+KEY|municipio|Santopolis do Aguapei
+KEY|municipio|Praia Norte
+KEY|municipio|Goiatuba
+KEY|municipio|Santa Monica
+KEY|municipio|Casimiro de Abreu
+KEY|municipio|Lucianopolis
+KEY|municipio|Itarema
+KEY|municipio|Campina Grande
+KEY|municipio|Piritiba
+KEY|municipio|Florania
+KEY|municipio|Serra Caiada
+KEY|municipio|NAO_EXISTE_749901
+KEY|municipio|Pedra
+KEY|municipio|Piritiba
+KEY|municipio|Biguacu
+KEY|municipio|Casimiro de Abreu
+KEY|municipio|Antonio Almeida
+KEY|municipio|Alto Taquari
+KEY|municipio|NAO_EXISTE_232809
+KEY|municipio|Propria
+KEY|municipio|Encruzilhada do Sul
+KEY|municipio|Querencia do Norte
+KEY|municipio|Nossa Senhora das Dores
+KEY|municipio|Trairao
+KEY|municipio|Uniao
+KEY|municipio|Querencia do Norte
+KEY|municipio|Guanhaes
+KEY|municipio|Sao Goncalo
+KEY|municipio|NAO_EXISTE_397919
+KEY|municipio|NAO_EXISTE_66790
+KEY|municipio|Uniao
+KEY|municipio|NAO_EXISTE_222705
+KEY|municipio|Monsenhor Gil
+KEY|municipio|Santa Fe do Araguaia
+KEY|municipio|Rosana
+KEY|municipio|Muribeca
+KEY|municipio|Sao Joao do Araguaia
+KEY|municipio|Grajau
+KEY|municipio|Rubiataba
+KEY|municipio|Santa Rita do Pardo
+KEY|municipio|Monte Carlo
+KEY|municipio|Buri
+KEY|municipio|Corumbaiba
+KEY|municipio|Lagoa do Sitio
+KEY|municipio|Mozarlandia
+KEY|municipio|Lajes
+KEY|municipio|Talisma
+KEY|municipio|Delfinopolis
+KEY|municipio|Guamiranga
+KEY|municipio|Porto do Mangue
+KEY|municipio|Pereiro
+KEY|municipio|Currais Novos
+KEY|municipio|Santa Monica
+KEY|municipio|NAO_EXISTE_219103
+KEY|municipio|Teofilo Otoni
+KEY|municipio|Rio Maria
+KEY|municipio|Romelandia
+KEY|municipio|Leopoldo de Bulhoes
+KEY|municipio|Uberaba
+KEY|municipio|Caetite
+KEY|municipio|NAO_EXISTE_534714
+KEY|municipio|Juruti
+KEY|municipio|Nova Ipixuna
+KEY|municipio|Querencia do Norte
+KEY|municipio|Sume
+KEY|municipio|Pacatuba
+KEY|municipio|Itaja
+KEY|municipio|Canudos
+KEY|municipio|Avare
+KEY|municipio|Novo Horizonte do Norte
+KEY|municipio|Caete
+KEY|municipio|Murici
+KEY|municipio|Guapiara
+KEY|municipio|Lontra
+KEY|municipio|Petrolandia
+KEY|municipio|Taquarituba
+KEY|municipio|NAO_EXISTE_786975
+KEY|municipio|Sao Miguel do Iguacu
+KEY|municipio|Porto Feliz
+KEY|municipio|Ubaitaba
+KEY|municipio|Canudos
+KEY|municipio|Sao Domingos do Araguaia
+KEY|municipio|Andarai
+KEY|municipio|Sao Joao da Varjota
+KEY|municipio|Gandu
+KEY|municipio|Patrocinio do Muriae
+KEY|municipio|Solonopole
+KEY|municipio|Umuarama
+KEY|municipio|Ipiranga do Piaui
+KEY|municipio|Canavieiras
+KEY|municipio|Pedro II
+KEY|municipio|Pedregulho
+KEY|municipio|Arneiroz
+KEY|municipio|Areal

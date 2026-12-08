@@ -1,0 +1,10 @@
+KEY|municipio|Ilheus
+KEY|municipio|Coxixola
+KEY|municipio|Conselheiro Mairinck
+KEY|municipio|Sao Jose de Mipibu
+KEY|municipio|NAO_EXISTE_579930
+KEY|municipio|Bom Retiro
+KEY|municipio|Palmas
+KEY|municipio|Engenheiro Paulo de Frontin
+KEY|municipio|Claudio
+KEY|municipio|Gaspar

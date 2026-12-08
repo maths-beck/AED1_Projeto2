@@ -1,0 +1,10 @@
+KEY|rip_imovel|0405010093601
+KEY|rip_imovel|2785010803160
+KEY|rip_imovel|8105010498177
+KEY|rip_imovel|8815010144431
+KEY|rip_imovel|8935000140019
+KEY|rip_imovel|0003010002809
+KEY|rip_imovel|2531015321099
+KEY|municipio|Guararapes
+KEY|rip_imovel|5851010515588
+KEY|rip_imovel|0427010425001

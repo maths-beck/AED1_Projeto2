@@ -1,5 +1,5 @@
 
-# Exemplos de execução: uma indexação, uma busca simples e uma complexa por dataset.
+# Exemplos de execução: uma indexação, uma busca simples e uma complexa para cada dataset.
 set -e
 make
 

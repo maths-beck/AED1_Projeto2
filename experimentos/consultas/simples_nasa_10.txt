@@ -1,0 +1,10 @@
+KEY|asteroid_designation|2015 JN1
+KEY|asteroid_designation|NAO_EXISTE_491491
+KEY|asteroid_designation|2025 RN3
+KEY|asteroid_designation|NAO_EXISTE_550953
+KEY|asteroid_designation|2024 YD6
+KEY|asteroid_designation|2021 GT9
+KEY|asteroid_designation|2025 ME2
+KEY|asteroid_designation|2003 EG16
+KEY|asteroid_designation|2021 GT9
+KEY|asteroid_designation|2020 HF
