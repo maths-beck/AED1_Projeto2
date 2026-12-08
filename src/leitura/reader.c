@@ -122,7 +122,7 @@ static int conta_aspas(const char *texto) {
 
 // Mostra o erro, libera o que já foi aberto e retorna NULL
 static READER *falha_ao_abrir(READER *reader, const char *mensagem, const char *detalhe) {
-    fprintf(stderr, "erro: %s '%s'\n", mensagem, detalhe);
+    fprintf(stderr, "Erro: %s '%s'\n", mensagem, detalhe);
     reader_fechar(&reader);
     return NULL;
 }
@@ -186,7 +186,7 @@ static void avisa_linha_invalida(READER *reader, const char *motivo) {
     fprintf(stderr, "aviso: linha %ld ignorada (%s)\n", reader->numero_linha, motivo);
 }
 
-/* Um campo entre aspas pode conter quebras de linha (ex.: Observações).
+/* Um campo entre aspas pode conter quebras de linha.
    Enquanto houver aspas abertas, junta as linhas físicas seguintes em
    reader->linha, mantendo o fim de linha original, para a saída ficar idêntica.
    Retorna 1 se o registro fechou, 0 se o arquivo acabou com aspas abertas e
@@ -280,7 +280,7 @@ ITEM *reader_proximo(READER *reader) {
             free(copia);
             reader->leitor->ops->apagar(dados);
             reader->erro = true;
-            fprintf(stderr, "erro: memoria insuficiente\n");
+            fprintf(stderr, "Erro: memoria insuficiente\n");
             return NULL;
         }
         return item;

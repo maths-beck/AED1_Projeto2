@@ -13,6 +13,8 @@ typedef struct {
     METADADOS_INDICE meta;
 } INDICE_ABERTO;
 
+// Instante atual em ms (relógio monotônico, resolução de nanossegundos).
+// Os tempos são impressos com 6 casas: uma busca em árvore leva cerca de 1 µs
 static double agora_ms(void) {
     struct timespec t;
     clock_gettime(CLOCK_MONOTONIC, &t);
@@ -24,7 +26,7 @@ static int compara_offsets(const void *a, const void *b) {
     return (x > y) - (x < y);
 }
 
-// vetor já ordenado;
+// Remove os valores repetidos de um vetor ordenado. Retorna quantos sobraram
 static long remove_repetidos(off_t *v, long n) {
     long unicos = 0;
     for (long i = 0; i < n; i++) {
@@ -36,7 +38,7 @@ static long remove_repetidos(off_t *v, long n) {
 }
 
 static INDICE_ABERTO *procura_indice(INDICE_ABERTO *abertos, int n, const char *coluna) {
-    for (int i = 0; i < n; i++) { 
+    for (int i = 0; i < n; i++) {
         if (strcmp(abertos[i].meta.coluna, coluna) == 0) {
             return &abertos[i];
         }
@@ -44,8 +46,11 @@ static INDICE_ABERTO *procura_indice(INDICE_ABERTO *abertos, int n, const char *
     return NULL;
 }
 
+/* Separa uma linha "KEY|coluna|valor". Os leitores descartam os espaços nas
+   pontas dos campos do CSV, então o valor da consulta é tratado do mesmo jeito
+   (ex.: "       (2020 AY1)" em asteroid_fullname vira "(2020 AY1)") */
 static bool separa_consulta(char *linha, char **coluna, char **valor) {
-    char *barra;
+    char *barra, *fim;
     linha[strcspn(linha, "\r\n")] = '\0';
     if (strncmp(linha, "KEY|", 4) != 0) {
         return false;
@@ -57,6 +62,13 @@ static bool separa_consulta(char *linha, char **coluna, char **valor) {
     }
     *barra = '\0';
     *valor = barra + 1;
+    while (**valor == ' ') {
+        (*valor)++;
+    }
+    fim = *valor + strlen(*valor);
+    while (fim > *valor && fim[-1] == ' ') {
+        *--fim = '\0';
+    }
     return true;
 }
 
@@ -76,13 +88,13 @@ bool consulta_executar(const ARGS *args) {
     inicio = agora_ms();
     offsets_iniciar(&encontrados);
 
-    // O reader -> cabeçalho. registros ->  offset
+    // O reader fornece o cabeçalho da saída e lê os registros pelo offset
     reader = reader_abrir(args->reader, args->input_path);
     if (reader == NULL) {
         goto fim;
     }
 
-    // Validar os índices 
+    // Carrega e valida os índices
     abertos = calloc(args->index_count, sizeof(INDICE_ABERTO));
     if (abertos == NULL) {
         fprintf(stderr, "Erro: memoria insuficiente.\n");
@@ -104,7 +116,7 @@ bool consulta_executar(const ARGS *args) {
     }
     load_ms = agora_ms() - t0;
 
-    // Executar as consultas - linha a linha
+    // Consultas, uma linha por vez
     consultas = fopen(args->query_path, "r");
     if (consultas == NULL) {
         fprintf(stderr, "Erro: nao foi possivel abrir '%s'.\n", args->query_path);
@@ -157,7 +169,7 @@ bool consulta_executar(const ARGS *args) {
         goto fim;
     }
 
-    // União
+    // União: ordena os offsets e remove os repetidos
     matched = encontrados.quantidade;
     t0 = agora_ms();
     if (matched > 0) {
@@ -166,7 +178,7 @@ bool consulta_executar(const ARGS *args) {
     unicos = remove_repetidos(encontrados.valores, matched);
     dedup_ms += agora_ms() - t0;
 
-    // Leitura pelo offset
+    // Saída: cabeçalho e depois cada registro, lido pelo offset
     t0 = agora_ms();
     if (!persistencia_criar_pastas(args->output_path) ||
         (saida = fopen(args->output_path, "w")) == NULL) {
@@ -200,7 +212,7 @@ bool consulta_executar(const ARGS *args) {
     saida = NULL;
     write_ms += agora_ms() - t0;
 
-    // MÉTRICAS
+    // Métricas
     for (int i = 0; i < args->index_count; i++) {
         comparacoes += indice_metricas(abertos[i].indice).comparacoes_busca;
     }
@@ -210,12 +222,12 @@ bool consulta_executar(const ARGS *args) {
     printf("SEARCH_COMPARISONS=%lld\n", comparacoes);
     printf("MATCHED_OFFSETS=%ld\n", matched);   // com repetições
     printf("OUTPUT_RECORDS=%ld\n", escritos);   // únicos
-    printf("LOAD_INDEX_MS=%.3f\n", load_ms);
-    printf("SEARCH_MS=%.3f\n", search_ms);
-    printf("DEDUP_MS=%.3f\n", dedup_ms);
-    printf("FETCH_MS=%.3f\n", fetch_ms);
-    printf("WRITE_MS=%.3f\n", write_ms);
-    printf("TOTAL_MS=%.3f\n", agora_ms() - inicio);
+    printf("LOAD_INDEX_MS=%.6f\n", load_ms);
+    printf("SEARCH_MS=%.6f\n", search_ms);
+    printf("DEDUP_MS=%.6f\n", dedup_ms);
+    printf("FETCH_MS=%.6f\n", fetch_ms);
+    printf("WRITE_MS=%.6f\n", write_ms);
+    printf("TOTAL_MS=%.6f\n", agora_ms() - inicio);
     sucesso = true;
 
 fim:

@@ -1,1000 +1,1000 @@
-KEY|asteroid_designation|2022 YJ5
-KEY|asteroid_designation|2007 DT103
+KEY|asteroid_designation|2007 YJ1
+KEY|year|2050
+KEY|asteroid_designation|2020 GC1
+KEY|asteroid_designation|2016 DL1
+KEY|asteroid_designation|2018 CB
+KEY|asteroid_designation|2022 DZ1
+KEY|asteroid_designation|2018 LY5
+KEY|asteroid_designation|2017 CQ
+KEY|year|2023
+KEY|asteroid_designation|NAO_EXISTE_624863
+KEY|asteroid_designation|2017 VD2
+KEY|year|2098
+KEY|asteroid_designation|2023 RC
+KEY|asteroid_designation|2024 YK1
+KEY|asteroid_designation|NAO_EXISTE_725178
+KEY|asteroid_designation|2021 TN9
+KEY|asteroid_designation|2024 QG3
+KEY|asteroid_designation|2018 XF
+KEY|asteroid_designation|NAO_EXISTE_80473
+KEY|asteroid_designation|152754
+KEY|asteroid_designation|2022 DL2
 KEY|asteroid_designation|NAO_EXISTE_709131
-KEY|asteroid_designation|2024 PX
-KEY|asteroid_designation|2019 BV1
-KEY|asteroid_designation|2016 XH2
-KEY|asteroid_designation|2010 FF10
-KEY|asteroid_designation|2020 DM3
-KEY|asteroid_designation|2015 XP54
-KEY|asteroid_designation|2024 AW3
-KEY|asteroid_designation|2018 WK
-KEY|year|2026
-KEY|asteroid_designation|2018 GE
-KEY|asteroid_designation|2025 JA2
-KEY|year|2021
-KEY|year|2057
-KEY|asteroid_designation|2025 DD5
-KEY|asteroid_designation|2023 HK
-KEY|asteroid_designation|2020 BG6
-KEY|asteroid_designation|2022 QR7
-KEY|year|2087
-KEY|asteroid_designation|2016 EU155
-KEY|year|2025
-KEY|asteroid_designation|2017 VG15
-KEY|asteroid_designation|2023 LO
-KEY|asteroid_designation|2018 CP2
-KEY|asteroid_designation|2020 VW
-KEY|asteroid_designation|2022 AV4
-KEY|asteroid_designation|2022 FV2
-KEY|asteroid_designation|2018 LN
-KEY|asteroid_designation|2015 TX24
-KEY|asteroid_designation|2019 OX3
-KEY|asteroid_designation|2020 DV3
-KEY|asteroid_designation|2022 VA3
-KEY|asteroid_designation|NAO_EXISTE_950232
-KEY|asteroid_designation|2016 VS5
-KEY|asteroid_designation|2018 FR3
-KEY|year|2075
-KEY|asteroid_designation|2023 GF3
-KEY|asteroid_designation|483508
-KEY|asteroid_designation|2006 TL
-KEY|asteroid_designation|494658
-KEY|asteroid_designation|2020 KH5
-KEY|asteroid_designation|2024 XP15
-KEY|asteroid_designation|2023 EN2
-KEY|asteroid_designation|2025 FP5
-KEY|asteroid_designation|2020 PY3
-KEY|asteroid_designation|2024 YP9
-KEY|asteroid_designation|2023 EN2
-KEY|asteroid_designation|2023 HY5
-KEY|year|2038
-KEY|asteroid_designation|2013 OW2
-KEY|asteroid_designation|2021 TS9
-KEY|asteroid_designation|2021 RP2
-KEY|asteroid_designation|2022 SK28
-KEY|asteroid_designation|2022 WS4
-KEY|year|2096
-KEY|asteroid_designation|2022 AM
-KEY|asteroid_designation|2019 FM2
-KEY|asteroid_designation|2025 OV28
-KEY|asteroid_designation|2020 MS1
-KEY|year|2100
-KEY|year|2061
-KEY|asteroid_designation|2023 VT4
-KEY|asteroid_designation|NAO_EXISTE_753955
-KEY|asteroid_designation|2024 RZ15
-KEY|asteroid_designation|85713
-KEY|asteroid_designation|2018 LL5
-KEY|asteroid_designation|2009 BD
-KEY|asteroid_designation|154658
-KEY|asteroid_designation|2022 GA2
-KEY|asteroid_designation|2019 JJ3
-KEY|asteroid_designation|2022 GL3
-KEY|asteroid_designation|2010 TX168
-KEY|year|2069
-KEY|asteroid_designation|2024 US2
-KEY|asteroid_designation|2024 PT5
-KEY|asteroid_designation|2025 SG22
-KEY|asteroid_designation|2021 QB3
-KEY|year|2065
-KEY|asteroid_designation|2011 BF59
-KEY|year|2087
-KEY|year|2071
-KEY|asteroid_designation|2025 DP22
-KEY|asteroid_designation|2022 LN
-KEY|year|208255100
-KEY|asteroid_designation|510055
-KEY|asteroid_designation|2020 WS1
-KEY|asteroid_designation|2022 GJ3
-KEY|asteroid_designation|2023 BO7
-KEY|asteroid_designation|2020 XG2
-KEY|year|2038
-KEY|year|2055
-KEY|asteroid_designation|2017 FR2
-KEY|asteroid_designation|2022 SN
-KEY|asteroid_designation|2016 FW3
-KEY|asteroid_designation|2021 KK3
-KEY|asteroid_designation|435441
-KEY|asteroid_designation|2023 KW3
-KEY|asteroid_designation|2025 PG1
-KEY|asteroid_designation|2022 NU
-KEY|asteroid_designation|2024 AG
-KEY|asteroid_designation|2025 FL
-KEY|asteroid_designation|2022 QZ6
-KEY|asteroid_designation|NAO_EXISTE_116984
-KEY|asteroid_designation|2016 AD165
-KEY|asteroid_designation|2016 YN4
-KEY|asteroid_designation|2022 GT1
-KEY|asteroid_designation|2023 RT4
-KEY|asteroid_designation|2020 FH1
-KEY|asteroid_designation|NAO_EXISTE_573621
-KEY|asteroid_designation|2022 XG
-KEY|asteroid_designation|2022 QB
-KEY|asteroid_designation|NAO_EXISTE_671711
-KEY|asteroid_designation|665250
-KEY|asteroid_designation|2023 TJ2
-KEY|asteroid_designation|523633
-KEY|asteroid_designation|NAO_EXISTE_814222
-KEY|asteroid_designation|2022 EH
-KEY|asteroid_designation|2023 AN6
-KEY|asteroid_designation|2016 YL3
-KEY|asteroid_designation|2015 SH
-KEY|asteroid_designation|2016 VA
-KEY|asteroid_designation|789058
-KEY|asteroid_designation|2017 TD1
-KEY|asteroid_designation|2024 MW1
-KEY|asteroid_designation|2022 SF1
-KEY|asteroid_designation|2002 QG46
-KEY|asteroid_designation|2016 TH10
-KEY|asteroid_designation|2024 QH3
-KEY|asteroid_designation|2001 QE34
-KEY|asteroid_designation|2014 YP44
-KEY|asteroid_designation|2024 XT11
-KEY|asteroid_designation|2020 RQ6
-KEY|asteroid_designation|2006 WP3
-KEY|asteroid_designation|2007 YM56
-KEY|asteroid_designation|2020 HR1
-KEY|asteroid_designation|2014 BB3
-KEY|asteroid_designation|54071
-KEY|asteroid_designation|2002 XM14
-KEY|asteroid_designation|2006 BC8
-KEY|asteroid_designation|NAO_EXISTE_625950
-KEY|asteroid_designation|2021 BS13
-KEY|asteroid_designation|2025 BC1
-KEY|asteroid_designation|NAO_EXISTE_732123
-KEY|year|2098
-KEY|asteroid_designation|2023 PL
-KEY|asteroid_designation|NAO_EXISTE_965973
-KEY|asteroid_designation|2025 DE3
-KEY|asteroid_designation|2025 RT5
-KEY|asteroid_designation|2023 SK5
-KEY|asteroid_designation|2015 VD2
-KEY|asteroid_designation|2016 GP220
-KEY|asteroid_designation|154275
-KEY|asteroid_designation|NAO_EXISTE_348892
-KEY|asteroid_designation|2009 EP2
-KEY|year|2089
-KEY|asteroid_designation|NAO_EXISTE_509657
-KEY|asteroid_designation|2020 BY4
-KEY|asteroid_designation|2005 WP57
-KEY|asteroid_designation|162116
-KEY|asteroid_designation|2025 OP1
-KEY|year|2096
-KEY|asteroid_designation|2017 FR2
-KEY|asteroid_designation|2020 GC1
-KEY|asteroid_designation|2019 HP3
-KEY|asteroid_designation|2024 SL2
-KEY|asteroid_designation|2022 SK12
-KEY|asteroid_designation|2010 PK9
-KEY|asteroid_designation|NAO_EXISTE_94009
-KEY|asteroid_designation|2023 YQ
-KEY|year|2036
-KEY|asteroid_designation|2018 LN
-KEY|asteroid_designation|2020 AZ1
-KEY|year|2100
-KEY|year|2083
-KEY|asteroid_designation|2022 GX1
-KEY|asteroid_designation|2006 GU2
-KEY|asteroid_designation|2021 SG5
-KEY|asteroid_designation|2021 GB24
-KEY|asteroid_designation|2025 GL
-KEY|asteroid_designation|2022 WQ
-KEY|asteroid_designation|2022 BW6
-KEY|asteroid_designation|NAO_EXISTE_801660
-KEY|asteroid_designation|2021 UB3
-KEY|asteroid_designation|2023 HE
-KEY|asteroid_designation|2023 XM
-KEY|asteroid_designation|2022 CA
-KEY|asteroid_designation|NAO_EXISTE_57948
-KEY|asteroid_designation|2022 FV
-KEY|asteroid_designation|NAO_EXISTE_946887
-KEY|asteroid_designation|NAO_EXISTE_609702
-KEY|asteroid_designation|2009 FW25
-KEY|asteroid_designation|2025 MG1
-KEY|asteroid_designation|2025 RB3
-KEY|asteroid_designation|2020 HR1
-KEY|year|2027
-KEY|asteroid_designation|NAO_EXISTE_555606
-KEY|asteroid_designation|2011 WV4
-KEY|asteroid_designation|2022 BO5
-KEY|asteroid_designation|2023 GQ
-KEY|asteroid_designation|2016 VY5
-KEY|asteroid_designation|2020 YH
-KEY|asteroid_designation|2020 LF1
-KEY|asteroid_designation|NAO_EXISTE_660427
-KEY|asteroid_designation|2022 CE3
-KEY|asteroid_designation|2022 UK14
-KEY|asteroid_designation|2021 JY
-KEY|asteroid_designation|152671
-KEY|asteroid_designation|2024 AA6
-KEY|year|2064
-KEY|asteroid_designation|2023 BO7
-KEY|asteroid_designation|2018 SB2
-KEY|asteroid_designation|2021 RG1
-KEY|asteroid_designation|2010 FY80
-KEY|asteroid_designation|NAO_EXISTE_337127
-KEY|asteroid_designation|2020 FX3
-KEY|asteroid_designation|2025 GT
-KEY|asteroid_designation|2016 NR
-KEY|asteroid_designation|NAO_EXISTE_861161
-KEY|asteroid_designation|2021 AB7
-KEY|asteroid_designation|2022 FA3
-KEY|asteroid_designation|2021 JD2
-KEY|asteroid_designation|2019 GN20
-KEY|asteroid_designation|2022 EH
-KEY|asteroid_designation|2022 EH
-KEY|asteroid_designation|2023 JE2
-KEY|asteroid_designation|2021 VJ19
-KEY|asteroid_designation|2024 XK1
-KEY|asteroid_designation|2019 LQ1
-KEY|asteroid_designation|2021 CN6
-KEY|asteroid_designation|2024 XA4
-KEY|asteroid_designation|5731
-KEY|asteroid_designation|NAO_EXISTE_988996
-KEY|year|2074
-KEY|asteroid_designation|2022 SQ
-KEY|asteroid_designation|2020 OQ3
-KEY|asteroid_designation|2023 US1
-KEY|asteroid_designation|2006 XY
-KEY|asteroid_designation|2017 UP44
-KEY|asteroid_designation|367943
-KEY|asteroid_designation|2001 GR2
-KEY|asteroid_designation|2025 OL5
-KEY|asteroid_designation|2022 YD3
-KEY|asteroid_designation|2025 NB1
-KEY|asteroid_designation|2023 TV9
-KEY|asteroid_designation|2023 FN2
-KEY|asteroid_designation|NAO_EXISTE_646378
-KEY|asteroid_designation|2018 MR5
-KEY|asteroid_designation|NAO_EXISTE_887839
-KEY|asteroid_designation|2024 WJ
-KEY|asteroid_designation|2023 XC
-KEY|asteroid_designation|2022 UE2
-KEY|asteroid_designation|2013 SW24
-KEY|asteroid_designation|483656
-KEY|asteroid_designation|2017 UP44
-KEY|asteroid_designation|188174
-KEY|asteroid_designation|2021 WS3
-KEY|asteroid_designation|2023 XN3
-KEY|asteroid_designation|2021 XF1
-KEY|asteroid_designation|2013 AS27
-KEY|asteroid_designation|2020 GC1
-KEY|asteroid_designation|NAO_EXISTE_824379
-KEY|asteroid_designation|NAO_EXISTE_376472
-KEY|asteroid_designation|2023 TY9
-KEY|asteroid_designation|2020 QW2
-KEY|asteroid_designation|2020 SA2
-KEY|asteroid_designation|2024 FJ2
-KEY|asteroid_designation|613763
-KEY|asteroid_designation|2025 SK12
-KEY|asteroid_designation|2020 PK7
-KEY|asteroid_designation|1999 LJ1
-KEY|asteroid_designation|2019 KV
-KEY|asteroid_designation|NAO_EXISTE_788108
-KEY|asteroid_designation|393359
-KEY|asteroid_designation|2023 GD
-KEY|asteroid_designation|2018 CC1
-KEY|asteroid_designation|NAO_EXISTE_586549
-KEY|asteroid_designation|2025 FS16
-KEY|asteroid_designation|2023 LC
-KEY|asteroid_designation|2020 HF3
-KEY|asteroid_designation|2018 CN2
-KEY|asteroid_designation|2025 KD3
-KEY|asteroid_designation|523967
-KEY|asteroid_designation|2020 KE3
-KEY|asteroid_designation|NAO_EXISTE_636293
-KEY|asteroid_designation|2021 WG3
-KEY|asteroid_designation|2016 PV
-KEY|asteroid_designation|2021 HQ1
-KEY|asteroid_designation|2021 FM3
-KEY|asteroid_designation|2024 UM3
-KEY|asteroid_designation|2023 BP1
-KEY|asteroid_designation|2014 BR43
-KEY|asteroid_designation|2020 BM9
-KEY|year|2025
-KEY|asteroid_designation|2022 WN1
-KEY|asteroid_designation|2016 YN4
-KEY|asteroid_designation|2018 QY
-KEY|asteroid_designation|2023 GL2
-KEY|asteroid_designation|2015 EQ7
-KEY|year|2068
-KEY|year|2057
-KEY|year|2020
-KEY|asteroid_designation|2021 CZ1
-KEY|year|2022
-KEY|asteroid_designation|2020 RC7
-KEY|asteroid_designation|348400
-KEY|asteroid_designation|2005 WP57
+KEY|asteroid_designation|2022 GT
+KEY|asteroid_designation|NAO_EXISTE_409471
+KEY|asteroid_designation|446924
+KEY|asteroid_designation|2017 BN3
+KEY|asteroid_designation|2018 LY5
+KEY|asteroid_designation|NAO_EXISTE_174127
+KEY|asteroid_designation|2023 SV7
+KEY|asteroid_designation|2017 CR32
 KEY|year|2076
-KEY|asteroid_designation|2024 MT
-KEY|asteroid_designation|2024 PZ3
-KEY|year|2074
-KEY|asteroid_designation|2021 SZ4
-KEY|asteroid_designation|2016 AJ165
-KEY|year|2041
-KEY|asteroid_designation|2023 XD2
-KEY|asteroid_designation|NAO_EXISTE_971470
-KEY|asteroid_designation|NAO_EXISTE_543776
-KEY|asteroid_designation|2022 BU3
-KEY|asteroid_designation|NAO_EXISTE_337127
-KEY|asteroid_designation|2023 EL
-KEY|asteroid_designation|2025 SA21
-KEY|asteroid_designation|2022 OS
-KEY|asteroid_designation|511137
-KEY|asteroid_designation|2020 VA2
-KEY|asteroid_designation|2022 UP11
-KEY|asteroid_designation|2023 AN6
-KEY|asteroid_designation|2021 CK6
-KEY|asteroid_designation|2015 LH24
-KEY|asteroid_designation|2022 GX1
-KEY|asteroid_designation|2023 BN6
-KEY|asteroid_designation|NAO_EXISTE_120377
-KEY|year|2027
-KEY|asteroid_designation|2022 UC4
-KEY|asteroid_designation|2019 YC
-KEY|asteroid_designation|2023 QV4
-KEY|asteroid_designation|2025 EV2
-KEY|asteroid_designation|2022 SG10
-KEY|asteroid_designation|2016 EU362
-KEY|asteroid_designation|2014 YC15
-KEY|asteroid_designation|2021 VL22
-KEY|asteroid_designation|2023 KV
-KEY|asteroid_designation|2025 OP1
-KEY|asteroid_designation|308635
-KEY|asteroid_designation|2023 AM1
-KEY|asteroid_designation|2023 EN2
-KEY|asteroid_designation|2023 NB
-KEY|asteroid_designation|11405
-KEY|asteroid_designation|NAO_EXISTE_500799
-KEY|asteroid_designation|NAO_EXISTE_890701
-KEY|asteroid_designation|2024 HU
-KEY|asteroid_designation|218017
-KEY|asteroid_designation|2016 CZ135
-KEY|asteroid_designation|2023 RH
-KEY|asteroid_designation|NAO_EXISTE_559665
-KEY|asteroid_designation|2023 AO1
-KEY|asteroid_designation|2023 ON4
-KEY|asteroid_designation|2020 VN6
-KEY|asteroid_designation|2024 SO
-KEY|asteroid_designation|NAO_EXISTE_690142
-KEY|asteroid_designation|NAO_EXISTE_668190
-KEY|asteroid_designation|2016 GB241
-KEY|asteroid_designation|2009 KM
-KEY|asteroid_designation|2025 NB1
-KEY|asteroid_designation|483531
-KEY|asteroid_designation|2024 WO12
-KEY|asteroid_designation|2013 UR5
-KEY|asteroid_designation|2021 GH
-KEY|asteroid_designation|2022 BL3
-KEY|asteroid_designation|2020 BY7
-KEY|asteroid_designation|452807
-KEY|year|2049
-KEY|asteroid_designation|2013 BQ18
-KEY|year|2068
-KEY|asteroid_designation|2015 JD
-KEY|asteroid_designation|2021 CG8
-KEY|asteroid_designation|2022 CK5
-KEY|year|2053
-KEY|asteroid_designation|152931
-KEY|asteroid_designation|2025 OM3
-KEY|asteroid_designation|2008 WK
-KEY|asteroid_designation|313538
-KEY|asteroid_designation|2024 PM6
-KEY|asteroid_designation|NAO_EXISTE_570217
-KEY|asteroid_designation|2012 XA
-KEY|year|2039
-KEY|asteroid_designation|2024 TD6
-KEY|asteroid_designation|2020 AM1
-KEY|asteroid_designation|2022 MT
-KEY|asteroid_designation|533638
-KEY|asteroid_designation|2005 BH14
-KEY|asteroid_designation|NAO_EXISTE_386232
-KEY|asteroid_designation|2022 WH4
-KEY|year|2024
-KEY|asteroid_designation|2022 WK11
-KEY|asteroid_designation|2017 WT28
-KEY|asteroid_designation|2020 PW6
-KEY|asteroid_designation|2015 VD66
-KEY|asteroid_designation|2023 MK3
-KEY|asteroid_designation|NAO_EXISTE_405300
-KEY|asteroid_designation|343158
-KEY|asteroid_designation|NAO_EXISTE_692291
-KEY|asteroid_designation|2022 BN5
-KEY|asteroid_designation|2021 PL23
-KEY|year|2098
-KEY|asteroid_designation|2014 GD50
-KEY|asteroid_designation|NAO_EXISTE_66524
-KEY|asteroid_designation|2018 BY2
-KEY|asteroid_designation|2025 RP3
-KEY|asteroid_designation|NAO_EXISTE_585249
-KEY|asteroid_designation|2020 VZ5
-KEY|asteroid_designation|2021 XL1
-KEY|asteroid_designation|2020 MM
-KEY|year|2071
-KEY|asteroid_designation|2022 UY14
-KEY|asteroid_designation|2019 UZ
-KEY|asteroid_designation|2020 HB5
-KEY|asteroid_designation|NAO_EXISTE_213862
-KEY|asteroid_designation|2005 GZ128
-KEY|year|2042
-KEY|asteroid_designation|2022 DS3
-KEY|asteroid_designation|2024 YL5
-KEY|asteroid_designation|2022 WD6
-KEY|asteroid_designation|2022 FC1
-KEY|asteroid_designation|495187
-KEY|asteroid_designation|2002 CW11
-KEY|asteroid_designation|2018 VO3
-KEY|asteroid_designation|NAO_EXISTE_18816
-KEY|asteroid_designation|2023 WJ1
-KEY|year|2061
-KEY|asteroid_designation|2024 XW4
-KEY|year|2090
-KEY|asteroid_designation|2019 LQ1
-KEY|asteroid_designation|2024 AW1
-KEY|asteroid_designation|2022 EM4
-KEY|asteroid_designation|2021 UQ4
-KEY|asteroid_designation|2020 DA2
-KEY|year|2086
-KEY|asteroid_designation|2023 UN1
-KEY|year|2051
-KEY|asteroid_designation|2023 QP8
-KEY|asteroid_designation|2017 BG136
-KEY|asteroid_designation|2013 BB74
-KEY|asteroid_designation|2019 GN
-KEY|asteroid_designation|NAO_EXISTE_894000
-KEY|asteroid_designation|2020 KY4
-KEY|asteroid_designation|2016 TL2
-KEY|asteroid_designation|2018 UA1
-KEY|asteroid_designation|NAO_EXISTE_673429
-KEY|year|2082
-KEY|asteroid_designation|2022 SC9
-KEY|asteroid_designation|NAO_EXISTE_235868
-KEY|asteroid_designation|2015 YB1
-KEY|asteroid_designation|2020 OH
-KEY|year|2053
-KEY|asteroid_designation|2001 QE34
-KEY|asteroid_designation|2020 TN
-KEY|asteroid_designation|2020 FH1
-KEY|asteroid_designation|2021 UO120
-KEY|asteroid_designation|NAO_EXISTE_408241
-KEY|asteroid_designation|2024 WO15
-KEY|asteroid_designation|2019 OT
-KEY|asteroid_designation|NAO_EXISTE_255308
-KEY|asteroid_designation|2022 WN1
-KEY|asteroid_designation|2019 AH13
-KEY|asteroid_designation|2019 KV
-KEY|asteroid_designation|2024 RG5
-KEY|asteroid_designation|2009 BC11
-KEY|asteroid_designation|2018 SM1
-KEY|asteroid_designation|2009 DC1
-KEY|asteroid_designation|NAO_EXISTE_475429
-KEY|asteroid_designation|2022 YF4
-KEY|asteroid_designation|2022 UE
-KEY|asteroid_designation|2017 WJ16
-KEY|asteroid_designation|2023 RW5
-KEY|asteroid_designation|2020 PW6
-KEY|asteroid_designation|2024 XM4
-KEY|asteroid_designation|745311
-KEY|asteroid_designation|2018 UQ1
-KEY|asteroid_designation|2025 SG15
-KEY|asteroid_designation|NAO_EXISTE_880978
-KEY|asteroid_designation|2024 AN3
-KEY|asteroid_designation|804841
-KEY|asteroid_designation|2020 FB6
-KEY|asteroid_designation|90147
-KEY|asteroid_designation|2016 RW
-KEY|asteroid_designation|2009 BF2
-KEY|asteroid_designation|2020 KV5
-KEY|asteroid_designation|2024 HK1
-KEY|asteroid_designation|2022 GX1
-KEY|asteroid_designation|NAO_EXISTE_442482
-KEY|asteroid_designation|2021 RV5
-KEY|asteroid_designation|2022 BL3
-KEY|asteroid_designation|2019 JU1
-KEY|year|2060
-KEY|asteroid_designation|2024 GS2
-KEY|asteroid_designation|NAO_EXISTE_475429
-KEY|asteroid_designation|2020 BG1
-KEY|asteroid_designation|2014 SQ143
-KEY|asteroid_designation|2021 UP4
-KEY|asteroid_designation|NAO_EXISTE_593518
-KEY|asteroid_designation|2022 UL9
-KEY|year|2044
-KEY|asteroid_designation|2007 AA2
-KEY|asteroid_designation|513170
-KEY|year|2077
-KEY|asteroid_designation|2018 KP1
-KEY|asteroid_designation|2023 PT
-KEY|asteroid_designation|2009 KW2
-KEY|asteroid_designation|2024 RV4
-KEY|asteroid_designation|2008 CD6
-KEY|year|2032
-KEY|asteroid_designation|2023 FP4
-KEY|asteroid_designation|2016 FD15
-KEY|asteroid_designation|2020 CM2
-KEY|asteroid_designation|2021 NU1
-KEY|asteroid_designation|2021 SM2
-KEY|asteroid_designation|2025 DB2
-KEY|asteroid_designation|2009 WB105
-KEY|asteroid_designation|2023 KD2
-KEY|asteroid_designation|2022 VS2
-KEY|year|2072
-KEY|asteroid_designation|2020 XP1
-KEY|asteroid_designation|437316
-KEY|asteroid_designation|2020 BW10
-KEY|asteroid_designation|2025 CA
-KEY|asteroid_designation|2025 SM29
-KEY|asteroid_designation|2024 ON2
-KEY|asteroid_designation|2025 NB1
-KEY|asteroid_designation|2021 LD1
-KEY|asteroid_designation|2020 MH3
-KEY|asteroid_designation|2020 ST2
-KEY|asteroid_designation|2021 LH2
-KEY|asteroid_designation|NAO_EXISTE_462824
-KEY|asteroid_designation|2023 XB1
-KEY|asteroid_designation|2004 PS42
-KEY|asteroid_designation|2020 DC
-KEY|asteroid_designation|2023 KN2
-KEY|asteroid_designation|2014 DB11
-KEY|asteroid_designation|2024 HF1
-KEY|asteroid_designation|2020 SM3
-KEY|asteroid_designation|2020 OA2
-KEY|asteroid_designation|2021 UF4
-KEY|asteroid_designation|2013 VL
-KEY|asteroid_designation|2024 UM3
-KEY|asteroid_designation|2025 LC1
-KEY|asteroid_designation|2023 FS14
-KEY|asteroid_designation|2023 HH3
-KEY|year|2062
-KEY|asteroid_designation|2025 SL7
-KEY|asteroid_designation|2007 WY3
-KEY|asteroid_designation|2025 SW25
-KEY|asteroid_designation|NAO_EXISTE_440880
-KEY|asteroid_designation|2021 DR1
-KEY|asteroid_designation|2021 PF1
-KEY|asteroid_designation|NAO_EXISTE_415859
-KEY|asteroid_designation|2020 FR3
-KEY|asteroid_designation|2021 RQ5
-KEY|year|1212295881
-KEY|asteroid_designation|NAO_EXISTE_17652
-KEY|asteroid_designation|2023 VG
-KEY|asteroid_designation|2024 HT1
-KEY|asteroid_designation|2019 UL13
-KEY|asteroid_designation|2017 XQ60
-KEY|asteroid_designation|2016 TL2
-KEY|asteroid_designation|2024 WO15
-KEY|asteroid_designation|2025 LC1
-KEY|asteroid_designation|2019 AR11
-KEY|asteroid_designation|2023 RT4
-KEY|asteroid_designation|2020 MH3
-KEY|asteroid_designation|2012 VB37
-KEY|asteroid_designation|2025 CQ2
-KEY|year|2089
-KEY|asteroid_designation|2025 DT24
-KEY|asteroid_designation|2024 UA3
-KEY|asteroid_designation|152667
-KEY|asteroid_designation|2021 KJ3
-KEY|asteroid_designation|2022 SS1
-KEY|asteroid_designation|2024 WE4
-KEY|asteroid_designation|2018 SM2
-KEY|asteroid_designation|2016 UO5
-KEY|asteroid_designation|2018 WV1
-KEY|asteroid_designation|2023 HB4
-KEY|asteroid_designation|844707
-KEY|asteroid_designation|2010 GZ5
-KEY|asteroid_designation|2022 GW2
-KEY|asteroid_designation|NAO_EXISTE_710246
-KEY|year|1057886668
-KEY|year|623417679
-KEY|asteroid_designation|2008 WY13
-KEY|asteroid_designation|2025 NB1
-KEY|asteroid_designation|450293
-KEY|asteroid_designation|2020 YH
-KEY|asteroid_designation|2018 UQ2
-KEY|asteroid_designation|448721
-KEY|asteroid_designation|2024 TN13
-KEY|asteroid_designation|2021 EK4
-KEY|asteroid_designation|2014 DD112
-KEY|asteroid_designation|2022 CN2
-KEY|year|2062
-KEY|asteroid_designation|2013 AG69
-KEY|asteroid_designation|2024 AN3
-KEY|asteroid_designation|2023 MU5
-KEY|asteroid_designation|2024 SU13
-KEY|asteroid_designation|2022 NX1
-KEY|asteroid_designation|2015 AE45
-KEY|asteroid_designation|2022 OL
-KEY|asteroid_designation|2022 QG265
-KEY|asteroid_designation|805893
-KEY|asteroid_designation|2022 SW5
-KEY|asteroid_designation|2017 RL
-KEY|asteroid_designation|2016 NR
+KEY|asteroid_designation|2019 UO5
+KEY|asteroid_designation|2024 XZ11
+KEY|asteroid_designation|2022 SK5
+KEY|year|2048
+KEY|year|2110971196
+KEY|year|2057
+KEY|asteroid_designation|2010 JL1
+KEY|asteroid_designation|2021 EJ3
+KEY|asteroid_designation|330825
+KEY|asteroid_designation|2020 QT1
+KEY|asteroid_designation|2025 FY11
+KEY|asteroid_designation|2019 JB8
+KEY|asteroid_designation|2016 CF137
+KEY|asteroid_designation|2007 VF189
+KEY|asteroid_designation|2017 BN3
+KEY|asteroid_designation|2020 KH5
+KEY|year|2063
+KEY|asteroid_designation|2019 YM4
+KEY|asteroid_designation|244670
+KEY|asteroid_designation|2017 XS2
+KEY|asteroid_designation|2024 JP12
+KEY|asteroid_designation|2024 YM7
+KEY|asteroid_designation|NAO_EXISTE_222821
+KEY|asteroid_designation|2023 XD18
+KEY|asteroid_designation|2017 MN8
+KEY|asteroid_designation|2011 TB4
+KEY|asteroid_designation|524522
+KEY|asteroid_designation|2024 CH11
+KEY|asteroid_designation|2021 NN1
+KEY|asteroid_designation|2007 VF189
+KEY|asteroid_designation|2017 FF3
+KEY|asteroid_designation|2021 TT9
+KEY|asteroid_designation|2023 FO5
+KEY|asteroid_designation|2021 XU5
+KEY|asteroid_designation|2022 OO2
+KEY|asteroid_designation|2014 EP12
+KEY|asteroid_designation|2014 UD57
+KEY|asteroid_designation|523823
+KEY|asteroid_designation|2020 FW5
+KEY|asteroid_designation|NAO_EXISTE_984466
+KEY|asteroid_designation|2019 QF2
+KEY|asteroid_designation|2019 QW1
+KEY|asteroid_designation|2020 XO
+KEY|asteroid_designation|2025 GZ
+KEY|asteroid_designation|2023 GE3
+KEY|asteroid_designation|2025 DF9
+KEY|asteroid_designation|2020 XQ3
+KEY|asteroid_designation|2022 FJ2
+KEY|asteroid_designation|NAO_EXISTE_829035
+KEY|asteroid_designation|2022 UN6
+KEY|asteroid_designation|2022 WZ10
+KEY|asteroid_designation|2024 XZ10
 KEY|year|2095
-KEY|asteroid_designation|2022 BO5
-KEY|asteroid_designation|2004 ER21
-KEY|asteroid_designation|2023 AE
-KEY|year|130061500
-KEY|asteroid_designation|2020 JN
-KEY|asteroid_designation|2018 NC15
-KEY|asteroid_designation|2024 GS2
-KEY|asteroid_designation|2022 FC1
-KEY|asteroid_designation|2020 HY6
-KEY|asteroid_designation|2023 YN
-KEY|asteroid_designation|NAO_EXISTE_400790
-KEY|asteroid_designation|2017 MB3
-KEY|asteroid_designation|2016 LV51
-KEY|asteroid_designation|2025 QL17
-KEY|asteroid_designation|2022 DA3
-KEY|asteroid_designation|2025 FH4
-KEY|asteroid_designation|2018 CP2
-KEY|asteroid_designation|2022 SC19
-KEY|asteroid_designation|480820
-KEY|asteroid_designation|2024 RQ12
-KEY|asteroid_designation|2021 LG7
-KEY|asteroid_designation|NAO_EXISTE_348539
-KEY|asteroid_designation|2016 TL2
-KEY|asteroid_designation|2024 UB
-KEY|asteroid_designation|2022 MS
-KEY|year|2062
-KEY|asteroid_designation|2020 RB7
-KEY|asteroid_designation|2020 UM6
-KEY|asteroid_designation|2018 RO5
-KEY|asteroid_designation|2024 SM2
-KEY|asteroid_designation|2020 RK1
-KEY|asteroid_designation|NAO_EXISTE_576676
-KEY|asteroid_designation|2018 HG2
-KEY|asteroid_designation|2018 VN3
-KEY|asteroid_designation|NAO_EXISTE_960689
-KEY|year|2067
-KEY|asteroid_designation|NAO_EXISTE_645457
-KEY|asteroid_designation|2022 FC1
-KEY|asteroid_designation|2020 XL6
-KEY|asteroid_designation|2022 BM1
-KEY|asteroid_designation|594936
-KEY|asteroid_designation|2020 KS
-KEY|asteroid_designation|2022 SB11
-KEY|asteroid_designation|843003
-KEY|asteroid_designation|2023 QM1
-KEY|asteroid_designation|2012 TQ231
-KEY|asteroid_designation|2022 TL1
-KEY|asteroid_designation|NAO_EXISTE_329660
-KEY|asteroid_designation|2017 QF2
-KEY|asteroid_designation|2019 CE5
-KEY|asteroid_designation|2017 TD6
-KEY|asteroid_designation|437316
-KEY|asteroid_designation|2022 QO31
-KEY|asteroid_designation|2020 HK6
-KEY|year|2088
-KEY|asteroid_designation|2021 AY2
-KEY|year|2074
-KEY|asteroid_designation|2024 UL4
-KEY|asteroid_designation|2023 XN3
-KEY|asteroid_designation|2021 CG8
-KEY|asteroid_designation|2023 XO3
-KEY|asteroid_designation|2024 VW
-KEY|asteroid_designation|2016 VZ1
-KEY|asteroid_designation|2022 SK37
-KEY|asteroid_designation|2023 HC4
-KEY|asteroid_designation|2017 UA45
-KEY|asteroid_designation|2023 JB4
-KEY|asteroid_designation|2024 UP6
-KEY|asteroid_designation|2025 CQ
-KEY|asteroid_designation|2023 AG
-KEY|asteroid_designation|2022 QG265
-KEY|asteroid_designation|2012 FD23
-KEY|asteroid_designation|2024 AV3
-KEY|asteroid_designation|2015 BU4
-KEY|asteroid_designation|2021 LA1
-KEY|asteroid_designation|2007 RF2
-KEY|asteroid_designation|4660
-KEY|asteroid_designation|2025 EA4
-KEY|year|2063
-KEY|year|2051
-KEY|asteroid_designation|2022 BN5
+KEY|asteroid_designation|2022 BK4
+KEY|asteroid_designation|2017 KU34
+KEY|asteroid_designation|2000 WG10
+KEY|asteroid_designation|838181
+KEY|asteroid_designation|2020 XX3
+KEY|asteroid_designation|2021 GX9
+KEY|asteroid_designation|2024 EV1
+KEY|asteroid_designation|2019 CW
+KEY|year|2079
+KEY|asteroid_designation|2025 GZ
+KEY|asteroid_designation|567092
+KEY|asteroid_designation|2010 VA99
+KEY|asteroid_designation|2017 UP2
+KEY|asteroid_designation|2022 EM5
+KEY|asteroid_designation|NAO_EXISTE_966429
+KEY|asteroid_designation|2022 VG1
+KEY|asteroid_designation|2021 CR1
+KEY|asteroid_designation|2014 AW32
+KEY|asteroid_designation|2021 GU5
+KEY|asteroid_designation|2025 EH2
+KEY|asteroid_designation|2023 FW12
+KEY|asteroid_designation|2008 SQ
+KEY|asteroid_designation|2004 RS25
+KEY|asteroid_designation|2016 FY2
+KEY|asteroid_designation|2024 GZ1
+KEY|asteroid_designation|2024 EJ4
+KEY|asteroid_designation|2024 RP74
+KEY|asteroid_designation|2023 SE4
+KEY|asteroid_designation|2022 SU1
+KEY|asteroid_designation|23714
+KEY|asteroid_designation|2011 NZ
+KEY|asteroid_designation|2019 OG
+KEY|asteroid_designation|2019 BG3
+KEY|asteroid_designation|2023 VT2
+KEY|asteroid_designation|2021 JT1
+KEY|asteroid_designation|2014 YE1
+KEY|asteroid_designation|2020 KE5
+KEY|asteroid_designation|2014 SS261
+KEY|asteroid_designation|2021 UT
+KEY|year|2082
+KEY|asteroid_designation|2020 BW8
+KEY|asteroid_designation|2012 XE133
+KEY|asteroid_designation|2024 TA7
+KEY|asteroid_designation|2021 VU8
+KEY|asteroid_designation|2019 YV1
+KEY|asteroid_designation|2024 RP33
+KEY|asteroid_designation|190788
+KEY|asteroid_designation|2020 UQ1
+KEY|asteroid_designation|2022 GA
+KEY|asteroid_designation|455199
+KEY|asteroid_designation|2014 WU202
+KEY|asteroid_designation|2017 TJ2
+KEY|asteroid_designation|2024 CA2
+KEY|asteroid_designation|2022 WA10
+KEY|asteroid_designation|NAO_EXISTE_890882
+KEY|asteroid_designation|523623
+KEY|asteroid_designation|2020 FB4
+KEY|asteroid_designation|2022 HS3
+KEY|asteroid_designation|2023 JS4
+KEY|asteroid_designation|2016 YX7
+KEY|asteroid_designation|2017 TE2
+KEY|year|1631569009
+KEY|asteroid_designation|2019 QF2
+KEY|asteroid_designation|276392
+KEY|year|2086
+KEY|asteroid_designation|NAO_EXISTE_798872
+KEY|asteroid_designation|NAO_EXISTE_747941
+KEY|asteroid_designation|2003 GR22
+KEY|asteroid_designation|2017 VD2
+KEY|asteroid_designation|213869
+KEY|asteroid_designation|2013 JB36
 KEY|year|2089
-KEY|asteroid_designation|2019 QR1
-KEY|asteroid_designation|2019 NB7
-KEY|asteroid_designation|2021 PJ23
-KEY|asteroid_designation|2025 KD3
-KEY|asteroid_designation|2022 VE
-KEY|asteroid_designation|2011 YG6
+KEY|asteroid_designation|NAO_EXISTE_549915
+KEY|asteroid_designation|2024 CL2
+KEY|asteroid_designation|2020 NH1
+KEY|asteroid_designation|2013 ER4
+KEY|asteroid_designation|2025 NA
+KEY|asteroid_designation|2019 DU
+KEY|asteroid_designation|2019 CR4
+KEY|asteroid_designation|2022 YK6
+KEY|asteroid_designation|2023 RK44
+KEY|year|2027
+KEY|asteroid_designation|2019 GO
+KEY|asteroid_designation|136900
+KEY|year|2028
+KEY|asteroid_designation|460P
+KEY|asteroid_designation|2013 BP15
+KEY|asteroid_designation|NAO_EXISTE_182666
+KEY|asteroid_designation|2020 HO4
+KEY|asteroid_designation|2023 KG
+KEY|asteroid_designation|2003 SF
+KEY|asteroid_designation|2021 VR6
+KEY|year|2078
+KEY|asteroid_designation|2022 AX6
+KEY|asteroid_designation|NAO_EXISTE_640108
+KEY|asteroid_designation|2023 QV3
+KEY|asteroid_designation|NAO_EXISTE_512689
+KEY|asteroid_designation|2016 UN36
+KEY|asteroid_designation|2014 FP
+KEY|asteroid_designation|2022 OE3
+KEY|asteroid_designation|2023 RC6
+KEY|asteroid_designation|NAO_EXISTE_577851
 KEY|year|2091
-KEY|asteroid_designation|2021 RV5
-KEY|asteroid_designation|2022 UR
-KEY|asteroid_designation|NAO_EXISTE_761728
-KEY|asteroid_designation|2025 KE1
-KEY|asteroid_designation|2023 XN
-KEY|asteroid_designation|2009 TL4
-KEY|asteroid_designation|2008 CD70
-KEY|asteroid_designation|2022 GX1
-KEY|asteroid_designation|2021 LV5
-KEY|asteroid_designation|2006 SY5
-KEY|asteroid_designation|2022 CS7
-KEY|asteroid_designation|2025 DG2
-KEY|year|171065052
-KEY|year|2063
-KEY|asteroid_designation|2012 FH58
-KEY|asteroid_designation|2024 US5
-KEY|asteroid_designation|2022 EB2
-KEY|asteroid_designation|420048
-KEY|asteroid_designation|2025 EJ2
-KEY|asteroid_designation|2022 YY5
-KEY|asteroid_designation|2010 GB6
-KEY|asteroid_designation|2018 LL5
-KEY|asteroid_designation|2020 JP
-KEY|asteroid_designation|2011 MQ3
-KEY|asteroid_designation|2025 GO
-KEY|asteroid_designation|2020 VC7
-KEY|asteroid_designation|NAO_EXISTE_794392
-KEY|asteroid_designation|NAO_EXISTE_6907
-KEY|year|2099
-KEY|asteroid_designation|2008 PG2
-KEY|asteroid_designation|2018 VX8
-KEY|asteroid_designation|NAO_EXISTE_975143
-KEY|asteroid_designation|2024 RL1
-KEY|asteroid_designation|2008 UU95
-KEY|asteroid_designation|2022 GF1
-KEY|year|2047
-KEY|asteroid_designation|749593
-KEY|asteroid_designation|2015 EG
-KEY|asteroid_designation|2022 FT2
-KEY|asteroid_designation|2020 BM9
-KEY|asteroid_designation|2024 FJ2
-KEY|asteroid_designation|2019 YQ5
-KEY|asteroid_designation|NAO_EXISTE_795862
-KEY|asteroid_designation|NAO_EXISTE_144347
-KEY|asteroid_designation|2015 XP54
-KEY|asteroid_designation|2021 UZ5
-KEY|asteroid_designation|NAO_EXISTE_489826
-KEY|asteroid_designation|2020 VQ3
-KEY|asteroid_designation|2025 DZ52
-KEY|year|2025
-KEY|asteroid_designation|2010 TM4
-KEY|asteroid_designation|2021 QX1
-KEY|asteroid_designation|2025 QK15
-KEY|asteroid_designation|2019 SH4
-KEY|asteroid_designation|2022 QU60
-KEY|asteroid_designation|2020 MT
-KEY|asteroid_designation|2014 DD112
-KEY|asteroid_designation|2021 VK1
-KEY|asteroid_designation|2015 XE
-KEY|asteroid_designation|2021 PN1
-KEY|asteroid_designation|2016 FX13
-KEY|asteroid_designation|2015 VD2
-KEY|asteroid_designation|2012 EB
-KEY|asteroid_designation|2021 GX3
-KEY|asteroid_designation|2012 GD5
-KEY|asteroid_designation|2002 XS90
-KEY|asteroid_designation|2022 SO15
-KEY|asteroid_designation|2019 YY5
-KEY|asteroid_designation|2020 RS4
-KEY|year|2063
-KEY|asteroid_designation|2021 XE5
-KEY|asteroid_designation|NAO_EXISTE_854392
-KEY|asteroid_designation|2016 LJ10
-KEY|year|2038
-KEY|asteroid_designation|2020 FZ46
-KEY|asteroid_designation|2020 WN4
-KEY|asteroid_designation|2022 LH2
-KEY|asteroid_designation|2016 EB27
-KEY|asteroid_designation|804323
-KEY|year|744935481
-KEY|asteroid_designation|2017 RH15
-KEY|asteroid_designation|NAO_EXISTE_136409
-KEY|asteroid_designation|2023 FL2
-KEY|asteroid_designation|523802
-KEY|asteroid_designation|2015 SH
-KEY|asteroid_designation|2022 UV11
-KEY|asteroid_designation|2016 VU3
-KEY|asteroid_designation|2012 XG
-KEY|asteroid_designation|2020 YX3
-KEY|asteroid_designation|2022 SB6
-KEY|asteroid_designation|2023 BS5
-KEY|year|2022
-KEY|asteroid_designation|NAO_EXISTE_965973
-KEY|asteroid_designation|756248
-KEY|year|2062
-KEY|asteroid_designation|NAO_EXISTE_461674
-KEY|asteroid_designation|2025 PP
-KEY|asteroid_designation|NAO_EXISTE_690142
-KEY|year|1468480193
-KEY|asteroid_designation|2019 LZ5
-KEY|asteroid_designation|2023 YN
-KEY|asteroid_designation|2021 VN3
-KEY|asteroid_designation|2022 QS7
-KEY|asteroid_designation|2003 VE1
-KEY|asteroid_designation|2017 TD6
-KEY|asteroid_designation|2023 SS4
-KEY|year|2090
-KEY|asteroid_designation|2022 FC1
-KEY|year|593771206
-KEY|asteroid_designation|309662
-KEY|asteroid_designation|2019 UW13
-KEY|asteroid_designation|11405
-KEY|asteroid_designation|2020 BW7
-KEY|asteroid_designation|2020 VS5
-KEY|asteroid_designation|2023 JQ6
-KEY|asteroid_designation|679885
-KEY|asteroid_designation|NAO_EXISTE_948389
+KEY|asteroid_designation|2017 MM8
+KEY|asteroid_designation|2019 KY2
+KEY|asteroid_designation|NAO_EXISTE_882171
+KEY|asteroid_designation|2025 PY1
+KEY|asteroid_designation|2024 FJ4
+KEY|asteroid_designation|2023 OX4
+KEY|asteroid_designation|367943
+KEY|asteroid_designation|2013 XB10
+KEY|year|2059
+KEY|asteroid_designation|408982
+KEY|asteroid_designation|2020 FR5
+KEY|asteroid_designation|2024 WZ4
+KEY|asteroid_designation|2022 YS2
+KEY|asteroid_designation|2025 SD15
+KEY|asteroid_designation|2015 DO155
+KEY|asteroid_designation|2016 PO8
+KEY|asteroid_designation|2014 YT15
+KEY|asteroid_designation|2021 RH12
+KEY|asteroid_designation|2010 UX7
+KEY|asteroid_designation|2023 RF156
+KEY|asteroid_designation|2024 NQ
+KEY|asteroid_designation|434677
+KEY|asteroid_designation|452314
+KEY|asteroid_designation|2017 WS12
+KEY|asteroid_designation|2024 XX4
 KEY|year|2077
-KEY|asteroid_designation|2016 JR33
-KEY|asteroid_designation|153249
-KEY|asteroid_designation|2022 UJ4
-KEY|asteroid_designation|2018 VX8
-KEY|asteroid_designation|820090
-KEY|asteroid_designation|2020 BY4
-KEY|asteroid_designation|2021 FU
-KEY|asteroid_designation|428209
-KEY|asteroid_designation|2015 EG
-KEY|year|2030
-KEY|asteroid_designation|612813
-KEY|asteroid_designation|2015 MX53
-KEY|asteroid_designation|2023 TV9
-KEY|asteroid_designation|2021 VJ8
-KEY|asteroid_designation|2021 LH6
-KEY|asteroid_designation|2010 WZ8
-KEY|asteroid_designation|NAO_EXISTE_386232
-KEY|year|2036
-KEY|asteroid_designation|2018 TW4
-KEY|asteroid_designation|2005 GZ128
-KEY|asteroid_designation|2016 AF2
-KEY|asteroid_designation|2020 KF6
-KEY|asteroid_designation|2019 CC3
-KEY|year|2029
-KEY|asteroid_designation|2017 KU4
-KEY|asteroid_designation|2012 BG86
-KEY|asteroid_designation|2019 GK20
-KEY|year|2074
-KEY|asteroid_designation|2021 JF6
-KEY|asteroid_designation|2021 VC12
-KEY|asteroid_designation|1997 CD17
-KEY|asteroid_designation|2020 PF
-KEY|year|2098
-KEY|asteroid_designation|2020 TT
-KEY|asteroid_designation|2020 QY1
-KEY|asteroid_designation|2018 CA
-KEY|asteroid_designation|2024 RG5
-KEY|asteroid_designation|2020 WV4
-KEY|asteroid_designation|2018 XB20
-KEY|asteroid_designation|2007 TE71
-KEY|asteroid_designation|2020 TW6
-KEY|asteroid_designation|2018 NN1
-KEY|asteroid_designation|2017 FO91
-KEY|asteroid_designation|2021 HF2
-KEY|year|2035
-KEY|asteroid_designation|2025 QM23
-KEY|asteroid_designation|2002 QH10
-KEY|asteroid_designation|2022 SB
-KEY|asteroid_designation|232368
-KEY|asteroid_designation|2018 UY37
-KEY|asteroid_designation|2024 OC1
-KEY|asteroid_designation|2024 WO15
-KEY|asteroid_designation|2014 CD13
-KEY|asteroid_designation|2017 PT25
-KEY|asteroid_designation|2012 RH10
-KEY|year|2087
-KEY|asteroid_designation|2022 WM1
-KEY|asteroid_designation|671294
-KEY|asteroid_designation|2021 TK14
-KEY|asteroid_designation|2025 QB13
-KEY|asteroid_designation|2022 RN
-KEY|asteroid_designation|2022 QZ5
-KEY|asteroid_designation|2025 OP
-KEY|asteroid_designation|NAO_EXISTE_366195
-KEY|asteroid_designation|2023 TL2
-KEY|asteroid_designation|2016 VG2
-KEY|asteroid_designation|2024 XS2
-KEY|asteroid_designation|NAO_EXISTE_799809
-KEY|asteroid_designation|2016 XA24
-KEY|asteroid_designation|2025 FJ2
-KEY|asteroid_designation|2010 VT11
-KEY|asteroid_designation|NAO_EXISTE_636293
-KEY|asteroid_designation|2019 EL2
-KEY|asteroid_designation|2021 WS1
-KEY|asteroid_designation|NAO_EXISTE_576676
-KEY|asteroid_designation|2025 DA6
-KEY|asteroid_designation|2020 UM6
-KEY|asteroid_designation|2015 SO2
-KEY|asteroid_designation|162142
-KEY|asteroid_designation|2019 ML2
-KEY|asteroid_designation|2020 MX
-KEY|asteroid_designation|2021 HQ1
-KEY|asteroid_designation|2022 SN
-KEY|asteroid_designation|2025 DJ
-KEY|asteroid_designation|2024 AP
-KEY|year|2040
-KEY|asteroid_designation|2021 JQ
-KEY|asteroid_designation|2021 FJ
-KEY|asteroid_designation|2006 GC1
-KEY|year|2035
-KEY|asteroid_designation|2025 CQ2
-KEY|asteroid_designation|2021 TQ21
-KEY|asteroid_designation|2015 YV20
-KEY|asteroid_designation|2025 SB21
-KEY|asteroid_designation|2016 NR
-KEY|asteroid_designation|2025 OH11
-KEY|asteroid_designation|NAO_EXISTE_523126
-KEY|asteroid_designation|2013 VO5
-KEY|asteroid_designation|2025 SV5
-KEY|asteroid_designation|2025 DB2
-KEY|asteroid_designation|2021 JV
-KEY|asteroid_designation|2005 TP15
-KEY|asteroid_designation|2020 YM2
-KEY|asteroid_designation|2023 FS2
-KEY|asteroid_designation|NAO_EXISTE_824889
-KEY|asteroid_designation|2024 PX
-KEY|asteroid_designation|NAO_EXISTE_841073
-KEY|asteroid_designation|155140
-KEY|year|2051
-KEY|asteroid_designation|2013 TK69
-KEY|asteroid_designation|2025 MC92
-KEY|asteroid_designation|2021 VP22
-KEY|asteroid_designation|2021 RU5
-KEY|asteroid_designation|154658
-KEY|asteroid_designation|2020 YV
-KEY|year|2031
-KEY|asteroid_designation|2005 WA1
-KEY|asteroid_designation|2022 SQ
-KEY|asteroid_designation|2020 XG3
-KEY|asteroid_designation|2025 FY1
-KEY|asteroid_designation|2022 UZ14
-KEY|asteroid_designation|2016 CZ135
-KEY|asteroid_designation|516803
-KEY|asteroid_designation|2020 FB6
-KEY|asteroid_designation|2023 VR
-KEY|asteroid_designation|2008 LD
-KEY|asteroid_designation|2016 WQ3
-KEY|asteroid_designation|NAO_EXISTE_880115
-KEY|asteroid_designation|2015 TL178
-KEY|asteroid_designation|2023 VA7
-KEY|year|2052
+KEY|asteroid_designation|2020 UT4
+KEY|year|2033
+KEY|year|2021
+KEY|asteroid_designation|2016 CM248
+KEY|asteroid_designation|NAO_EXISTE_434260
+KEY|asteroid_designation|NAO_EXISTE_769284
+KEY|asteroid_designation|NAO_EXISTE_38415
+KEY|asteroid_designation|2016 JX24
+KEY|asteroid_designation|2021 BF1
+KEY|asteroid_designation|2021 WA2
+KEY|asteroid_designation|2025 RA1
+KEY|asteroid_designation|2011 TJ
+KEY|asteroid_designation|NAO_EXISTE_840719
+KEY|asteroid_designation|2022 TM
+KEY|year|2085
+KEY|asteroid_designation|2018 VW4
 KEY|asteroid_designation|2010 VA12
-KEY|asteroid_designation|2025 LB
-KEY|asteroid_designation|2023 YH2
-KEY|asteroid_designation|2020 MH3
-KEY|asteroid_designation|2007 UA2
-KEY|asteroid_designation|NAO_EXISTE_787933
-KEY|asteroid_designation|2009 WB105
-KEY|asteroid_designation|2024 XG1
-KEY|asteroid_designation|2024 WC4
-KEY|year|2089
-KEY|asteroid_designation|2022 NU
-KEY|asteroid_designation|225900
-KEY|asteroid_designation|2024 CQ2
-KEY|asteroid_designation|2017 JM2
-KEY|year|2041
-KEY|asteroid_designation|2025 SN3
-KEY|asteroid_designation|2022 SO
-KEY|asteroid_designation|2020 YM2
-KEY|asteroid_designation|2025 DU24
-KEY|asteroid_designation|2024 VS1
-KEY|asteroid_designation|2024 CP4
-KEY|asteroid_designation|2015 HB117
+KEY|asteroid_designation|2025 KW
+KEY|asteroid_designation|NAO_EXISTE_383806
+KEY|year|1860898257
+KEY|asteroid_designation|2013 TK4
+KEY|asteroid_designation|2024 TW20
+KEY|asteroid_designation|2024 UH2
+KEY|asteroid_designation|506590
+KEY|asteroid_designation|613829
+KEY|year|842476790
+KEY|asteroid_designation|2022 YD5
+KEY|year|2057
 KEY|asteroid_designation|NAO_EXISTE_788561
-KEY|asteroid_designation|2021 CK6
-KEY|asteroid_designation|2011 GB55
-KEY|asteroid_designation|276049
-KEY|asteroid_designation|2006 JV26
-KEY|asteroid_designation|2005 SQ1
-KEY|asteroid_designation|NAO_EXISTE_396243
-KEY|asteroid_designation|2025 BB4
-KEY|year|2077
-KEY|asteroid_designation|2020 CK1
-KEY|asteroid_designation|2014 YF
-KEY|asteroid_designation|2020 VF6
-KEY|asteroid_designation|2019 GF4
-KEY|asteroid_designation|2025 AA3
-KEY|asteroid_designation|2020 HE
+KEY|asteroid_designation|2021 AC2
+KEY|asteroid_designation|2008 AZ30
+KEY|asteroid_designation|NAO_EXISTE_111652
+KEY|asteroid_designation|2020 UB5
+KEY|asteroid_designation|2024 XX1
+KEY|asteroid_designation|2024 FJ4
+KEY|asteroid_designation|2025 QB12
+KEY|asteroid_designation|2010 DH77
+KEY|asteroid_designation|NAO_EXISTE_963270
+KEY|year|2066
+KEY|asteroid_designation|2019 PG1
+KEY|asteroid_designation|2021 GX12
+KEY|asteroid_designation|2022 BG3
+KEY|asteroid_designation|2024 TT1
+KEY|asteroid_designation|2023 XE1
+KEY|year|2074
+KEY|asteroid_designation|2015 HM10
+KEY|asteroid_designation|NAO_EXISTE_42332
+KEY|asteroid_designation|2020 BE8
+KEY|asteroid_designation|2023 FZ3
+KEY|asteroid_designation|2023 TK8
+KEY|asteroid_designation|2020 BX1
+KEY|asteroid_designation|2024 SO3
+KEY|asteroid_designation|2024 WU5
+KEY|asteroid_designation|2021 TP1
+KEY|asteroid_designation|2021 CZ4
+KEY|asteroid_designation|2023 LS
+KEY|asteroid_designation|408982
+KEY|asteroid_designation|NAO_EXISTE_308923
+KEY|asteroid_designation|2025 HR3
+KEY|year|2054
+KEY|asteroid_designation|141614
+KEY|asteroid_designation|2021 BA3
+KEY|asteroid_designation|2024 LW1
+KEY|asteroid_designation|NAO_EXISTE_472936
+KEY|asteroid_designation|2020 SN1
+KEY|year|2041
+KEY|asteroid_designation|NAO_EXISTE_126059
+KEY|asteroid_designation|2020 LY
+KEY|asteroid_designation|226514
+KEY|asteroid_designation|2023 BG5
+KEY|asteroid_designation|2019 QW1
+KEY|asteroid_designation|2022 QB3
+KEY|asteroid_designation|2025 QT12
+KEY|asteroid_designation|2020 CK2
+KEY|asteroid_designation|2025 BK3
+KEY|asteroid_designation|2022 KN5
+KEY|asteroid_designation|2020 XM6
+KEY|asteroid_designation|2022 WG14
+KEY|asteroid_designation|2024 DY
+KEY|asteroid_designation|2002 BJ2
+KEY|asteroid_designation|2024 RQ5
+KEY|asteroid_designation|2024 QQ1
+KEY|year|2046
+KEY|asteroid_designation|2020 JU3
+KEY|asteroid_designation|2025 EC2
+KEY|asteroid_designation|2025 QO14
+KEY|asteroid_designation|164202
+KEY|asteroid_designation|2025 CH4
+KEY|asteroid_designation|NAO_EXISTE_111261
+KEY|asteroid_designation|NAO_EXISTE_646369
+KEY|asteroid_designation|2019 CW
+KEY|year|2056
+KEY|asteroid_designation|2022 BL2
+KEY|asteroid_designation|NAO_EXISTE_479118
+KEY|asteroid_designation|NAO_EXISTE_698498
+KEY|asteroid_designation|2020 PP1
+KEY|asteroid_designation|2018 DU1
+KEY|asteroid_designation|2024 XD2
+KEY|asteroid_designation|138971
+KEY|year|1094201383
+KEY|year|2042
+KEY|asteroid_designation|2020 VW4
+KEY|asteroid_designation|501647
+KEY|asteroid_designation|2024 NT2
+KEY|asteroid_designation|2022 HA
+KEY|asteroid_designation|2025 DC36
+KEY|asteroid_designation|2020 SJ4
+KEY|asteroid_designation|2014 KA91
+KEY|asteroid_designation|2021 NQ8
+KEY|asteroid_designation|2020 HO1
+KEY|asteroid_designation|2025 TK11
+KEY|year|2081
+KEY|asteroid_designation|2023 BU5
+KEY|asteroid_designation|418416
+KEY|asteroid_designation|2024 VA3
+KEY|asteroid_designation|2010 CE55
+KEY|asteroid_designation|439877
+KEY|asteroid_designation|2022 CY2
+KEY|asteroid_designation|2020 RW6
+KEY|asteroid_designation|2025 KZ3
+KEY|asteroid_designation|2016 TG55
+KEY|year|2049
+KEY|asteroid_designation|2016 EF27
+KEY|asteroid_designation|2001 CP36
+KEY|asteroid_designation|2025 DC36
+KEY|asteroid_designation|2021 JY1
+KEY|asteroid_designation|1996 BG1
+KEY|asteroid_designation|2022 KR
+KEY|asteroid_designation|NAO_EXISTE_855425
+KEY|asteroid_designation|2021 WC3
+KEY|asteroid_designation|NAO_EXISTE_402613
+KEY|asteroid_designation|2023 AE1
+KEY|asteroid_designation|2019 AR8
+KEY|asteroid_designation|2023 HJ1
+KEY|asteroid_designation|2025 HG
+KEY|asteroid_designation|2013 SF
+KEY|asteroid_designation|2024 YM9
+KEY|asteroid_designation|2022 UE11
+KEY|asteroid_designation|2023 CL
+KEY|asteroid_designation|2015 DP155
+KEY|asteroid_designation|2024 FC6
+KEY|asteroid_designation|2024 TT1
+KEY|asteroid_designation|2022 DF26
+KEY|asteroid_designation|2015 UY66
+KEY|year|2024
+KEY|asteroid_designation|2020 OV7
+KEY|asteroid_designation|539856
+KEY|asteroid_designation|2021 EN1
+KEY|asteroid_designation|2004 XJ29
+KEY|asteroid_designation|2022 DM4
+KEY|asteroid_designation|2017 DV36
+KEY|asteroid_designation|96590
+KEY|asteroid_designation|2022 DC5
+KEY|asteroid_designation|2022 UE5
+KEY|asteroid_designation|2023 TC1
+KEY|asteroid_designation|2024 CC8
+KEY|year|2035
+KEY|asteroid_designation|2020 SP6
+KEY|asteroid_designation|2015 OM35
+KEY|asteroid_designation|2021 TE1
+KEY|asteroid_designation|2025 DR
+KEY|asteroid_designation|2023 SG4
+KEY|asteroid_designation|2024 YO2
+KEY|asteroid_designation|2021 CA1
+KEY|asteroid_designation|2025 FV7
+KEY|asteroid_designation|2024 BW17
+KEY|asteroid_designation|2024 PP2
+KEY|asteroid_designation|2011 TB4
+KEY|asteroid_designation|363831
+KEY|asteroid_designation|511808
+KEY|asteroid_designation|2021 JN7
+KEY|asteroid_designation|NAO_EXISTE_321668
+KEY|asteroid_designation|2003 LW2
+KEY|asteroid_designation|2023 XD3
+KEY|asteroid_designation|2024 GZ1
+KEY|asteroid_designation|2008 WK61
+KEY|year|2072
+KEY|asteroid_designation|2024 YL16
+KEY|asteroid_designation|2017 XA1
+KEY|asteroid_designation|385186
+KEY|year|2069
+KEY|asteroid_designation|2002 CB19
+KEY|year|2084
+KEY|asteroid_designation|2020 OP2
+KEY|asteroid_designation|162433
+KEY|asteroid_designation|2023 XK4
+KEY|asteroid_designation|2013 JR22
+KEY|asteroid_designation|2021 CU5
+KEY|year|2055
+KEY|asteroid_designation|2022 UR11
+KEY|asteroid_designation|2024 BW3
+KEY|asteroid_designation|2018 AN66
+KEY|asteroid_designation|2021 EY2
+KEY|asteroid_designation|613829
+KEY|asteroid_designation|2008 HE66
+KEY|asteroid_designation|2011 YB40
+KEY|asteroid_designation|2012 EQ10
+KEY|asteroid_designation|2020 AM3
+KEY|asteroid_designation|2022 DZ2
+KEY|asteroid_designation|2013 HO11
+KEY|asteroid_designation|2017 JB2
+KEY|asteroid_designation|2017 FU90
+KEY|asteroid_designation|2024 AE3
+KEY|year|2064
+KEY|asteroid_designation|665390
+KEY|asteroid_designation|2022 FE6
+KEY|asteroid_designation|NAO_EXISTE_37802
+KEY|asteroid_designation|2020 BF9
+KEY|asteroid_designation|2016 GH134
+KEY|asteroid_designation|2023 XO4
+KEY|asteroid_designation|2021 SM2
+KEY|asteroid_designation|2019 GV1
+KEY|asteroid_designation|2024 WA4
+KEY|asteroid_designation|2015 FG37
+KEY|asteroid_designation|2010 XG3
+KEY|year|30703355
+KEY|asteroid_designation|789058
+KEY|asteroid_designation|2016 MH1
+KEY|asteroid_designation|2008 ER
+KEY|asteroid_designation|2020 YM
+KEY|asteroid_designation|2024 UH2
+KEY|asteroid_designation|2023 RA5
+KEY|asteroid_designation|2021 CN4
+KEY|asteroid_designation|2020 WA1
+KEY|asteroid_designation|NAO_EXISTE_857779
+KEY|asteroid_designation|2023 HD7
+KEY|asteroid_designation|2023 GD1
+KEY|asteroid_designation|2020 NA1
+KEY|asteroid_designation|2018 XF2
+KEY|asteroid_designation|523625
+KEY|asteroid_designation|2020 UT3
+KEY|asteroid_designation|NAO_EXISTE_978408
+KEY|year|2066
+KEY|asteroid_designation|2023 TC1
+KEY|asteroid_designation|2015 MM116
+KEY|asteroid_designation|528807
+KEY|asteroid_designation|2021 CM7
+KEY|asteroid_designation|2021 FY2
+KEY|asteroid_designation|2020 NA1
+KEY|asteroid_designation|2023 XM13
+KEY|year|2080
+KEY|year|2075
+KEY|year|2058
+KEY|asteroid_designation|2014 ST223
+KEY|asteroid_designation|2011 PS
+KEY|asteroid_designation|2023 BS7
+KEY|year|2096
+KEY|asteroid_designation|2002 CB19
+KEY|year|2044
+KEY|asteroid_designation|2025 DJ5
+KEY|asteroid_designation|2017 KU34
+KEY|asteroid_designation|NAO_EXISTE_123756
+KEY|asteroid_designation|2006 TC8
+KEY|year|2092
+KEY|asteroid_designation|2025 RA6
+KEY|asteroid_designation|2022 AZ4
+KEY|asteroid_designation|2024 XW
+KEY|asteroid_designation|2024 US5
+KEY|asteroid_designation|2021 JM1
+KEY|asteroid_designation|494710
+KEY|asteroid_designation|3122
+KEY|asteroid_designation|2023 NT
+KEY|asteroid_designation|2024 YG1
+KEY|asteroid_designation|2019 FQ
+KEY|asteroid_designation|2009 HU77
+KEY|asteroid_designation|2023 TY19
+KEY|asteroid_designation|2016 RA34
+KEY|asteroid_designation|2020 WH4
+KEY|asteroid_designation|2019 DB
+KEY|asteroid_designation|2012 ER14
+KEY|asteroid_designation|2020 TV8
+KEY|asteroid_designation|NAO_EXISTE_373636
+KEY|asteroid_designation|2019 MG2
+KEY|asteroid_designation|2022 GG1
+KEY|asteroid_designation|2018 GZ
+KEY|asteroid_designation|2024 XC4
+KEY|asteroid_designation|497232
+KEY|asteroid_designation|2019 LR4
+KEY|asteroid_designation|2024 PK4
+KEY|asteroid_designation|2021 UC5
+KEY|asteroid_designation|2021 GR2
+KEY|asteroid_designation|2022 LQ3
+KEY|asteroid_designation|2023 BF6
+KEY|asteroid_designation|2022 SH21
+KEY|asteroid_designation|2021 UE10
+KEY|asteroid_designation|2021 VH2
+KEY|asteroid_designation|2020 BX1
+KEY|asteroid_designation|2025 AB
+KEY|asteroid_designation|2023 LG2
+KEY|asteroid_designation|NAO_EXISTE_338372
+KEY|asteroid_designation|2015 PR56
+KEY|asteroid_designation|NAO_EXISTE_957942
+KEY|asteroid_designation|2024 PN
+KEY|asteroid_designation|2020 PC
+KEY|asteroid_designation|2021 UE10
+KEY|asteroid_designation|2019 DA1
+KEY|asteroid_designation|2025 DM2
+KEY|asteroid_designation|2016 VN1
+KEY|asteroid_designation|2024 LL18
+KEY|asteroid_designation|494880
+KEY|asteroid_designation|2019 QW1
+KEY|asteroid_designation|2022 HK2
+KEY|asteroid_designation|NAO_EXISTE_15663
+KEY|asteroid_designation|NAO_EXISTE_720783
+KEY|asteroid_designation|2020 TP1
+KEY|asteroid_designation|NAO_EXISTE_426877
+KEY|asteroid_designation|2019 CW
+KEY|asteroid_designation|2024 RD13
+KEY|asteroid_designation|2020 GN
+KEY|asteroid_designation|2021 SM5
+KEY|asteroid_designation|2021 UG11
+KEY|asteroid_designation|2021 RH5
+KEY|asteroid_designation|2021 BA2
+KEY|asteroid_designation|2021 HW1
+KEY|asteroid_designation|2004 GD
+KEY|asteroid_designation|2021 OF
+KEY|asteroid_designation|NAO_EXISTE_359793
+KEY|asteroid_designation|137108
+KEY|asteroid_designation|2024 LE4
+KEY|asteroid_designation|2020 HQ8
+KEY|asteroid_designation|2016 VP1
+KEY|asteroid_designation|2024 BA16
+KEY|asteroid_designation|2020 DP14
+KEY|asteroid_designation|2017 DV36
+KEY|asteroid_designation|2000 CM33
+KEY|asteroid_designation|2018 TD2
+KEY|asteroid_designation|162361
+KEY|asteroid_designation|NAO_EXISTE_52182
+KEY|asteroid_designation|2018 XC2
+KEY|year|2070
+KEY|asteroid_designation|2020 JF1
+KEY|asteroid_designation|23714
+KEY|asteroid_designation|2003 LW2
+KEY|asteroid_designation|2024 YS6
+KEY|year|2052
+KEY|asteroid_designation|2016 LK49
+KEY|asteroid_designation|2010 UX7
+KEY|asteroid_designation|2021 PM23
+KEY|year|2051
+KEY|asteroid_designation|2023 XL2
+KEY|asteroid_designation|2021 AH26
+KEY|asteroid_designation|2019 OL
+KEY|asteroid_designation|NAO_EXISTE_347057
+KEY|asteroid_designation|2018 QQ
+KEY|asteroid_designation|2020 NC
+KEY|asteroid_designation|2022 WH3
+KEY|asteroid_designation|2022 VM2
+KEY|asteroid_designation|152754
+KEY|asteroid_designation|2024 YM7
+KEY|asteroid_designation|2011 DS
+KEY|asteroid_designation|2022 SP5
+KEY|asteroid_designation|2023 EY1
+KEY|asteroid_designation|2024 ED2
+KEY|asteroid_designation|2023 VK9
+KEY|asteroid_designation|2012 XO134
+KEY|asteroid_designation|2021 JH5
+KEY|asteroid_designation|NAO_EXISTE_478517
+KEY|asteroid_designation|2020 HX5
+KEY|asteroid_designation|NAO_EXISTE_783735
+KEY|asteroid_designation|NAO_EXISTE_30965
+KEY|asteroid_designation|2019 UG
+KEY|asteroid_designation|2025 FY5
+KEY|asteroid_designation|2024 TA22
+KEY|year|2073
+KEY|asteroid_designation|2023 EB2
+KEY|asteroid_designation|NAO_EXISTE_443493
+KEY|asteroid_designation|2013 HG20
+KEY|asteroid_designation|2020 TG7
+KEY|asteroid_designation|2022 UU9
+KEY|asteroid_designation|NAO_EXISTE_559551
+KEY|asteroid_designation|2021 JT1
+KEY|asteroid_designation|2010 XA68
+KEY|asteroid_designation|417816
+KEY|asteroid_designation|2019 FH1
+KEY|asteroid_designation|2025 QV7
+KEY|asteroid_designation|2021 AY6
+KEY|year|2030
+KEY|asteroid_designation|2023 BO7
+KEY|asteroid_designation|2024 CL2
+KEY|asteroid_designation|2011 GP44
+KEY|asteroid_designation|2022 EN4
+KEY|year|2087
+KEY|year|2037
+KEY|asteroid_designation|2004 RS25
+KEY|asteroid_designation|2022 KE6
+KEY|asteroid_designation|2025 SR
+KEY|asteroid_designation|2024 UM4
+KEY|asteroid_designation|2021 XY5
+KEY|asteroid_designation|2024 MP2
+KEY|asteroid_designation|2020 SY4
+KEY|asteroid_designation|2021 JH5
+KEY|asteroid_designation|2022 KG
+KEY|asteroid_designation|NAO_EXISTE_761221
+KEY|asteroid_designation|2023 VQ4
+KEY|asteroid_designation|2021 VH2
+KEY|year|2036
+KEY|asteroid_designation|2014 BP8
+KEY|asteroid_designation|2021 TP114
+KEY|asteroid_designation|2013 VO5
+KEY|asteroid_designation|2021 KH3
+KEY|asteroid_designation|376848
+KEY|asteroid_designation|2025 RA1
+KEY|asteroid_designation|2025 HR3
+KEY|asteroid_designation|2021 JO6
+KEY|asteroid_designation|2025 FH4
+KEY|asteroid_designation|2024 LW1
+KEY|asteroid_designation|2024 XK
+KEY|asteroid_designation|2024 BW4
+KEY|asteroid_designation|NAO_EXISTE_4951
+KEY|asteroid_designation|2021 JE1
+KEY|asteroid_designation|2024 BE4
+KEY|asteroid_designation|2008 LD
+KEY|year|2088
+KEY|asteroid_designation|2010 MD127
+KEY|asteroid_designation|2021 SC3
+KEY|asteroid_designation|NAO_EXISTE_904402
+KEY|year|2090
+KEY|asteroid_designation|2021 RW5
+KEY|asteroid_designation|2020 WQ4
+KEY|asteroid_designation|2024 UR4
+KEY|asteroid_designation|2024 BT3
+KEY|asteroid_designation|2015 DZ155
+KEY|year|2024
+KEY|asteroid_designation|2021 XW
+KEY|asteroid_designation|2010 GL23
+KEY|asteroid_designation|2023 TV
+KEY|asteroid_designation|NAO_EXISTE_954801
+KEY|asteroid_designation|2022 MS
+KEY|asteroid_designation|2012 FH38
+KEY|asteroid_designation|2022 MZ1
+KEY|asteroid_designation|2010 RX30
+KEY|asteroid_designation|2024 XP4
+KEY|asteroid_designation|357022
+KEY|asteroid_designation|2025 CQ
+KEY|asteroid_designation|2024 LE4
+KEY|asteroid_designation|2018 HU3
+KEY|asteroid_designation|2020 BD5
+KEY|asteroid_designation|2004 KA
+KEY|asteroid_designation|2022 WE8
+KEY|asteroid_designation|2021 RH1
+KEY|asteroid_designation|2025 MC1
+KEY|asteroid_designation|2022 UV9
+KEY|asteroid_designation|2021 UB4
+KEY|asteroid_designation|2006 SY5
+KEY|asteroid_designation|2018 WC
+KEY|asteroid_designation|2025 TV10
+KEY|asteroid_designation|2023 SK7
+KEY|year|2035
+KEY|asteroid_designation|612801
+KEY|year|2034
+KEY|asteroid_designation|2022 UA1
+KEY|asteroid_designation|2015 HZ116
+KEY|asteroid_designation|2024 NM
+KEY|asteroid_designation|1998 LE
+KEY|asteroid_designation|NAO_EXISTE_980824
+KEY|year|2094
+KEY|year|2083
+KEY|asteroid_designation|2018 AJ3
+KEY|asteroid_designation|2024 OY1
+KEY|asteroid_designation|2025 QB1
+KEY|asteroid_designation|2020 NH1
+KEY|asteroid_designation|2022 KL1
+KEY|asteroid_designation|2022 EN4
+KEY|asteroid_designation|2016 YL3
+KEY|asteroid_designation|2021 VU8
+KEY|asteroid_designation|2021 TQ8
+KEY|asteroid_designation|NAO_EXISTE_17384
+KEY|asteroid_designation|2023 FU2
+KEY|asteroid_designation|2021 FP2
+KEY|asteroid_designation|2014 AW32
+KEY|asteroid_designation|2003 HM
+KEY|asteroid_designation|2020 CB3
+KEY|asteroid_designation|2024 TR9
+KEY|year|2029
+KEY|asteroid_designation|2023 RA4
+KEY|year|614515258
+KEY|asteroid_designation|2021 CR9
+KEY|asteroid_designation|2022 JA1
+KEY|asteroid_designation|2009 PC
+KEY|asteroid_designation|2016 EM27
+KEY|asteroid_designation|NAO_EXISTE_268331
+KEY|asteroid_designation|2023 RJ6
+KEY|asteroid_designation|2023 VE8
+KEY|asteroid_designation|2022 FH1
+KEY|asteroid_designation|2025 GJ1
+KEY|asteroid_designation|2024 XK6
+KEY|asteroid_designation|NAO_EXISTE_304345
+KEY|asteroid_designation|2020 EH
+KEY|asteroid_designation|2006 VG13
+KEY|asteroid_designation|2012 KT42
+KEY|asteroid_designation|2021 BQ
+KEY|asteroid_designation|536531
+KEY|asteroid_designation|2018 XH2
+KEY|asteroid_designation|2006 UQ17
+KEY|asteroid_designation|2025 HB
+KEY|asteroid_designation|2023 BN1
+KEY|asteroid_designation|2021 CM4
+KEY|asteroid_designation|2017 KU4
+KEY|asteroid_designation|2003 SF
+KEY|year|2039
+KEY|asteroid_designation|500094
+KEY|asteroid_designation|2021 XE6
+KEY|asteroid_designation|2013 AT72
+KEY|year|2093
+KEY|asteroid_designation|2014 SX261
+KEY|asteroid_designation|2021 OB1
+KEY|asteroid_designation|NAO_EXISTE_797454
+KEY|asteroid_designation|2011 NZ
+KEY|asteroid_designation|2024 CQ4
+KEY|asteroid_designation|2023 BS7
+KEY|asteroid_designation|2024 JO3
+KEY|year|2047
+KEY|asteroid_designation|2019 MR3
+KEY|asteroid_designation|2024 PP2
+KEY|asteroid_designation|2021 UG11
+KEY|year|2025
+KEY|asteroid_designation|2022 TH3
+KEY|year|2071
+KEY|asteroid_designation|2024 LA
+KEY|asteroid_designation|2015 TX24
+KEY|asteroid_designation|2024 XV5
+KEY|asteroid_designation|2017 KU4
+KEY|asteroid_designation|2022 ET
+KEY|asteroid_designation|2023 VA4
+KEY|asteroid_designation|2005 WA1
+KEY|asteroid_designation|NAO_EXISTE_947443
+KEY|asteroid_designation|NAO_EXISTE_400790
+KEY|asteroid_designation|2023 GQ1
+KEY|asteroid_designation|2023 UR7
+KEY|asteroid_designation|2025 KD
+KEY|asteroid_designation|2001 VE2
+KEY|asteroid_designation|2020 UL2
+KEY|asteroid_designation|2002 VX91
+KEY|asteroid_designation|2025 AQ1
+KEY|asteroid_designation|2021 BC2
+KEY|asteroid_designation|2018 FV
+KEY|asteroid_designation|2021 QO2
+KEY|asteroid_designation|2025 RA1
+KEY|asteroid_designation|2021 TS15
+KEY|asteroid_designation|2015 BT515
+KEY|asteroid_designation|2011 GP44
+KEY|asteroid_designation|2021 EJ3
+KEY|asteroid_designation|2017 WA15
+KEY|asteroid_designation|2018 LJ1
+KEY|asteroid_designation|2021 WH
+KEY|asteroid_designation|2025 QB12
+KEY|asteroid_designation|2024 KF
+KEY|asteroid_designation|2015 WX1
+KEY|asteroid_designation|2021 AK4
+KEY|asteroid_designation|2022 OR
+KEY|asteroid_designation|NAO_EXISTE_688448
+KEY|asteroid_designation|2021 KD16
+KEY|year|2090
+KEY|asteroid_designation|NAO_EXISTE_418935
+KEY|asteroid_designation|2020 MA
+KEY|asteroid_designation|2020 UP6
+KEY|asteroid_designation|2017 TE2
+KEY|asteroid_designation|2023 YR1
+KEY|asteroid_designation|NAO_EXISTE_256302
+KEY|asteroid_designation|2022 WC11
+KEY|asteroid_designation|NAO_EXISTE_908042
+KEY|asteroid_designation|2020 CJ
+KEY|asteroid_designation|2004 XG29
+KEY|asteroid_designation|2023 RY1
+KEY|asteroid_designation|2020 YO
+KEY|asteroid_designation|2024 UD26
+KEY|asteroid_designation|2014 HK2
+KEY|asteroid_designation|2019 JU5
+KEY|asteroid_designation|2020 QF5
+KEY|asteroid_designation|2015 DP155
+KEY|asteroid_designation|2023 BF6
+KEY|asteroid_designation|2024 XX1
+KEY|asteroid_designation|NAO_EXISTE_564593
+KEY|asteroid_designation|2004 LB
+KEY|asteroid_designation|2021 HM2
+KEY|asteroid_designation|2024 JT3
+KEY|asteroid_designation|2019 XB3
+KEY|asteroid_designation|2021 EY2
+KEY|asteroid_designation|2023 BO7
+KEY|asteroid_designation|2016 BE
+KEY|asteroid_designation|2022 GL1
+KEY|asteroid_designation|2021 TC15
+KEY|asteroid_designation|2017 BL123
+KEY|year|2061
+KEY|asteroid_designation|2003 TG2
+KEY|asteroid_designation|2018 BV
+KEY|asteroid_designation|2021 TT1
+KEY|asteroid_designation|2004 WK1
+KEY|asteroid_designation|2022 UK1
+KEY|asteroid_designation|614521
+KEY|asteroid_designation|2020 MA4
+KEY|asteroid_designation|2019 LR4
+KEY|asteroid_designation|2015 BR510
+KEY|asteroid_designation|2024 YW5
+KEY|asteroid_designation|2020 FR5
+KEY|asteroid_designation|2023 UJ3
+KEY|asteroid_designation|NAO_EXISTE_811657
+KEY|year|2089
+KEY|asteroid_designation|2016 JT33
+KEY|asteroid_designation|2008 WK61
+KEY|asteroid_designation|2023 HS3
+KEY|asteroid_designation|2020 NH1
+KEY|asteroid_designation|2014 EA49
+KEY|asteroid_designation|2024 CH11
+KEY|asteroid_designation|2023 GL
+KEY|asteroid_designation|2021 JF7
+KEY|asteroid_designation|357022
+KEY|asteroid_designation|2018 BP3
+KEY|year|2045
+KEY|asteroid_designation|2018 ED4
+KEY|asteroid_designation|NAO_EXISTE_589900
+KEY|year|2022
+KEY|asteroid_designation|2008 AG1
+KEY|asteroid_designation|2021 UQ
+KEY|asteroid_designation|2018 BJ5
+KEY|asteroid_designation|2020 JE
+KEY|asteroid_designation|2008 FW5
+KEY|asteroid_designation|2022 GD1
+KEY|asteroid_designation|2020 YT4
+KEY|asteroid_designation|2025 MY89
+KEY|asteroid_designation|2014 EB49
+KEY|asteroid_designation|2022 NP
+KEY|asteroid_designation|2021 GC8
+KEY|asteroid_designation|NAO_EXISTE_907196
+KEY|year|2100
+KEY|asteroid_designation|2021 EN5
+KEY|year|2068
+KEY|year|2032
+KEY|asteroid_designation|2014 EA49
+KEY|asteroid_designation|2017 SF14
+KEY|asteroid_designation|2015 AP44
+KEY|asteroid_designation|2017 QO17
+KEY|asteroid_designation|2022 QU3
+KEY|asteroid_designation|2025 AB
+KEY|asteroid_designation|NAO_EXISTE_994958
+KEY|asteroid_designation|2018 SN2
+KEY|asteroid_designation|2024 XW
+KEY|asteroid_designation|2015 AC44
+KEY|asteroid_designation|2024 ED2
+KEY|asteroid_designation|2021 BA3
+KEY|asteroid_designation|2022 KO5
+KEY|asteroid_designation|2021 BY2
+KEY|asteroid_designation|2005 NE7
+KEY|asteroid_designation|2023 RE
+KEY|asteroid_designation|2013 PJ10
+KEY|year|2099
+KEY|asteroid_designation|2024 FJ4
+KEY|asteroid_designation|1999 RA32
+KEY|asteroid_designation|2017 FB157
+KEY|asteroid_designation|2022 FQ2
+KEY|year|1616787426
+KEY|asteroid_designation|2021 RP9
+KEY|asteroid_designation|NAO_EXISTE_82767
+KEY|asteroid_designation|2022 OO2
+KEY|asteroid_designation|2025 DM2
+KEY|asteroid_designation|2025 AE2
+KEY|asteroid_designation|NAO_EXISTE_486064
+KEY|asteroid_designation|2017 YK1
+KEY|year|2020
+KEY|asteroid_designation|NAO_EXISTE_137244
+KEY|asteroid_designation|2023 XA
+KEY|asteroid_designation|2022 ME2
+KEY|asteroid_designation|2022 AK5
+KEY|asteroid_designation|2019 FQ1
+KEY|asteroid_designation|NAO_EXISTE_962976
+KEY|asteroid_designation|2020 SR2
+KEY|asteroid_designation|2014 LZ20
+KEY|asteroid_designation|2018 GW3
+KEY|asteroid_designation|2021 GT
+KEY|asteroid_designation|2015 BZ310
+KEY|asteroid_designation|2020 RG5
+KEY|asteroid_designation|838181
+KEY|asteroid_designation|2023 GY
+KEY|asteroid_designation|2025 AZ
+KEY|asteroid_designation|2021 UA2
 KEY|year|2043
-KEY|asteroid_designation|2021 SF
-KEY|asteroid_designation|2015 BC
-KEY|asteroid_designation|2020 GS2
-KEY|asteroid_designation|2020 HF3
-KEY|asteroid_designation|NAO_EXISTE_660579
-KEY|asteroid_designation|2022 UD13
-KEY|asteroid_designation|2023 MT4
-KEY|asteroid_designation|2024 ST2
-KEY|asteroid_designation|2022 SQ5
-KEY|asteroid_designation|2018 JT2
-KEY|asteroid_designation|2016 WG
+KEY|year|2060
+KEY|asteroid_designation|2020 DE1
+KEY|asteroid_designation|2022 OV
+KEY|asteroid_designation|2022 JH
+KEY|asteroid_designation|2021 CQ4
+KEY|asteroid_designation|164202
+KEY|asteroid_designation|2024 LE4
+KEY|asteroid_designation|NAO_EXISTE_149125
+KEY|year|2031
+KEY|asteroid_designation|2016 CO195
+KEY|asteroid_designation|2021 AD4
+KEY|asteroid_designation|2021 RX2
+KEY|asteroid_designation|NAO_EXISTE_558596
+KEY|year|2067
+KEY|asteroid_designation|2025 MY1
+KEY|asteroid_designation|2010 GT7
+KEY|asteroid_designation|2016 BZ14
+KEY|asteroid_designation|2016 XE
+KEY|asteroid_designation|2022 JE1
+KEY|asteroid_designation|2024 TP8
+KEY|asteroid_designation|NAO_EXISTE_285715
+KEY|asteroid_designation|2013 HO11
+KEY|asteroid_designation|2018 NC
+KEY|asteroid_designation|2022 WO7
+KEY|asteroid_designation|2025 SQ10
+KEY|asteroid_designation|NAO_EXISTE_538621
+KEY|asteroid_designation|2022 SE
+KEY|asteroid_designation|2023 GY
+KEY|asteroid_designation|2022 QE265
+KEY|asteroid_designation|2022 WE
+KEY|asteroid_designation|2010 RA91
+KEY|asteroid_designation|25143
+KEY|asteroid_designation|2022 SV55
+KEY|asteroid_designation|2019 JR7
+KEY|asteroid_designation|2020 CA1
+KEY|year|2060
+KEY|asteroid_designation|2025 QU2
+KEY|asteroid_designation|2024 TA7
+KEY|asteroid_designation|385402
+KEY|asteroid_designation|791983
+KEY|year|639594144
+KEY|asteroid_designation|528857
+KEY|asteroid_designation|2019 NN3
+KEY|asteroid_designation|2011 TB4
+KEY|asteroid_designation|NAO_EXISTE_633220
+KEY|asteroid_designation|2020 WG
+KEY|asteroid_designation|2022 QQ
+KEY|asteroid_designation|2024 YC1
+KEY|asteroid_designation|2021 RO10
+KEY|year|2065
+KEY|asteroid_designation|2023 JE1
+KEY|asteroid_designation|2020 BJ
+KEY|asteroid_designation|2022 DL2
+KEY|asteroid_designation|2018 FS3
+KEY|asteroid_designation|2021 TS15
+KEY|asteroid_designation|2002 BM5
+KEY|asteroid_designation|2016 TQ54
+KEY|asteroid_designation|NAO_EXISTE_285951
+KEY|asteroid_designation|2017 YQ5
+KEY|asteroid_designation|2021 RO10
+KEY|asteroid_designation|2013 AQ27
+KEY|asteroid_designation|2023 TL2
+KEY|asteroid_designation|424482
+KEY|asteroid_designation|2025 KD
+KEY|asteroid_designation|2017 VT13
+KEY|asteroid_designation|2025 BQ7
+KEY|asteroid_designation|2019 KW6
+KEY|asteroid_designation|2016 UA
+KEY|year|2093
+KEY|asteroid_designation|511777
+KEY|asteroid_designation|2003 AM4
+KEY|asteroid_designation|2004 GD
+KEY|asteroid_designation|329571
+KEY|asteroid_designation|NAO_EXISTE_561737
+KEY|year|1089736135
+KEY|asteroid_designation|2025 CQ2
+KEY|asteroid_designation|2010 RA91
+KEY|asteroid_designation|2019 GK1
+KEY|asteroid_designation|2024 OL
+KEY|asteroid_designation|2022 UN12
+KEY|asteroid_designation|2008 TQ26
+KEY|year|2026
+KEY|year|2038
+KEY|asteroid_designation|2025 HZ1
+KEY|asteroid_designation|2016 UC57
+KEY|asteroid_designation|2022 DR
+KEY|asteroid_designation|2005 TP
+KEY|asteroid_designation|2023 TO
+KEY|asteroid_designation|NAO_EXISTE_988996
+KEY|year|2040
+KEY|year|2062
+KEY|asteroid_designation|2023 NQ1
+KEY|asteroid_designation|2016 JX24
+KEY|asteroid_designation|2024 VF1
+KEY|asteroid_designation|2015 KG158
+KEY|asteroid_designation|693691
+KEY|asteroid_designation|2020 HN4
+KEY|asteroid_designation|2015 TY178
+KEY|asteroid_designation|2001 CP36
+KEY|asteroid_designation|NAO_EXISTE_264045
+KEY|asteroid_designation|NAO_EXISTE_571828
+KEY|asteroid_designation|2022 JA1
+KEY|asteroid_designation|2P
+KEY|year|2044
+KEY|asteroid_designation|2022 JE1
+KEY|year|2094
+KEY|year|2053
+KEY|asteroid_designation|2021 NM39
+KEY|asteroid_designation|2017 SH10
+KEY|asteroid_designation|2014 NA64
+KEY|asteroid_designation|2025 DK3

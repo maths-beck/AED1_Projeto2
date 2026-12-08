@@ -42,7 +42,7 @@ bool persistencia_criar_pastas(const char *caminho) {
     for (char *barra = strchr(pasta + 1, '/'); barra != NULL; barra = strchr(barra + 1, '/')) {
         *barra = '\0';
         if (mkdir(pasta, 0755) != 0 && errno != EEXIST) {
-            fprintf(stderr, "erro: nao foi possivel criar a pasta '%s'\n", pasta);
+            fprintf(stderr, "Erro: nao foi possivel criar a pasta '%s'\n", pasta);
             return false;
         }
         *barra = '/';
@@ -99,7 +99,7 @@ bool persistencia_salvar(const char *caminho, METADADOS_INDICE *meta, const Indi
     }
     arquivo = fopen(caminho, "wb");
     if (arquivo == NULL) {
-        fprintf(stderr, "erro: nao foi possivel criar o indice '%s'\n", caminho);
+        fprintf(stderr, "Erro: nao foi possivel criar o indice '%s'\n", caminho);
         return false;
     }
     setvbuf(arquivo, NULL, _IOFBF, TAMANHO_BUFFER);
@@ -111,7 +111,7 @@ bool persistencia_salvar(const char *caminho, METADADOS_INDICE *meta, const Indi
         ok = false;
     }
     if (!ok) {
-        fprintf(stderr, "erro: falha ao gravar o indice '%s'\n", caminho);
+        fprintf(stderr, "Erro: falha ao gravar o indice '%s'\n", caminho);
         remove(caminho); // não deixa um índice pela metade
     }
     return ok;
@@ -163,20 +163,20 @@ Indice *persistencia_carregar(const char *caminho, METADADOS_INDICE *meta) {
     }
     arquivo = fopen(caminho, "rb");
     if (arquivo == NULL) {
-        fprintf(stderr, "erro: nao foi possivel abrir o indice '%s'\n", caminho);
+        fprintf(stderr, "Erro: nao foi possivel abrir o indice '%s'\n", caminho);
         return NULL;
     }
     setvbuf(arquivo, NULL, _IOFBF, TAMANHO_BUFFER);
 
     if (!le_cabecalho(arquivo, meta)) {
-        fprintf(stderr, "erro: '%s' nao e um arquivo de indice valido\n", caminho);
+        fprintf(stderr, "Erro: '%s' nao e um arquivo de indice valido\n", caminho);
     } else {
         indice = indice_carregar(meta->arvore, meta->tipo_chave, (long)meta->quantidade_chaves, arquivo);
         // a árvore reconstruída precisa ter a altura do cabeçalho, e o
         // arquivo precisa terminar com o marcador de fim
         if (indice == NULL || indice_altura(indice) != meta->altura ||
             !confere_magico(arquivo, MAGICO_FIM) || fgetc(arquivo) != EOF) {
-            fprintf(stderr, "erro: indice '%s' corrompido ou incompleto\n", caminho);
+            fprintf(stderr, "Erro: indice '%s' corrompido ou incompleto\n", caminho);
             indice_destruir(indice);
             indice = NULL;
         }
@@ -192,21 +192,21 @@ bool persistencia_compativel(const METADADOS_INDICE *meta, const READER *reader,
         return false;
     }
     if (strcmp(meta->reader, reader_nome(reader)) != 0) {
-        fprintf(stderr, "erro: indice construido com --reader %s, nao %s\n", meta->reader, reader_nome(reader));
+        fprintf(stderr, "Erro: indice construido com --reader %s, nao %s\n", meta->reader, reader_nome(reader));
         return false;
     }
     if (strcmp(meta->cabecalho, reader_cabecalho(reader)) != 0) {
-        fprintf(stderr, "erro: o cabecalho de '%s' difere do usado no indice\n", caminho_dados);
+        fprintf(stderr, "Erro: o cabecalho de '%s' difere do usado no indice\n", caminho_dados);
         return false;
     }
     if (!persistencia_identificar_dados(caminho_dados, &atual)) {
-        fprintf(stderr, "erro: nao foi possivel consultar '%s'\n", caminho_dados);
+        fprintf(stderr, "Erro: nao foi possivel consultar '%s'\n", caminho_dados);
         return false;
     }
     if (atual.tamanho_dados != meta->tamanho_dados ||
         atual.modificacao_segundos != meta->modificacao_segundos ||
         atual.modificacao_nanos != meta->modificacao_nanos) {
-        fprintf(stderr, "erro: '%s' foi alterado depois da indexacao (indice construido sobre '%s'); "
+        fprintf(stderr, "Erro: '%s' foi alterado depois da indexacao (indice construido sobre '%s'); "
                         "reconstrua o indice\n", caminho_dados, meta->arquivo_dados);
         return false;
     }

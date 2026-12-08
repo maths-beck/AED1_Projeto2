@@ -1,4 +1,9 @@
-/* Roda os experimentos e grava os dados brutos */
+/* Roda os experimentos e grava os dados brutos de cada repetição em
+   experimentos/dados/ (construcao.csv, busca.csv e ambiente.txt).
+   Deve ser executado na raiz do projeto, depois de make e de ./gerar_consultas.
+   A ordem das três árvores é sorteada a cada repetição; na busca, confere que
+   as três exportaram exatamente o mesmo arquivo. Nenhuma estatística é
+   calculada aqui: média, desvio padrão e teste t são feitos sobre os CSVs. */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -23,9 +28,18 @@ typedef struct {
     const char *complexa[2];     // índices da busca complexa
 } DATASET;
 
-static const DATASET DATASETS[] = {{"nasa", "dados/asteroids.csv", {10000, 20000, 40000, 0}, {"year", "asteroid_designation"}, 
-{"asteroid_designation", NULL}, {"asteroid_designation", "year"}}, {"imoveis", "dados/imoveis.csv", {100000, 200000, 400000, 0},
- {"municipio", "rip_imovel"}, {"municipio", NULL}, {"rip_imovel", "municipio"}},};
+static const DATASET DATASETS[] = {
+    {"nasa", "dados/asteroids.csv",
+     {10000, 20000, 40000, 0},
+     {"year", "asteroid_designation"},
+     {"asteroid_designation", NULL},
+     {"asteroid_designation", "year"}},
+    {"imoveis", "dados/imoveis.csv",
+     {100000, 200000, 400000, 0},
+     {"municipio", "rip_imovel"},
+     {"municipio", NULL},
+     {"rip_imovel", "municipio"}},
+};
 static const int N_SIMPLES[] = {1, 10, 100, 1000};
 static const int N_COMPLEXA[] = {10, 100, 1000};
 
@@ -50,8 +64,8 @@ static const char *metrica(const METRICAS_SAIDA *m, const char *nome) {
     return "";
 }
 
-// Executa o comando com popen e guarda as linhas NOME=VALOR. 
-// para se ./trabalho não terminar com STATUS=OK
+// Executa o comando com popen e guarda as linhas NOME=VALOR.
+// Encerra o programa se ./trabalho não terminar com STATUS=OK
 static void roda(const char *cmd, METRICAS_SAIDA *m) {
     char linha[256];
     FILE *p = popen(cmd, "r");
@@ -148,6 +162,7 @@ static void registra_ambiente(int reps) {
     anota(f, "sistema", "uname -srvmo");
     anota(f, "cpu", "lscpu | grep 'Model name' | sed 's/.*: *//'");
     anota(f, "memoria", "free -h | awk '/Mem/{print $2}'");
+    anota(f, "disco", "df -hT . | awk 'NR==2{print $2, $3}'");
     anota(f, "compilador", "gcc --version | head -1");
     anota(f, "flags", "grep '^CFLAGS' Makefile");
     fprintf(f, "repeticoes: %d\nsemente da ordem: %d\n", reps, SEMENTE);
@@ -287,10 +302,21 @@ int main(int argc, char *argv[]) {
     divergencias = busca(csv, reps);
     fclose(csv);
 
+    // o resultado da validação fica registrado junto com o ambiente
+    csv = fopen(BASE "/dados/ambiente.txt", "a");
     if (divergencias == 0) {
         printf("saidas iguais nas tres arvores\n");
+        if (csv != NULL) {
+            fprintf(csv, "validacao: saidas da busca identicas nas tres arvores em todas as repeticoes\n");
+        }
     } else {
         printf("ATENCAO: %d configuracoes com saidas diferentes\n", divergencias);
+        if (csv != NULL) {
+            fprintf(csv, "validacao: %d configuracoes com saidas diferentes\n", divergencias);
+        }
+    }
+    if (csv != NULL) {
+        fclose(csv);
     }
     return divergencias == 0 ? EXIT_SUCCESS : EXIT_FAILURE;
 }

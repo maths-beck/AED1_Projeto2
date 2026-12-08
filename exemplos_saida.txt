@@ -1,5 +1,6 @@
 make: Nothing to be done for 'all'.
 === Asteroides: indexacao ===
+$ ./trabalho --mode index --reader nasa --input dados/asteroids.csv --tree avl --key year --index indices/ano.avl.idx --limit 0
 STATUS=OK
 TREE=avl
 KEY=year
@@ -10,10 +11,11 @@ TREE_HEIGHT=7
 INSERT_COMPARISONS=431879
 ROTATIONS=74
 RECOLORS=0
-READ_MS=151.962
-BUILD_MS=6.090
-SAVE_INDEX_MS=2.287
-TOTAL_MS=169.340
+READ_MS=175.221799
+BUILD_MS=5.346500
+SAVE_INDEX_MS=4.808000
+TOTAL_MS=191.224799
+$ ./trabalho --mode index --reader nasa --input dados/asteroids.csv --tree rubro_negra --key on_sentry_list --index indices/sentry.rb.idx --limit 0
 STATUS=OK
 TREE=rubro_negra
 KEY=on_sentry_list
@@ -24,37 +26,40 @@ TREE_HEIGHT=2
 INSERT_COMPARISONS=173215
 ROTATIONS=1
 RECOLORS=3
-READ_MS=152.673
-BUILD_MS=4.916
-SAVE_INDEX_MS=2.244
-TOTAL_MS=168.672
+READ_MS=187.240200
+BUILD_MS=4.831200
+SAVE_INDEX_MS=2.960300
+TOTAL_MS=201.301700
 === Asteroides: busca simples ===
+$ ./trabalho --mode search --reader nasa --input dados/asteroids.csv --index indices/ano.avl.idx --query consultas/anos.txt --output resultados/anos.csv
 STATUS=OK
 INDEX_COUNT=1
 QUERY_KEYS=2
 SEARCH_COMPARISONS=10
 MATCHED_OFFSETS=2137
 OUTPUT_RECORDS=2137
-LOAD_INDEX_MS=1.941
-SEARCH_MS=0.000
-DEDUP_MS=0.087
-FETCH_MS=3.878
-WRITE_MS=0.885
-TOTAL_MS=7.080
+LOAD_INDEX_MS=1.695100
+SEARCH_MS=0.000600
+DEDUP_MS=0.063900
+FETCH_MS=6.327000
+WRITE_MS=4.692400
+TOTAL_MS=13.086000
 === Asteroides: busca complexa ===
+$ ./trabalho --mode search --reader nasa --input dados/asteroids.csv --index indices/ano.avl.idx --index indices/sentry.rb.idx --query consultas/multiplas.txt --output resultados/multiplas.csv
 STATUS=OK
 INDEX_COUNT=2
 QUERY_KEYS=2
 SEARCH_COMPARISONS=7
 MATCHED_OFFSETS=6383
 OUTPUT_RECORDS=6306
-LOAD_INDEX_MS=4.090
-SEARCH_MS=0.001
-DEDUP_MS=0.267
-FETCH_MS=18.281
-WRITE_MS=2.792
-TOTAL_MS=26.204
+LOAD_INDEX_MS=3.212300
+SEARCH_MS=0.001000
+DEDUP_MS=0.196200
+FETCH_MS=20.436700
+WRITE_MS=8.242400
+TOTAL_MS=32.643200
 === Imoveis: indexacao ===
+$ ./trabalho --mode index --reader imoveis --input dados/imoveis.csv --tree abb --key uf --index indices/uf.abb.idx --limit 0
 STATUS=OK
 TREE=abb
 KEY=uf
@@ -65,10 +70,11 @@ TREE_HEIGHT=8
 INSERT_COMPARISONS=2804570
 ROTATIONS=0
 RECOLORS=0
-READ_MS=1638.988
-BUILD_MS=79.555
-SAVE_INDEX_MS=20.276
-TOTAL_MS=1944.871
+READ_MS=1731.182196
+BUILD_MS=58.282100
+SAVE_INDEX_MS=21.160300
+TOTAL_MS=1908.332296
+$ ./trabalho --mode index --reader imoveis --input dados/imoveis.csv --tree avl --key municipio --index indices/municipio.avl.idx --limit 0
 STATUS=OK
 TREE=avl
 KEY=municipio
@@ -79,33 +85,35 @@ TREE_HEIGHT=14
 INSERT_COMPARISONS=5558354
 ROTATIONS=2319
 RECOLORS=0
-READ_MS=1392.411
-BUILD_MS=101.384
-SAVE_INDEX_MS=21.483
-TOTAL_MS=1702.461
+READ_MS=1649.232596
+BUILD_MS=85.562900
+SAVE_INDEX_MS=24.039000
+TOTAL_MS=1851.798897
 === Imoveis: busca simples ===
+$ ./trabalho --mode search --reader imoveis --input dados/imoveis.csv --index indices/uf.abb.idx --query consultas/imoveis_uf.txt --output resultados/imoveis_uf.csv
 STATUS=OK
 INDEX_COUNT=1
 QUERY_KEYS=4
 SEARCH_COMPARISONS=12
 MATCHED_OFFSETS=323575
 OUTPUT_RECORDS=189976
-LOAD_INDEX_MS=17.413
-SEARCH_MS=0.003
-DEDUP_MS=19.400
-FETCH_MS=363.316
-WRITE_MS=79.715
-TOTAL_MS=526.615
+LOAD_INDEX_MS=15.002700
+SEARCH_MS=0.001700
+DEDUP_MS=13.829900
+FETCH_MS=413.019599
+WRITE_MS=178.352400
+TOTAL_MS=643.150699
 === Imoveis: busca complexa ===
+$ ./trabalho --mode search --reader imoveis --input dados/imoveis.csv --index indices/uf.abb.idx --index indices/municipio.avl.idx --query consultas/imoveis_complexa.txt --output resultados/imoveis_complexa.csv
 STATUS=OK
 INDEX_COUNT=2
 QUERY_KEYS=3
 SEARCH_COMPARISONS=13
 MATCHED_OFFSETS=316066
 OUTPUT_RECORDS=237758
-LOAD_INDEX_MS=46.855
-SEARCH_MS=0.004
-DEDUP_MS=22.629
-FETCH_MS=383.554
-WRITE_MS=85.360
-TOTAL_MS=587.227
+LOAD_INDEX_MS=29.201600
+SEARCH_MS=0.002100
+DEDUP_MS=13.482700
+FETCH_MS=498.101799
+WRITE_MS=281.313899
+TOTAL_MS=849.757798

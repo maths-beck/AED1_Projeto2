@@ -1,1000 +1,1000 @@
-KEY|municipio|NAO_EXISTE_554834
-KEY|municipio|Alto Longa
-KEY|municipio|Perolandia
-KEY|municipio|Sao Sebastiao do Passe
-KEY|municipio|Trombas
-KEY|municipio|Sertao
-KEY|municipio|Correntina
-KEY|municipio|Sao Joao de Pirabas
-KEY|municipio|Sao Sebastiao do Paraiso
-KEY|municipio|Antonina do Norte
-KEY|municipio|Gravatai
-KEY|municipio|Itinga do Maranhao
-KEY|municipio|Sapezal
-KEY|municipio|Pacaraima
-KEY|municipio|Porto de Pedras
-KEY|municipio|Godofredo Viana
-KEY|municipio|Salvador
-KEY|municipio|Pinheiro Machado
-KEY|municipio|Ribeirao das Neves
-KEY|municipio|Sandovalina
-KEY|municipio|Sao Geraldo do Araguaia
-KEY|municipio|Ares
-KEY|municipio|NAO_EXISTE_790863
-KEY|municipio|Goiana
-KEY|municipio|Santa Fe do Sul
-KEY|municipio|Barra Bonita
-KEY|municipio|Cacimba de Areia
-KEY|municipio|Porteirinha
-KEY|municipio|Campo Mourao
-KEY|municipio|Arealva
-KEY|municipio|Morro do Chapeu
-KEY|municipio|NAO_EXISTE_611696
-KEY|municipio|Exterior
-KEY|municipio|Itaqui
-KEY|municipio|Barra Bonita
-KEY|municipio|Sao Joao da Varjota
-KEY|municipio|Jaguaruna
-KEY|municipio|Contagem
-KEY|municipio|Itapetinga
-KEY|municipio|Murutinga do Sul
-KEY|municipio|Major Gercino
-KEY|municipio|Solonopole
-KEY|municipio|Carnaiba
-KEY|municipio|Perolandia
-KEY|municipio|Luz
-KEY|municipio|Sandovalina
-KEY|municipio|Santa Cruz de Monte Castelo
-KEY|municipio|Mangaratiba
-KEY|municipio|Tres Ranchos
-KEY|municipio|Colares
-KEY|municipio|Porto Maua
-KEY|municipio|NAO_EXISTE_389038
-KEY|municipio|Arroio do Sal
-KEY|municipio|NAO_EXISTE_176571
-KEY|municipio|Presidente Nereu
-KEY|municipio|Corumbiara
-KEY|municipio|Santo Antonio da Platina
-KEY|municipio|Xapuri
-KEY|municipio|Pinheiro Machado
-KEY|municipio|Laranjal do Jari
-KEY|municipio|Palmares
-KEY|municipio|Juiz de Fora
-KEY|municipio|Osorio
-KEY|municipio|NAO_EXISTE_942253
-KEY|municipio|Anapolis
-KEY|municipio|Euclides da Cunha Paulista
-KEY|municipio|Terra de Areia
-KEY|municipio|Acailandia
-KEY|municipio|Santa Brigida
-KEY|municipio|Montenegro
-KEY|municipio|Ribeirao das Neves
-KEY|municipio|Sao Joao da Lagoa
-KEY|municipio|Baia da Traicao
-KEY|municipio|Perolandia
-KEY|municipio|Caicara do Norte
-KEY|municipio|Goianesia
-KEY|municipio|Trombas
-KEY|municipio|Rio Negrinho
-KEY|municipio|Serrita
-KEY|municipio|Crateus
-KEY|municipio|NAO_EXISTE_301395
-KEY|municipio|Rio Casca
-KEY|municipio|NAO_EXISTE_484221
-KEY|municipio|Pires do Rio
-KEY|municipio|Icem
-KEY|municipio|Cachoeira
-KEY|municipio|Pontalinda
-KEY|municipio|Correia Pinto
-KEY|municipio|Ibiquera
-KEY|municipio|Demerval Lobao
-KEY|municipio|Pato Branco
-KEY|municipio|Ipueiras
-KEY|municipio|Vitoria
-KEY|municipio|Gongogi
-KEY|municipio|Aveiro
-KEY|municipio|Guaruja
-KEY|municipio|Porto de Moz
-KEY|municipio|Janduis
-KEY|municipio|Uchoa
-KEY|municipio|Bocaiuva
-KEY|municipio|Amargosa
-KEY|municipio|Alvaraes
-KEY|municipio|Santa Rita do Trivelato
-KEY|municipio|Aurelino Leal
-KEY|municipio|Rio Novo do Sul
-KEY|municipio|Santa Fe de Minas
-KEY|municipio|Votorantim
-KEY|municipio|Caceres
-KEY|municipio|Sitio do Quinto
-KEY|municipio|NAO_EXISTE_953165
-KEY|municipio|Campo Largo do Piaui
-KEY|municipio|Divinopolis do Tocantins
-KEY|municipio|Vargem Grande do Rio Pardo
-KEY|municipio|Abadiania
-KEY|municipio|Lavras da Mangabeira
-KEY|municipio|NAO_EXISTE_350371
-KEY|municipio|Demerval Lobao
-KEY|municipio|Vargem Grande do Rio Pardo
-KEY|municipio|Pedregulho
-KEY|municipio|Sao Sebastiao do Paraiso
-KEY|municipio|Cordeiro
-KEY|municipio|Barra Bonita
-KEY|municipio|Araruna
-KEY|municipio|Rio Sono
-KEY|municipio|Parauna
-KEY|municipio|NAO_EXISTE_793411
-KEY|municipio|Itaqui
-KEY|municipio|Santa Rita do Tocantins
-KEY|municipio|Nova Esperanca
-KEY|municipio|Martinopole
-KEY|municipio|Jatai
-KEY|municipio|Cambuci
-KEY|municipio|NAO_EXISTE_793411
-KEY|municipio|Presidente Nereu
-KEY|municipio|Graca Aranha
-KEY|municipio|Jardim
-KEY|municipio|Bocaiuva
-KEY|municipio|NAO_EXISTE_515122
-KEY|municipio|Maurilandia do Tocantins
-KEY|municipio|Pio IX
-KEY|municipio|Iramaia
-KEY|municipio|Benjamin Constant
-KEY|municipio|Macau
-KEY|municipio|NAO_EXISTE_191070
-KEY|municipio|Santa Cruz do Xingu
-KEY|municipio|Diamantina
-KEY|municipio|Alegrete
-KEY|municipio|Porto Rico
-KEY|municipio|Jacunda
-KEY|municipio|Sampaio
-KEY|municipio|Salinas da Margarida
-KEY|municipio|Timon
-KEY|municipio|Ponte Serrada
-KEY|municipio|NAO_EXISTE_193556
-KEY|municipio|Milton Brandao
-KEY|municipio|Aruja
-KEY|municipio|Rio Novo do Sul
-KEY|municipio|NAO_EXISTE_305712
-KEY|municipio|Camalau
-KEY|municipio|Curimata
-KEY|municipio|Redencao do Gurgueia
-KEY|municipio|Dom Eliseu
-KEY|municipio|NAO_EXISTE_301395
-KEY|municipio|Nossa Senhora de Nazare
-KEY|municipio|Mariana
-KEY|municipio|Goianinha
-KEY|municipio|Chaval
-KEY|municipio|Duere
-KEY|municipio|Picos
-KEY|municipio|Santa Rosa do Sul
-KEY|municipio|Sao Francisco do Para
-KEY|municipio|NAO_EXISTE_392457
-KEY|municipio|Nova Crixas
-KEY|municipio|Moreno
-KEY|municipio|NAO_EXISTE_227655
-KEY|municipio|Santa Luz
-KEY|municipio|Jaguaruna
-KEY|municipio|Tupanatinga
-KEY|municipio|NAO_EXISTE_909877
-KEY|municipio|Sao Sebastiao do Passe
-KEY|municipio|Maranguape
-KEY|municipio|Monte Azul
-KEY|municipio|Divino de Sao Lourenco
-KEY|municipio|Rubim
-KEY|municipio|Igarapava
-KEY|municipio|NAO_EXISTE_378423
-KEY|municipio|Jose de Freitas
-KEY|municipio|NAO_EXISTE_671955
-KEY|municipio|Itaqui
-KEY|municipio|Sucupira
-KEY|municipio|Penedo
-KEY|municipio|NAO_EXISTE_676103
-KEY|municipio|Sao Miguel dos Milagres
-KEY|municipio|Cascavel
-KEY|municipio|Venda Nova do Imigrante
-KEY|municipio|Rio Maria
-KEY|municipio|Curitibanos
-KEY|municipio|Santana do Matos
-KEY|municipio|Cruzeiro da Fortaleza
-KEY|municipio|Aurelino Leal
-KEY|municipio|Porto Velho
-KEY|municipio|Itinga do Maranhao
-KEY|municipio|Tapaua
-KEY|municipio|Governador Valadares
-KEY|municipio|NAO_EXISTE_492075
-KEY|municipio|Monteiro
-KEY|municipio|Apodi
-KEY|municipio|Montenegro
-KEY|municipio|NAO_EXISTE_584542
-KEY|municipio|Valparaiso de Goias
-KEY|municipio|Serra Negra do Norte
-KEY|municipio|Limoeiro do Ajuru
-KEY|municipio|Novo Horizonte do Oeste
-KEY|municipio|NAO_EXISTE_537380
-KEY|municipio|Vila Boa
-KEY|municipio|Balsa Nova
-KEY|municipio|Felipe Guerra
-KEY|municipio|Jaguari
-KEY|municipio|Piumhi
-KEY|municipio|Marilia
-KEY|municipio|Brasilandia do Tocantins
-KEY|municipio|Duas Barras
-KEY|municipio|Rubim
-KEY|municipio|Cambuci
-KEY|municipio|Candido de Abreu
-KEY|municipio|Anapurus
-KEY|municipio|NAO_EXISTE_38896
-KEY|municipio|Santa Margarida do Sul
-KEY|municipio|Ipero
-KEY|municipio|Ze Doca
-KEY|municipio|Monsenhor Hipolito
-KEY|municipio|Palmares Paulista
-KEY|municipio|Major Gercino
-KEY|municipio|NAO_EXISTE_7388
-KEY|municipio|Ladario
-KEY|municipio|Alterosa
-KEY|municipio|Sao Jose da Coroa Grande
-KEY|municipio|Sao Miguel do Araguaia
-KEY|municipio|Jundiai do Sul
-KEY|municipio|Brasilandia
-KEY|municipio|Posse
-KEY|municipio|Encantado
-KEY|municipio|Russas
-KEY|municipio|Corumbiara
-KEY|municipio|NAO_EXISTE_26177
-KEY|municipio|Palmeirais
-KEY|municipio|Irituia
-KEY|municipio|Escada
-KEY|municipio|Sao Miguel do Araguaia
-KEY|municipio|Itaperuna
-KEY|municipio|Planura
-KEY|municipio|Buerarema
-KEY|municipio|Sao Desiderio
-KEY|municipio|Boa Nova
-KEY|municipio|Exterior
-KEY|municipio|Manhumirim
-KEY|municipio|Alta Floresta
-KEY|municipio|Aguiarnopolis
-KEY|municipio|Xanxere
-KEY|municipio|Mozarlandia
-KEY|municipio|NAO_EXISTE_772105
-KEY|municipio|Canutama
-KEY|municipio|Barra do Turvo
-KEY|municipio|Baixa Grande do Ribeiro
-KEY|municipio|Jeronimo Monteiro
-KEY|municipio|Aquidaba
-KEY|municipio|NAO_EXISTE_515122
-KEY|municipio|Santa Maria de Jetiba
-KEY|municipio|NAO_EXISTE_564727
-KEY|municipio|Ipueiras
-KEY|municipio|Rio Verde de Mato Grosso
-KEY|municipio|Ladario
-KEY|municipio|NAO_EXISTE_520657
-KEY|municipio|Encantado
-KEY|municipio|Alegrete
-KEY|municipio|Limeira do Oeste
-KEY|municipio|NAO_EXISTE_930547
-KEY|municipio|Cajobi
-KEY|municipio|NAO_EXISTE_919015
-KEY|municipio|Piedade de Ponte Nova
-KEY|municipio|NAO_EXISTE_935173
-KEY|municipio|NAO_EXISTE_186979
-KEY|municipio|Jardinopolis
-KEY|municipio|Sao Goncalo
-KEY|municipio|Colonia do Gurgueia
-KEY|municipio|NAO_EXISTE_882784
-KEY|municipio|NAO_EXISTE_630982
-KEY|municipio|Santa Rita de Cassia
-KEY|municipio|NAO_EXISTE_227655
-KEY|municipio|Sao Goncalo do Abaete
-KEY|municipio|Cidreira
-KEY|municipio|Ponta de Pedras
-KEY|municipio|Birigui
-KEY|municipio|Sao Jose
-KEY|municipio|Passa Quatro
-KEY|municipio|Bom Sucesso
-KEY|municipio|Cutias
-KEY|municipio|NAO_EXISTE_28194
-KEY|municipio|Serrita
-KEY|municipio|Altair
-KEY|municipio|Sao Goncalo
-KEY|municipio|Piracanjuba
-KEY|municipio|Ibiaca
-KEY|municipio|Sucupira
-KEY|municipio|Amatura
-KEY|municipio|Jurema
-KEY|municipio|NAO_EXISTE_107714
-KEY|municipio|Americo de Campos
-KEY|municipio|Nova Olinda do Norte
-KEY|municipio|NAO_EXISTE_790863
-KEY|municipio|Itaquaquecetuba
-KEY|municipio|Governador Celso Ramos
-KEY|municipio|Cachoeira
-KEY|municipio|Maraba Paulista
-KEY|municipio|Porto Maua
-KEY|municipio|Crato
-KEY|municipio|NAO_EXISTE_37103
-KEY|municipio|Alto Taquari
-KEY|municipio|Arari
-KEY|municipio|Almeirim
-KEY|municipio|Malhada dos Bois
-KEY|municipio|Serra Negra do Norte
-KEY|municipio|Cidade Ocidental
-KEY|municipio|Franca
-KEY|municipio|Guaira
-KEY|municipio|Santa Rita de Cassia
-KEY|municipio|Riachao
-KEY|municipio|Monte do Carmo
-KEY|municipio|Godofredo Viana
-KEY|municipio|Alvaraes
-KEY|municipio|Posse
-KEY|municipio|Paragominas
-KEY|municipio|Sao Joaquim da Barra
-KEY|municipio|Agua Branca
-KEY|municipio|NAO_EXISTE_839550
-KEY|municipio|Alem Paraiba
-KEY|municipio|NAO_EXISTE_923898
-KEY|municipio|Portelandia
-KEY|municipio|Arroio do Sal
-KEY|municipio|NAO_EXISTE_594173
-KEY|municipio|NAO_EXISTE_457035
-KEY|municipio|Bom Jesus das Selvas
-KEY|municipio|Sao Joaquim
-KEY|municipio|Mateiros
-KEY|municipio|Itaquaquecetuba
-KEY|municipio|Prata
-KEY|municipio|NAO_EXISTE_176327
-KEY|municipio|Lucas do Rio Verde
-KEY|municipio|Boa Esperanca do Iguacu
-KEY|municipio|Colinas
-KEY|municipio|Avare
-KEY|municipio|Santo Antonio do Amparo
-KEY|municipio|Coaraci
-KEY|municipio|Vargem
-KEY|municipio|Paraopeba
-KEY|municipio|Junco do Maranhao
-KEY|municipio|Macambara
-KEY|municipio|Boa Viagem
-KEY|municipio|Sao Joao Del Rei
-KEY|municipio|Batalha
-KEY|municipio|Rolante
-KEY|municipio|Sao Joao das Missoes
-KEY|municipio|Cunha
-KEY|municipio|Mogi das Cruzes
-KEY|municipio|NAO_EXISTE_452202
-KEY|municipio|Gurupi
-KEY|municipio|Braco do Norte
-KEY|municipio|Paicandu
-KEY|municipio|NAO_EXISTE_53102
-KEY|municipio|Murici
-KEY|municipio|Santa Luzia do Para
-KEY|municipio|Jatei
-KEY|municipio|Carmo do Paranaiba
-KEY|municipio|Pinhal Grande
-KEY|municipio|Salitre
-KEY|municipio|Sao Goncalo
-KEY|municipio|Pinhao
-KEY|municipio|Sao Luiz do Norte
-KEY|municipio|Muquem do Sao Francisco
-KEY|municipio|Itapecuru Mirim
-KEY|municipio|Eunapolis
-KEY|municipio|Jutai
-KEY|municipio|Araponga
-KEY|municipio|Sao Pedro do Parana
-KEY|municipio|NAO_EXISTE_594004
-KEY|municipio|Fernando Prestes
-KEY|municipio|Nova Andradina
-KEY|municipio|Sucupira
-KEY|municipio|Itaquirai
-KEY|municipio|Terenos
-KEY|municipio|Acreuna
-KEY|municipio|Feliz Deserto
-KEY|municipio|Acari
-KEY|municipio|Praia Grande
-KEY|municipio|Pilao Arcado
-KEY|municipio|Murici
-KEY|municipio|NAO_EXISTE_11204
-KEY|municipio|Vacaria
-KEY|municipio|Corrego Danta
-KEY|municipio|Trairao
-KEY|municipio|Sao Joao do Caiua
-KEY|municipio|Pau D'Arco
-KEY|municipio|Paraiba do Sul
-KEY|municipio|Santa Cruz do Rio Pardo
-KEY|municipio|Santa Helena
-KEY|municipio|Sao Gabriel da Palha
-KEY|municipio|Monte Castelo
-KEY|municipio|NAO_EXISTE_314556
-KEY|municipio|Iraucuba
-KEY|municipio|Centro do Guilherme
-KEY|municipio|Janauba
-KEY|municipio|Ourem
-KEY|municipio|NAO_EXISTE_589257
-KEY|municipio|Pilao Arcado
-KEY|municipio|Vila Rica
-KEY|municipio|Santa Quiteria do Maranhao
-KEY|municipio|Ibia
-KEY|municipio|Santo Antonio de Posse
-KEY|municipio|Parauna
-KEY|municipio|Campanha
-KEY|municipio|Torres
-KEY|municipio|Sanharo
-KEY|municipio|Coari
-KEY|municipio|Pinhalzinho
-KEY|municipio|Boa Vista do Ramos
-KEY|municipio|Curionopolis
-KEY|municipio|Santa Helena de Goias
-KEY|municipio|Nazare
-KEY|municipio|Luminarias
-KEY|municipio|NAO_EXISTE_399575
-KEY|municipio|Santa Fe do Araguaia
-KEY|municipio|Sao Paulo de Olivenca
-KEY|municipio|NAO_EXISTE_478130
-KEY|municipio|Coruripe
-KEY|municipio|Solonopole
-KEY|municipio|Matao
-KEY|municipio|Vila Bela da Santissima Trindade
-KEY|municipio|Iturama
-KEY|municipio|NAO_EXISTE_361090
-KEY|municipio|Iranduba
-KEY|municipio|Nazareno
-KEY|municipio|Vicosa do Ceara
-KEY|municipio|NAO_EXISTE_740689
-KEY|municipio|Primavera
-KEY|municipio|Fortaleza do Tabocao
-KEY|municipio|NAO_EXISTE_756905
-KEY|municipio|Pau D'Arco
-KEY|municipio|Sao Felix do Araguaia
-KEY|municipio|NAO_EXISTE_724368
-KEY|municipio|Passo de Torres
-KEY|municipio|Aruana
-KEY|municipio|Iturama
-KEY|municipio|Babaculandia
-KEY|municipio|NAO_EXISTE_92183
-KEY|municipio|Encantado
-KEY|municipio|Campos Belos
-KEY|municipio|Tabapora
-KEY|municipio|Salvador
-KEY|municipio|Santa Teresinha
-KEY|municipio|Pinheiros
-KEY|municipio|Gravata
-KEY|municipio|Crixas
-KEY|municipio|Visconde do Rio Branco
-KEY|municipio|Boca da Mata
-KEY|municipio|Quatis
-KEY|municipio|Brauna
-KEY|municipio|Manari
-KEY|municipio|Ipora
-KEY|municipio|Itapetinga
-KEY|municipio|Itororo
-KEY|municipio|Tapira
-KEY|municipio|Bataguassu
-KEY|municipio|Sao Jose dos Campos
-KEY|municipio|Serra Branca
-KEY|municipio|Jose Boiteux
-KEY|municipio|Gracho Cardoso
-KEY|municipio|Lajedinho
-KEY|municipio|Icem
-KEY|municipio|Perolandia
-KEY|municipio|NAO_EXISTE_398734
-KEY|municipio|Grao Mogol
-KEY|municipio|Sao Sebastiao
-KEY|municipio|Santo Antonio do Sudoeste
-KEY|municipio|Mata Grande
-KEY|municipio|Macau
-KEY|municipio|NAO_EXISTE_370182
-KEY|municipio|NAO_EXISTE_34610
-KEY|municipio|Santa Cruz de Monte Castelo
-KEY|municipio|Goiana
-KEY|municipio|Riachinho
-KEY|municipio|NAO_EXISTE_876666
-KEY|municipio|Aruja
-KEY|municipio|NAO_EXISTE_430576
-KEY|municipio|Itaobim
-KEY|municipio|Santo Antonio da Platina
-KEY|municipio|Paripueira
-KEY|municipio|Santiago
-KEY|municipio|Boa Esperanca do Iguacu
-KEY|municipio|Sebastiao Laranjeiras
-KEY|municipio|Umirim
-KEY|municipio|Portelandia
-KEY|municipio|Sucupira do Norte
-KEY|municipio|Mutuipe
-KEY|municipio|Joaquim Nabuco
-KEY|municipio|NAO_EXISTE_409181
-KEY|municipio|Pirapora
-KEY|municipio|Ipanguacu
-KEY|municipio|Fartura
-KEY|municipio|Sao Rafael
-KEY|municipio|Fernando de Noronha
-KEY|municipio|Barra
-KEY|municipio|Barra Bonita
-KEY|municipio|Mostardas
-KEY|municipio|Ocara
-KEY|municipio|Salto Grande
-KEY|municipio|Itaborai
-KEY|municipio|Belford Roxo
-KEY|municipio|Itarare
-KEY|municipio|Candido de Abreu
-KEY|municipio|Senador Modestino Goncalves
-KEY|municipio|Penedo
-KEY|municipio|Batalha
-KEY|municipio|Pinhal Grande
-KEY|municipio|Santa Tereza do Oeste
-KEY|municipio|Castanhal
-KEY|municipio|Santa Maria do Tocantins
-KEY|municipio|Panama
-KEY|municipio|Rialma
-KEY|municipio|Geminiano
-KEY|municipio|Santa Brigida
-KEY|municipio|Alto Rio Novo
-KEY|municipio|Cajazeiras
-KEY|municipio|Angical do Piaui
-KEY|municipio|Sebastiao Leal
-KEY|municipio|Santa Cruz do Rio Pardo
-KEY|municipio|Santa Fe do Sul
-KEY|municipio|Abadiania
-KEY|municipio|Sao Pedro da Uniao
-KEY|municipio|Itaocara
-KEY|municipio|Campo Belo
-KEY|municipio|Cambuci
-KEY|municipio|Lagoa Santa
-KEY|municipio|Cotriguacu
-KEY|municipio|Cerro Largo
-KEY|municipio|Pindorama
-KEY|municipio|Costa Rica
-KEY|municipio|Palmeiras
-KEY|municipio|Ladario
-KEY|municipio|Jutai
-KEY|municipio|Sampaio
-KEY|municipio|Bom Jesus das Selvas
-KEY|municipio|Sao Roberto
-KEY|municipio|Canapolis
-KEY|municipio|Paraguacu Paulista
-KEY|municipio|Jaguaretama
-KEY|municipio|Santa Cruz do Xingu
-KEY|municipio|NAO_EXISTE_141392
-KEY|municipio|Darcinopolis
-KEY|municipio|Nova Granada
-KEY|municipio|Santa Tereza de Goias
-KEY|municipio|Lontras
-KEY|municipio|Nova Laranjeiras
-KEY|municipio|NAO_EXISTE_750721
-KEY|municipio|NAO_EXISTE_392457
-KEY|municipio|NAO_EXISTE_754947
-KEY|municipio|Cedro
-KEY|municipio|Ladario
-KEY|municipio|Milagres
-KEY|municipio|NAO_EXISTE_524927
-KEY|municipio|Gloria de Dourados
-KEY|municipio|Barreiras
-KEY|municipio|Canhoba
-KEY|municipio|NAO_EXISTE_4975
-KEY|municipio|Campo Verde
-KEY|municipio|Araguainha
-KEY|municipio|Verdelandia
-KEY|municipio|Nova Petropolis
-KEY|municipio|NAO_EXISTE_676103
-KEY|municipio|Bento Fernandes
-KEY|municipio|Santa Barbara do Para
-KEY|municipio|NAO_EXISTE_865493
-KEY|municipio|Almeirim
-KEY|municipio|Canavieiras
-KEY|municipio|Muriae
-KEY|municipio|Colinas
-KEY|municipio|Urupa
-KEY|municipio|Riachao
-KEY|municipio|Jales
-KEY|municipio|Pocoes
-KEY|municipio|NAO_EXISTE_852545
-KEY|municipio|Palmares Paulista
-KEY|municipio|NAO_EXISTE_80038
-KEY|municipio|Itajuipe
-KEY|municipio|Itapirapua
-KEY|municipio|Couto de Magalhaes
-KEY|municipio|NAO_EXISTE_672708
-KEY|municipio|Conceicao
-KEY|municipio|Campo Largo do Piaui
-KEY|municipio|Pirapemas
-KEY|municipio|Milagres do Maranhao
-KEY|municipio|Cabo Frio
-KEY|municipio|NAO_EXISTE_676103
-KEY|municipio|NAO_EXISTE_247211
-KEY|municipio|Amatura
-KEY|municipio|Boituva
-KEY|municipio|Rio Sono
-KEY|municipio|Colmeia
-KEY|municipio|NAO_EXISTE_932121
-KEY|municipio|NAO_EXISTE_529852
-KEY|municipio|Cosmorama
-KEY|municipio|NAO_EXISTE_338113
-KEY|municipio|Corumba de Goias
-KEY|municipio|Juruaia
-KEY|municipio|Tres Barras do Parana
-KEY|municipio|NAO_EXISTE_509222
-KEY|municipio|Santa Cruz do Sul
-KEY|municipio|Bauru
-KEY|municipio|Miguel Alves
-KEY|municipio|Espirito Santo
-KEY|municipio|Sao Manuel
-KEY|municipio|Maracas
-KEY|municipio|Cordeiro
-KEY|municipio|Garanhuns
-KEY|municipio|NAO_EXISTE_409181
-KEY|municipio|Estreito
-KEY|municipio|Pirassununga
-KEY|municipio|Sao Sebastiao do Paraiso
-KEY|municipio|Alto Longa
-KEY|municipio|Frei Paulo
-KEY|municipio|Goiabeira
-KEY|municipio|NAO_EXISTE_49838
-KEY|municipio|Nova Ipixuna
-KEY|municipio|Umirim
-KEY|municipio|Morretes
-KEY|municipio|Santa Vitoria do Palmar
-KEY|municipio|Rio Crespo
-KEY|municipio|Cabrobo
-KEY|municipio|Bom Principio do Piaui
-KEY|municipio|Grao Mogol
-KEY|municipio|Cambara do Sul
-KEY|municipio|Goioere
-KEY|municipio|Planura
-KEY|municipio|Guatapara
-KEY|municipio|Bertioga
-KEY|municipio|Rio Tinto
-KEY|municipio|NAO_EXISTE_175758
-KEY|municipio|Boqueirao
-KEY|municipio|Amapa
-KEY|municipio|Imbau
-KEY|municipio|Ubatuba
-KEY|municipio|Cachoeira
-KEY|municipio|Barra de Santa Rosa
-KEY|municipio|Curua
-KEY|municipio|Sao Benedito
-KEY|municipio|Sao Jose de Mipibu
-KEY|municipio|Sao Bernardo
-KEY|municipio|Moreno
-KEY|municipio|NAO_EXISTE_790863
-KEY|municipio|Francisco Santos
-KEY|municipio|Marialva
-KEY|municipio|Formoso do Araguaia
-KEY|municipio|Juina
-KEY|municipio|Sao Mateus
-KEY|municipio|Novo Progresso
-KEY|municipio|Canapi
-KEY|municipio|NAO_EXISTE_26503
-KEY|municipio|Sao Gabriel da Palha
-KEY|municipio|Paramoti
-KEY|municipio|Igarassu
-KEY|municipio|Morretes
-KEY|municipio|Aguia Branca
-KEY|municipio|Sertao
-KEY|municipio|Congonhinhas
-KEY|municipio|Conselheiro Lafaiete
-KEY|municipio|Matinha
-KEY|municipio|Amatura
-KEY|municipio|Uberaba
-KEY|municipio|Inhangapi
-KEY|municipio|Gloria D'Oeste
-KEY|municipio|Palmares
-KEY|municipio|Braganca
-KEY|municipio|Ibate
-KEY|municipio|Ipaussu
-KEY|municipio|NAO_EXISTE_583027
-KEY|municipio|Andarai
-KEY|municipio|Angical do Piaui
-KEY|municipio|NAO_EXISTE_93893
-KEY|municipio|Abare
-KEY|municipio|Rio Preto da Eva
-KEY|municipio|Icem
-KEY|municipio|Nova Granada
-KEY|municipio|Coronel Vivida
-KEY|municipio|Boa Viagem
-KEY|municipio|Uruara
-KEY|municipio|Quissama
-KEY|municipio|Wenceslau Braz
-KEY|municipio|Itapipoca
-KEY|municipio|Ico
-KEY|municipio|Jardim Alegre
-KEY|municipio|Darcinopolis
-KEY|municipio|Acailandia
-KEY|municipio|Novo Horizonte do Oeste
-KEY|municipio|Dom Bosco
-KEY|municipio|NAO_EXISTE_63717
-KEY|municipio|Teolandia
-KEY|municipio|Sombrio
-KEY|municipio|Senador Pompeu
-KEY|municipio|Bocaiuva
-KEY|municipio|Serra do Navio
-KEY|municipio|Itaguacu da Bahia
-KEY|municipio|Dionisio Cerqueira
-KEY|municipio|NAO_EXISTE_882078
-KEY|municipio|Sao Joao das Missoes
-KEY|municipio|Janauba
-KEY|municipio|Vitoria do Xingu
-KEY|municipio|Gongogi
-KEY|municipio|Luzinopolis
-KEY|municipio|Pirajui
-KEY|municipio|Para de Minas
-KEY|municipio|NAO_EXISTE_635355
-KEY|municipio|Guaranta
-KEY|municipio|Ouro Verde
-KEY|municipio|Bananal
-KEY|municipio|Cumaru do Norte
-KEY|municipio|NAO_EXISTE_398668
-KEY|municipio|Pirai do Sul
-KEY|municipio|Cambe
-KEY|municipio|Tabocas do Brejo Velho
-KEY|municipio|Capinzal
-KEY|municipio|Sao Luis de Montes Belos
-KEY|municipio|Filadelfia
-KEY|municipio|Sales Oliveira
-KEY|municipio|Pontalinda
-KEY|municipio|Poco Fundo
-KEY|municipio|Rolador
-KEY|municipio|Joao Neiva
-KEY|municipio|Mauriti
-KEY|municipio|Jardim do Mulato
-KEY|municipio|Ilha Grande
-KEY|municipio|Catanduvas
-KEY|municipio|NAO_EXISTE_806159
-KEY|municipio|NAO_EXISTE_973973
-KEY|municipio|Pedro Osorio
-KEY|municipio|Cedral
-KEY|municipio|Uirauna
-KEY|municipio|NAO_EXISTE_492917
-KEY|municipio|Sao Goncalo do Amarante
-KEY|municipio|Campos de Julio
-KEY|municipio|Jarinu
-KEY|municipio|Jacui
-KEY|municipio|Itinga do Maranhao
-KEY|municipio|Ituporanga
-KEY|municipio|NAO_EXISTE_711474
-KEY|municipio|Sao Jose de Mipibu
-KEY|municipio|Pau D'Arco
-KEY|municipio|Santa Brigida
-KEY|municipio|Maraja do Sena
-KEY|municipio|Tres Fronteiras
-KEY|municipio|NAO_EXISTE_756905
-KEY|municipio|Olinda
-KEY|municipio|NAO_EXISTE_783337
-KEY|municipio|Mirante da Serra
-KEY|municipio|Quijingue
-KEY|municipio|Primavera
-KEY|municipio|Campina do Simao
-KEY|municipio|Vera Cruz
-KEY|municipio|Campina da Lagoa
-KEY|municipio|Votuporanga
-KEY|municipio|Amatura
-KEY|municipio|Posse
-KEY|municipio|Xaxim
-KEY|municipio|Jandaia do Sul
-KEY|municipio|Ielmo Marinho
-KEY|municipio|Quixere
-KEY|municipio|Boa Nova
-KEY|municipio|NAO_EXISTE_432163
-KEY|municipio|Canelinha
-KEY|municipio|Batalha
-KEY|municipio|Cerro Azul
-KEY|municipio|Caridade
-KEY|municipio|NAO_EXISTE_888145
-KEY|municipio|Conceicao do Araguaia
-KEY|municipio|Petrolina
-KEY|municipio|Aruana
-KEY|municipio|Caetanopolis
-KEY|municipio|Santa Filomena do Maranhao
-KEY|municipio|Japaratuba
-KEY|municipio|NAO_EXISTE_967241
-KEY|municipio|Porto de Moz
-KEY|municipio|Alecrim
-KEY|municipio|Teixeira Soares
-KEY|municipio|Sao Caetano de Odivelas
-KEY|municipio|Sao Pedro do Sul
-KEY|municipio|Sao Jose
-KEY|municipio|NAO_EXISTE_509222
-KEY|municipio|Morpara
-KEY|municipio|NAO_EXISTE_308248
-KEY|municipio|Salto
-KEY|municipio|Nova Gloria
-KEY|municipio|Serra Dourada
-KEY|municipio|Ribeirao das Neves
-KEY|municipio|Luzerna
-KEY|municipio|Alem Paraiba
-KEY|municipio|Arenopolis
-KEY|municipio|Macau
-KEY|municipio|Nazareno
-KEY|municipio|Massape
-KEY|municipio|Seara
-KEY|municipio|Itaitinga
-KEY|municipio|Nossa Senhora de Lourdes
-KEY|municipio|Itaguaje
-KEY|municipio|Conceicao do Araguaia
-KEY|municipio|Marcelino Ramos
-KEY|municipio|Ribeiraozinho
-KEY|municipio|Itaocara
-KEY|municipio|Unai
-KEY|municipio|NAO_EXISTE_28194
-KEY|municipio|Irapuru
-KEY|municipio|NAO_EXISTE_583619
-KEY|municipio|Campo Verde
-KEY|municipio|Oliveira
-KEY|municipio|Cutias
-KEY|municipio|NAO_EXISTE_620398
-KEY|municipio|Paripueira
-KEY|municipio|Salto
-KEY|municipio|NAO_EXISTE_75399
-KEY|municipio|Itapora do Tocantins
-KEY|municipio|Cascavel
-KEY|municipio|Divino de Sao Lourenco
-KEY|municipio|Campanario
-KEY|municipio|Piumhi
-KEY|municipio|Uniao dos Palmares
-KEY|municipio|NAO_EXISTE_864302
-KEY|municipio|Gongogi
-KEY|municipio|Sume
-KEY|municipio|Alegre
-KEY|municipio|Sao Joaquim da Barra
-KEY|municipio|Rolador
-KEY|municipio|Marco
-KEY|municipio|NAO_EXISTE_550441
-KEY|municipio|Pindorama do Tocantins
-KEY|municipio|Japaratuba
-KEY|municipio|Presidente Castelo Branco
-KEY|municipio|Caete
-KEY|municipio|NAO_EXISTE_676125
-KEY|municipio|Santa Luzia do Norte
-KEY|municipio|Agua Branca
-KEY|municipio|NAO_EXISTE_240810
-KEY|municipio|NAO_EXISTE_667675
-KEY|municipio|Bom Principio do Piaui
-KEY|municipio|Acopiara
-KEY|municipio|Capivari do Sul
-KEY|municipio|NAO_EXISTE_434836
-KEY|municipio|Ibirapitanga
-KEY|municipio|Itabirito
-KEY|municipio|Guiratinga
-KEY|municipio|Tapurah
-KEY|municipio|Dona Ines
-KEY|municipio|Conceicao da Aparecida
-KEY|municipio|Cunha
-KEY|municipio|NAO_EXISTE_128795
-KEY|municipio|Nova Granada
-KEY|municipio|Solanea
-KEY|municipio|Balneario Barra do Sul
-KEY|municipio|Maruim
-KEY|municipio|Contagem
-KEY|municipio|Itaicaba
-KEY|municipio|Inhangapi
-KEY|municipio|NAO_EXISTE_109206
-KEY|municipio|Urucui
-KEY|municipio|Vacaria
-KEY|municipio|Baiao
-KEY|municipio|Sao Francisco de Goias
-KEY|municipio|Caconde
-KEY|municipio|Itanhem
-KEY|municipio|Canarana
-KEY|municipio|Morpara
-KEY|municipio|Parauna
-KEY|municipio|Balneario Camboriu
-KEY|municipio|Cabaceiras
-KEY|municipio|Lavras
-KEY|municipio|Campo Grande
-KEY|municipio|Tangara da Serra
-KEY|municipio|Sao Joao de Iracema
-KEY|municipio|Ibiraiaras
-KEY|municipio|Ipero
-KEY|municipio|Rianapolis
-KEY|municipio|Flexeiras
-KEY|municipio|Tapurah
-KEY|municipio|Carlopolis
-KEY|municipio|NAO_EXISTE_676103
-KEY|municipio|Aveiro
-KEY|municipio|Porto Xavier
-KEY|municipio|Aragominas
-KEY|municipio|Nossa Senhora das Dores
-KEY|municipio|Vale do Anari
-KEY|municipio|Brotas
-KEY|municipio|Mauriti
-KEY|municipio|Xapuri
-KEY|municipio|Alto Rio Novo
-KEY|municipio|Santiago
-KEY|municipio|NAO_EXISTE_977440
-KEY|municipio|Varzea Grande
-KEY|municipio|Camocim de Sao Felix
-KEY|municipio|Pentecoste
-KEY|municipio|Formosa do Rio Preto
-KEY|municipio|Fervedouro
-KEY|municipio|Pinhao
-KEY|municipio|Duas Barras
-KEY|municipio|Ijui
-KEY|municipio|Jundiai
-KEY|municipio|Orizania
-KEY|municipio|Nantes
-KEY|municipio|NAO_EXISTE_23573
-KEY|municipio|Pantano Grande
-KEY|municipio|NAO_EXISTE_357963
-KEY|municipio|Ramilandia
-KEY|municipio|Monte Negro
-KEY|municipio|Nova Independencia
-KEY|municipio|NAO_EXISTE_277040
-KEY|municipio|Capao da Canoa
-KEY|municipio|NAO_EXISTE_523097
-KEY|municipio|Araguacu
-KEY|municipio|Ouro Verde
-KEY|municipio|Tacuru
-KEY|municipio|Sousa
-KEY|municipio|NAO_EXISTE_333094
-KEY|municipio|Amparo de Sao Francisco
-KEY|municipio|Confresa
-KEY|municipio|Campina da Lagoa
-KEY|municipio|Moraujo
-KEY|municipio|NAO_EXISTE_673519
-KEY|municipio|NAO_EXISTE_992845
-KEY|municipio|Muriae
-KEY|municipio|Cutias
+KEY|municipio|Arraias
+KEY|municipio|Rio Bonito do Iguacu
+KEY|municipio|Farias Brito
+KEY|municipio|Conceicao de Macabu
+KEY|municipio|Corbelia
+KEY|municipio|NAO_EXISTE_285198
 KEY|municipio|Normandia
-KEY|municipio|Sao Joao da Boa Vista
-KEY|municipio|Nortelandia
-KEY|municipio|Cananeia
-KEY|municipio|NAO_EXISTE_795762
-KEY|municipio|Sacramento
-KEY|municipio|Apucarana
-KEY|municipio|Sao Paulo de Olivenca
-KEY|municipio|Curvelandia
-KEY|municipio|Irece
-KEY|municipio|Barbalha
-KEY|municipio|Cerejeiras
-KEY|municipio|Sao Joao da Canabrava
-KEY|municipio|Major Vieira
-KEY|municipio|Ijui
+KEY|municipio|Jatoba do Piaui
+KEY|municipio|Beneditinos
+KEY|municipio|Pedra Azul
+KEY|municipio|Rubineia
+KEY|municipio|Careiro
+KEY|municipio|Curimata
+KEY|municipio|Minas Novas
+KEY|municipio|Cachoeira Alta
+KEY|municipio|Buriti do Tocantins
+KEY|municipio|Barra do Garcas
+KEY|municipio|Cabaceiras
+KEY|municipio|Pompeu
+KEY|municipio|Cabrobo
+KEY|municipio|Ipanguacu
+KEY|municipio|Piripiri
+KEY|municipio|Quevedos
+KEY|municipio|NAO_EXISTE_394529
+KEY|municipio|Brasil Novo
+KEY|municipio|Tome-Acu
+KEY|municipio|Jardim do Serido
+KEY|municipio|Duartina
+KEY|municipio|Campo Bonito
+KEY|municipio|Ibicarai
+KEY|municipio|Feliz
+KEY|municipio|Augusto Pestana
+KEY|municipio|Nisia Floresta
+KEY|municipio|Piratini
+KEY|municipio|Salinas
+KEY|municipio|Pinhal Grande
+KEY|municipio|Cacequi
+KEY|municipio|NAO_EXISTE_35367
+KEY|municipio|Cedro
+KEY|municipio|Cachoeirinha
+KEY|municipio|Frecheirinha
+KEY|municipio|Anapolis
+KEY|municipio|Muqui
+KEY|municipio|Frei Paulo
+KEY|municipio|Belo Vale
+KEY|municipio|Fazenda Rio Grande
+KEY|municipio|Coronel Domingos Soares
+KEY|municipio|Itabira
+KEY|municipio|Ibiai
+KEY|municipio|Icara
+KEY|municipio|Santa Mariana
+KEY|municipio|Sao Sebastiao do Cai
+KEY|municipio|Doverlandia
+KEY|municipio|Catende
+KEY|municipio|Caicara
+KEY|municipio|Aurelino Leal
+KEY|municipio|Porto Calvo
+KEY|municipio|Ulianopolis
+KEY|municipio|Urussanga
+KEY|municipio|Figueiropolis
+KEY|municipio|Jundiai
+KEY|municipio|Santo Antonio do Caiua
+KEY|municipio|Dias D'Avila
+KEY|municipio|Jatauba
+KEY|municipio|NAO_EXISTE_390822
+KEY|municipio|Niteroi
+KEY|municipio|Lajes
+KEY|municipio|Cruzeiro da Fortaleza
+KEY|municipio|Campinorte
+KEY|municipio|Novo Acordo
+KEY|municipio|Serra do Navio
+KEY|municipio|Pindorama do Tocantins
+KEY|municipio|Morpara
+KEY|municipio|Sao Caitano
+KEY|municipio|Baiao
+KEY|municipio|NAO_EXISTE_996189
+KEY|municipio|Gloria
 KEY|municipio|Condado
-KEY|municipio|Sao Sebastiao da Boa Vista
-KEY|municipio|Icem
-KEY|municipio|Arataca
+KEY|municipio|Pedro Canario
+KEY|municipio|Goiania
+KEY|municipio|Godofredo Viana
+KEY|municipio|Sao Francisco do Conde
+KEY|municipio|Marilia
+KEY|municipio|Arapoti
+KEY|municipio|Itaipulandia
+KEY|municipio|Santo Antonio de Jesus
+KEY|municipio|Riachao das Neves
+KEY|municipio|Alvorada do Sul
+KEY|municipio|NAO_EXISTE_856078
+KEY|municipio|NAO_EXISTE_716290
+KEY|municipio|Sao Joao do Sul
+KEY|municipio|Nova Iorque
+KEY|municipio|Mirador
+KEY|municipio|Marcos Parente
+KEY|municipio|Itai
+KEY|municipio|Rubiacea
+KEY|municipio|Poco Redondo
+KEY|municipio|Campo Alegre
+KEY|municipio|Barrinha
+KEY|municipio|Borba
+KEY|municipio|Sao Jose do Cedro
+KEY|municipio|NAO_EXISTE_249680
+KEY|municipio|Nova Olinda do Maranhao
+KEY|municipio|Bacabal
+KEY|municipio|Tuntum
+KEY|municipio|NAO_EXISTE_767367
+KEY|municipio|Camanducaia
+KEY|municipio|Montenegro
+KEY|municipio|Formosa
+KEY|municipio|Conceicao do Coite
+KEY|municipio|Conceicao da Barra
+KEY|municipio|Itapirapua
+KEY|municipio|Ji-Parana
+KEY|municipio|Ipatinga
+KEY|municipio|Cabixi
+KEY|municipio|Foz do Iguacu
+KEY|municipio|Capela
+KEY|municipio|Campanario
+KEY|municipio|Bom Jesus do Norte
+KEY|municipio|Aracruz
+KEY|municipio|Cocalinho
+KEY|municipio|Parelhas
+KEY|municipio|Bacuri
+KEY|municipio|Pedro Osorio
+KEY|municipio|Sao Jose do Peixe
+KEY|municipio|Bento Goncalves
+KEY|municipio|Caibate
+KEY|municipio|Tibau do Sul
+KEY|municipio|Bom Retiro
+KEY|municipio|Granito
+KEY|municipio|Tres Marias
+KEY|municipio|Pedro Velho
+KEY|municipio|Barra do Rocha
+KEY|municipio|Teixeira de Freitas
 KEY|municipio|Claudio
-KEY|municipio|Carpina
-KEY|municipio|Riacho das Almas
-KEY|municipio|Santa Barbara
-KEY|municipio|Itacarambi
-KEY|municipio|Dom Pedro
-KEY|municipio|Marataizes
-KEY|municipio|NAO_EXISTE_642511
-KEY|municipio|Itapua do Oeste
-KEY|municipio|Cerro Azul
-KEY|municipio|Riachao
-KEY|municipio|Santo Antonio do Sudoeste
-KEY|municipio|NAO_EXISTE_814363
-KEY|municipio|Cajuru
-KEY|municipio|Conceicao do Lago-Acu
-KEY|municipio|Santa Rita
-KEY|municipio|Campo Redondo
-KEY|municipio|Angelica
-KEY|municipio|Guaiba
-KEY|municipio|Bayeux
-KEY|municipio|NAO_EXISTE_524174
-KEY|municipio|Passo de Camaragibe
-KEY|municipio|Sao Rafael
-KEY|municipio|NAO_EXISTE_776703
-KEY|municipio|NAO_EXISTE_466658
-KEY|municipio|Xapuri
-KEY|municipio|Monsenhor Hipolito
-KEY|municipio|Cabedelo
-KEY|municipio|Serra Caiada
+KEY|municipio|Magalhaes de Almeida
+KEY|municipio|Bodoco
+KEY|municipio|Iguatu
+KEY|municipio|Colider
+KEY|municipio|Trairao
+KEY|municipio|Itaja
+KEY|municipio|Cabo Frio
+KEY|municipio|Mesquita
+KEY|municipio|Carai
+KEY|municipio|Delfinopolis
+KEY|municipio|Santa Maria do Para
+KEY|municipio|Faxinal
+KEY|municipio|Quixeramobim
+KEY|municipio|Granito
+KEY|municipio|Euclides da Cunha
+KEY|municipio|Sao Caetano de Odivelas
+KEY|municipio|Barueri
+KEY|municipio|Manduri
+KEY|municipio|Farol
+KEY|municipio|Tururu
+KEY|municipio|Ponte Nova
+KEY|municipio|Santa Maria Madalena
+KEY|municipio|Luzerna
+KEY|municipio|Colares
+KEY|municipio|Jaraguari
+KEY|municipio|Tejucuoca
+KEY|municipio|Coronel Vivida
+KEY|municipio|Rio Grande do Piaui
+KEY|municipio|Porto do Mangue
+KEY|municipio|NAO_EXISTE_792287
+KEY|municipio|Porto Rico do Maranhao
+KEY|municipio|Lagoa dos Gatos
+KEY|municipio|Paulistana
+KEY|municipio|Divinolandia
+KEY|municipio|Planalto
+KEY|municipio|Tacaratu
+KEY|municipio|Olho D'Agua Grande
+KEY|municipio|Urbano Santos
+KEY|municipio|Sao Roque de Minas
+KEY|municipio|Iramaia
+KEY|municipio|Santa Luzia do Parua
+KEY|municipio|Barracao
+KEY|municipio|Maragogipe
+KEY|municipio|Jatai
+KEY|municipio|Amapa
+KEY|municipio|Cruzeta
+KEY|municipio|Olho D'Agua Grande
+KEY|municipio|Braganca Paulista
+KEY|municipio|Sao Felix
+KEY|municipio|Campo Alegre
+KEY|municipio|Bom Jesus da Lapa
+KEY|municipio|Madre de Deus
+KEY|municipio|Paranaiguara
+KEY|municipio|Alagoinha
+KEY|municipio|NAO_EXISTE_961521
+KEY|municipio|Camaragibe
+KEY|municipio|Campos Altos
+KEY|municipio|Matias Olimpio
+KEY|municipio|Nova Prata
+KEY|municipio|Tiradentes
+KEY|municipio|Tiete
+KEY|municipio|Rio Branco do Ivai
+KEY|municipio|Theobroma
+KEY|municipio|Porto Grande
+KEY|municipio|Varzea
+KEY|municipio|Cabaceiras
+KEY|municipio|NAO_EXISTE_449491
+KEY|municipio|General Maynard
+KEY|municipio|Acegua
+KEY|municipio|Jaragua do Sul
+KEY|municipio|Guararapes
+KEY|municipio|Santa Cruz dos Milagres
+KEY|municipio|NAO_EXISTE_892820
+KEY|municipio|Bela Vista do Toldo
+KEY|municipio|Japura
+KEY|municipio|Santa Maria do Tocantins
+KEY|municipio|Piracicaba
+KEY|municipio|Santana do Livramento
+KEY|municipio|NAO_EXISTE_148465
+KEY|municipio|Cambe
+KEY|municipio|Nova Porteirinha
+KEY|municipio|Itirapina
+KEY|municipio|Urutai
+KEY|municipio|Joao Monlevade
+KEY|municipio|Pontes E Lacerda
+KEY|municipio|NAO_EXISTE_258116
+KEY|municipio|Uberlandia
+KEY|municipio|Santa Cruz
+KEY|municipio|Gameleiras
+KEY|municipio|Eldorado
+KEY|municipio|Fronteira
+KEY|municipio|Bento Fernandes
+KEY|municipio|Alcobaca
+KEY|municipio|Aspasia
+KEY|municipio|Agua Clara
+KEY|municipio|Alto Alegre dos Parecis
+KEY|municipio|Sao Geraldo do Araguaia
+KEY|municipio|Firminopolis
+KEY|municipio|Capela de Santana
+KEY|municipio|Itinga do Maranhao
+KEY|municipio|Olinda
+KEY|municipio|Saquarema
+KEY|municipio|Senhora do Porto
+KEY|municipio|Sinimbu
+KEY|municipio|Conceicao
+KEY|municipio|Novo Progresso
+KEY|municipio|Sao Felipe D'Oeste
+KEY|municipio|Vitoria de Santo Antao
+KEY|municipio|Campinas
+KEY|municipio|Conquista D'Oeste
+KEY|municipio|Camacan
+KEY|municipio|Tarauaca
+KEY|municipio|Piranhas
+KEY|municipio|Nova Independencia
+KEY|municipio|Parambu
+KEY|municipio|Barra do Choca
+KEY|municipio|Flores do Piaui
+KEY|municipio|Fernandopolis
+KEY|municipio|Divino de Sao Lourenco
+KEY|municipio|NAO_EXISTE_342840
+KEY|municipio|NAO_EXISTE_596167
+KEY|municipio|Palma Sola
+KEY|municipio|Abelardo Luz
+KEY|municipio|Joca Marques
+KEY|municipio|Conceicao do Rio Verde
+KEY|municipio|Santa Tereza de Goias
+KEY|municipio|Buenopolis
+KEY|municipio|Senador Jose Porfirio
+KEY|municipio|Campina das Missoes
+KEY|municipio|NAO_EXISTE_528962
+KEY|municipio|Ribeirao Claro
+KEY|municipio|Sao Bento do Una
+KEY|municipio|Cachoeirinha
+KEY|municipio|Almeirim
+KEY|municipio|Reserva do Cabacal
+KEY|municipio|Amapa
+KEY|municipio|Sao Miguel do Tapuio
+KEY|municipio|Paracuru
+KEY|municipio|Tiete
+KEY|municipio|Vera Cruz do Oeste
+KEY|municipio|Romelandia
+KEY|municipio|Jutai
+KEY|municipio|Matinhas
 KEY|municipio|Boa Esperanca
-KEY|municipio|Bacabeira
-KEY|municipio|NAO_EXISTE_787589
-KEY|municipio|Juina
-KEY|municipio|Presidente Vargas
-KEY|municipio|Beberibe
-KEY|municipio|Pedregulho
-KEY|municipio|Sao Bras
-KEY|municipio|Senador Modestino Goncalves
+KEY|municipio|Ribeirao Cascalheira
+KEY|municipio|Terra Nova
+KEY|municipio|Primavera
+KEY|municipio|Faro
+KEY|municipio|Santo Antonio das Missoes
 KEY|municipio|Terra Santa
-KEY|municipio|Lages
+KEY|municipio|Carire
+KEY|municipio|Barra Bonita
+KEY|municipio|Quatipuru
+KEY|municipio|Utinga
+KEY|municipio|Guaranesia
+KEY|municipio|Olho D'Agua das Cunhas
+KEY|municipio|Panelas
+KEY|municipio|Itaguai
+KEY|municipio|Piracanjuba
+KEY|municipio|Tuparetama
+KEY|municipio|Medianeira
+KEY|municipio|Fraiburgo
+KEY|municipio|NAO_EXISTE_314556
+KEY|municipio|Itirapua
+KEY|municipio|NAO_EXISTE_141524
+KEY|municipio|Salitre
+KEY|municipio|Brauna
+KEY|municipio|Barao de Antonina
+KEY|municipio|Marcos Parente
+KEY|municipio|Santa Maria do Oeste
+KEY|municipio|Santo Afonso
+KEY|municipio|Corinto
+KEY|municipio|Canutama
+KEY|municipio|Jacui
+KEY|municipio|Claudia
+KEY|municipio|Santa Cruz do Xingu
+KEY|municipio|Arroio do Sal
+KEY|municipio|Eldorado
+KEY|municipio|NAO_EXISTE_32257
+KEY|municipio|Piacabucu
+KEY|municipio|Campinapolis
+KEY|municipio|Uirauna
+KEY|municipio|NAO_EXISTE_112712
+KEY|municipio|Gaucha do Norte
+KEY|municipio|Augustinopolis
+KEY|municipio|NAO_EXISTE_795067
+KEY|municipio|Urbano Santos
+KEY|municipio|Prudentopolis
+KEY|municipio|Cantagalo
+KEY|municipio|Bom Jesus da Lapa
+KEY|municipio|Urupes
+KEY|municipio|Juatuba
+KEY|municipio|Candido Mendes
+KEY|municipio|Ibicoara
+KEY|municipio|NAO_EXISTE_793716
+KEY|municipio|Corumba
+KEY|municipio|Dirceu Arcoverde
+KEY|municipio|Campo Mourao
+KEY|municipio|Labrea
+KEY|municipio|Nova Venecia
+KEY|municipio|NAO_EXISTE_775299
+KEY|municipio|Matureia
+KEY|municipio|Itaocara
+KEY|municipio|Calcado
+KEY|municipio|NAO_EXISTE_557221
+KEY|municipio|NAO_EXISTE_11204
+KEY|municipio|Itatiaia
+KEY|municipio|Cumaru
+KEY|municipio|Sao Jose do Rio Claro
+KEY|municipio|Riversul
+KEY|municipio|Santa Rita do Pardo
+KEY|municipio|Palmitos
+KEY|municipio|Funilandia
+KEY|municipio|Assis
+KEY|municipio|Maragogi
+KEY|municipio|NAO_EXISTE_374939
+KEY|municipio|Sao Jose do Rio Preto
+KEY|municipio|Lago Verde
+KEY|municipio|Pau D'Arco
+KEY|municipio|Ribeirao Cascalheira
+KEY|municipio|Jardim do Serido
+KEY|municipio|Nepomuceno
+KEY|municipio|Jaguaretama
+KEY|municipio|Anita Garibaldi
+KEY|municipio|Cocal
+KEY|municipio|Fernandopolis
+KEY|municipio|Wenceslau Guimaraes
+KEY|municipio|Quissama
+KEY|municipio|Campos Belos
+KEY|municipio|Sao Bento do Una
+KEY|municipio|Uniao
+KEY|municipio|Fazenda Nova
+KEY|municipio|Ibate
+KEY|municipio|Cocalinho
+KEY|municipio|NAO_EXISTE_805696
+KEY|municipio|Estancia Velha
+KEY|municipio|Jurua
+KEY|municipio|Governador Edison Lobao
+KEY|municipio|NAO_EXISTE_498252
+KEY|municipio|NAO_EXISTE_201638
+KEY|municipio|NAO_EXISTE_534602
+KEY|municipio|Porto Feliz
+KEY|municipio|Tomar do Geru
+KEY|municipio|Sapezal
+KEY|municipio|Itabi
+KEY|municipio|Caridade
+KEY|municipio|Nazare do Piaui
+KEY|municipio|NAO_EXISTE_104744
+KEY|municipio|Tupa
+KEY|municipio|Colinas do Sul
+KEY|municipio|Adustina
+KEY|municipio|Barra dos Coqueiros
+KEY|municipio|Faro
+KEY|municipio|Populina
+KEY|municipio|Cristinapolis
+KEY|municipio|Montanha
+KEY|municipio|Joca Marques
+KEY|municipio|Fernando Pedroza
+KEY|municipio|Patos de Minas
+KEY|municipio|Turvo
+KEY|municipio|Aracatuba
+KEY|municipio|Itarema
+KEY|municipio|Guaranesia
+KEY|municipio|Monte Santo do Tocantins
+KEY|municipio|Martinho Campos
+KEY|municipio|Divinopolis
+KEY|municipio|Alvorada do Sul
+KEY|municipio|Sao Joao do Caiua
+KEY|municipio|Rosana
+KEY|municipio|NAO_EXISTE_708432
+KEY|municipio|Irajuba
+KEY|municipio|Chapadinha
+KEY|municipio|Jacarezinho
+KEY|municipio|Paratinga
+KEY|municipio|Concordia do Para
+KEY|municipio|Cuparaque
+KEY|municipio|Nova Venecia
+KEY|municipio|Cupira
+KEY|municipio|Carauari
+KEY|municipio|NAO_EXISTE_589257
+KEY|municipio|Angra dos Reis
+KEY|municipio|NAO_EXISTE_610771
+KEY|municipio|Tocantinia
+KEY|municipio|Itajuba
+KEY|municipio|NAO_EXISTE_33627
+KEY|municipio|Bicas
+KEY|municipio|Brumado
+KEY|municipio|Inhangapi
+KEY|municipio|Campinacu
+KEY|municipio|Canoas
+KEY|municipio|Juscimeira
+KEY|municipio|NAO_EXISTE_738920
+KEY|municipio|Duque Bacelar
+KEY|municipio|Avai
+KEY|municipio|Paraibuna
+KEY|municipio|Paratinga
+KEY|municipio|Riolandia
+KEY|municipio|Joaquim Nabuco
+KEY|municipio|Frutal
+KEY|municipio|Balneario Picarras
+KEY|municipio|Cajuri
+KEY|municipio|Campo Largo do Piaui
+KEY|municipio|Fernando de Noronha
+KEY|municipio|Cacapava
+KEY|municipio|Granja
+KEY|municipio|Pompeia
+KEY|municipio|Cacimbinhas
+KEY|municipio|Tabai
+KEY|municipio|Itaju do Colonia
+KEY|municipio|Presidente Tancredo Neves
+KEY|municipio|Padre Marcos
+KEY|municipio|Brejo
+KEY|municipio|Irai
+KEY|municipio|Jatoba do Piaui
+KEY|municipio|Garibaldi
+KEY|municipio|Itarare
+KEY|municipio|Pedro II
+KEY|municipio|Viamao
+KEY|municipio|Tres Barras
+KEY|municipio|NAO_EXISTE_679768
+KEY|municipio|Jijoca de Jericoacoara
+KEY|municipio|Tiradentes do Sul
+KEY|municipio|Campo Formoso
+KEY|municipio|Santa Isabel do Para
+KEY|municipio|Afranio
+KEY|municipio|Damiao
+KEY|municipio|Itapeva
+KEY|municipio|Nova Canaa do Norte
+KEY|municipio|Pedra Lavrada
+KEY|municipio|Mataraca
+KEY|municipio|NAO_EXISTE_608112
+KEY|municipio|Teresopolis
+KEY|municipio|NAO_EXISTE_635637
+KEY|municipio|Jacarau
+KEY|municipio|Nipoa
+KEY|municipio|Sapucaia do Sul
+KEY|municipio|Sao Joao do Piaui
+KEY|municipio|Dois Irmaos do Buriti
+KEY|municipio|Guaiuba
+KEY|municipio|Maracana
+KEY|municipio|Quixaba
+KEY|municipio|Buriti Alegre
+KEY|municipio|Itaguara
+KEY|municipio|Sao Jose da Tapera
+KEY|municipio|Ourilandia do Norte
+KEY|municipio|Socorro do Piaui
+KEY|municipio|Arenopolis
+KEY|municipio|Dirceu Arcoverde
+KEY|municipio|NAO_EXISTE_441679
+KEY|municipio|Serra Dourada
+KEY|municipio|Ipu
+KEY|municipio|Barra do Corda
+KEY|municipio|Currais Novos
+KEY|municipio|Pontal do Araguaia
+KEY|municipio|Nova Canaa do Norte
+KEY|municipio|Barra de Santo Antonio
+KEY|municipio|Nova Olinda
+KEY|municipio|Piratininga
+KEY|municipio|Bataypora
+KEY|municipio|Arari
+KEY|municipio|Santa Rita do Araguaia
+KEY|municipio|Itororo
+KEY|municipio|Nova Laranjeiras
+KEY|municipio|NAO_EXISTE_354748
+KEY|municipio|Manoel Urbano
+KEY|municipio|Conceicao do Mato Dentro
+KEY|municipio|Tuntum
+KEY|municipio|Carauari
+KEY|municipio|Maribondo
+KEY|municipio|Dois Irmaos
+KEY|municipio|Armacao de Buzios
+KEY|municipio|Cordeiro
+KEY|municipio|Tucano
+KEY|municipio|Sao Joao da Lagoa
+KEY|municipio|Itajuipe
+KEY|municipio|NAO_EXISTE_985827
+KEY|municipio|Dona Ines
+KEY|municipio|Vera Cruz
+KEY|municipio|Taua
+KEY|municipio|Grajau
+KEY|municipio|Taquara
+KEY|municipio|Porciuncula
+KEY|municipio|Tutoia
+KEY|municipio|NAO_EXISTE_162640
+KEY|municipio|Pedralva
+KEY|municipio|Rio Tinto
+KEY|municipio|Uba
+KEY|municipio|Boa Vista do Gurupi
+KEY|municipio|Itabela
+KEY|municipio|Fortaleza dos Nogueiras
+KEY|municipio|Caruaru
+KEY|municipio|Itanhem
+KEY|municipio|NAO_EXISTE_908883
+KEY|municipio|Capistrano
+KEY|municipio|Ipira
+KEY|municipio|Ibiracu
+KEY|municipio|Nova Crixas
+KEY|municipio|NAO_EXISTE_699229
+KEY|municipio|Guapo
+KEY|municipio|Americo de Campos
+KEY|municipio|Uarini
+KEY|municipio|Arapongas
+KEY|municipio|Monte Alegre de Goias
+KEY|municipio|Porto Uniao
+KEY|municipio|Brejo Grande
+KEY|municipio|Raposa
+KEY|municipio|NAO_EXISTE_955255
+KEY|municipio|Ribas do Rio Pardo
+KEY|municipio|Honorio Serpa
+KEY|municipio|Afonso Claudio
+KEY|municipio|Nova Bandeirantes
+KEY|municipio|Bocaina
+KEY|municipio|Ubatuba
+KEY|municipio|Tejucuoca
+KEY|municipio|Afogados da Ingazeira
+KEY|municipio|Baiao
+KEY|municipio|Pinhao
+KEY|municipio|Cacule
+KEY|municipio|Tupa
+KEY|municipio|Santa Clara D'Oeste
+KEY|municipio|Barra de Santo Antonio
+KEY|municipio|NAO_EXISTE_849066
+KEY|municipio|Murutinga do Sul
+KEY|municipio|NAO_EXISTE_740689
+KEY|municipio|Agrestina
+KEY|municipio|Santa Barbara D'Oeste
+KEY|municipio|Serra Preta
+KEY|municipio|Cruz Alta
+KEY|municipio|Flexeiras
+KEY|municipio|Monte Castelo
+KEY|municipio|Varginha
+KEY|municipio|NAO_EXISTE_734151
+KEY|municipio|NAO_EXISTE_297065
+KEY|municipio|NAO_EXISTE_730554
+KEY|municipio|Quarai
+KEY|municipio|Pontal do Araguaia
+KEY|municipio|Guarabira
+KEY|municipio|Indaial
+KEY|municipio|Acrelandia
+KEY|municipio|Faro
+KEY|municipio|Novo Planalto
+KEY|municipio|NAO_EXISTE_234982
+KEY|municipio|Trombas
+KEY|municipio|Macajuba
+KEY|municipio|Silva Jardim
+KEY|municipio|Serra do Ramalho
+KEY|municipio|Ipero
+KEY|municipio|Nortelandia
+KEY|municipio|Canapi
+KEY|municipio|Areial
+KEY|municipio|Tambau
+KEY|municipio|Campo Largo
+KEY|municipio|Cumaru
+KEY|municipio|Feijo
+KEY|municipio|Gouvelandia
+KEY|municipio|Lambari D'Oeste
+KEY|municipio|NAO_EXISTE_480548
+KEY|municipio|Medeiros Neto
+KEY|municipio|Rancharia
+KEY|municipio|Itaguacu
+KEY|municipio|Cachoeira do Arari
+KEY|municipio|Balsa Nova
+KEY|municipio|Madalena
+KEY|municipio|Cariacica
+KEY|municipio|Guaiba
+KEY|municipio|Alterosa
+KEY|municipio|NAO_EXISTE_891021
+KEY|municipio|Iguape
+KEY|municipio|Alfredo Chaves
+KEY|municipio|Poa
+KEY|municipio|NAO_EXISTE_537808
+KEY|municipio|Caiabu
+KEY|municipio|Januario Cicco
+KEY|municipio|Manari
+KEY|municipio|Paco do Lumiar
+KEY|municipio|Sao Jose do Serido
+KEY|municipio|Brauna
+KEY|municipio|Cristina
+KEY|municipio|Cachoeirinha
+KEY|municipio|Sao Domingos do Araguaia
+KEY|municipio|Santos
+KEY|municipio|Juruti
+KEY|municipio|Porto Walter
+KEY|municipio|Condado
+KEY|municipio|Passos Maia
+KEY|municipio|Taquaritinga do Norte
+KEY|municipio|Teresopolis
+KEY|municipio|Flores de Goias
+KEY|municipio|NAO_EXISTE_277681
+KEY|municipio|Fernando de Noronha
+KEY|municipio|Brasileira
+KEY|municipio|Salto do Jacui
+KEY|municipio|Anguera
+KEY|municipio|Conceicao do Mato Dentro
+KEY|municipio|Palmeiropolis
+KEY|municipio|Atibaia
+KEY|municipio|Sao Vicente
+KEY|municipio|Sao Jose do Norte
+KEY|municipio|Nova Olinda
+KEY|municipio|Igaci
+KEY|municipio|Londrina
+KEY|municipio|Itu
+KEY|municipio|Jaicos
+KEY|municipio|NAO_EXISTE_373667
+KEY|municipio|Taguatinga
+KEY|municipio|Ibateguara
+KEY|municipio|Cavalcante
+KEY|municipio|Sao Jose dos Campos
+KEY|municipio|Coronel Fabriciano
+KEY|municipio|NAO_EXISTE_625842
+KEY|municipio|NAO_EXISTE_201635
+KEY|municipio|Taguatinga
+KEY|municipio|Santa Monica
+KEY|municipio|Cocalinho
+KEY|municipio|Jaguaruna
+KEY|municipio|Amambai
+KEY|municipio|Tacuru
+KEY|municipio|Dom Bosco
+KEY|municipio|NAO_EXISTE_432200
+KEY|municipio|Sao Luis do Curu
+KEY|municipio|Maraial
+KEY|municipio|Alto Boa Vista
+KEY|municipio|Colinas do Sul
+KEY|municipio|Claudia
+KEY|municipio|Aquidauana
+KEY|municipio|Juazeiro
+KEY|municipio|NAO_EXISTE_612864
+KEY|municipio|Sao Joaquim do Monte
+KEY|municipio|Canoinhas
+KEY|municipio|Pedra Grande
+KEY|municipio|NAO_EXISTE_898965
+KEY|municipio|Saquarema
+KEY|municipio|NAO_EXISTE_85075
+KEY|municipio|Porto Amazonas
+KEY|municipio|NAO_EXISTE_696437
+KEY|municipio|Jaguariaiva
+KEY|municipio|Ribeirao Cascalheira
+KEY|municipio|NAO_EXISTE_404245
+KEY|municipio|Vila Propicio
+KEY|municipio|Caraubas do Piaui
+KEY|municipio|Caicara
+KEY|municipio|Jaqueira
+KEY|municipio|Jaicos
+KEY|municipio|Ituverava
+KEY|municipio|Capao do Leao
+KEY|municipio|Cornelio Procopio
+KEY|municipio|Marcionilio Souza
+KEY|municipio|Esteio
+KEY|municipio|Gurupa
+KEY|municipio|Jardim
+KEY|municipio|Poxoreo
+KEY|municipio|Planaltino
+KEY|municipio|Esperantinopolis
+KEY|municipio|Sao Joao da Serra
+KEY|municipio|Campina Grande do Sul
+KEY|municipio|Jequitinhonha
+KEY|municipio|Aparecida D'Oeste
+KEY|municipio|Caldas
+KEY|municipio|Indiaroba
+KEY|municipio|Breu Branco
+KEY|municipio|Pindorama
+KEY|municipio|Japeri
+KEY|municipio|Londrina
+KEY|municipio|NAO_EXISTE_572574
+KEY|municipio|Serrinha
+KEY|municipio|Ribeirao Cascalheira
+KEY|municipio|Sao Francisco de Sales
+KEY|municipio|Lagoa Vermelha
+KEY|municipio|Santa Cruz de Monte Castelo
+KEY|municipio|NAO_EXISTE_608484
+KEY|municipio|Curitiba
+KEY|municipio|Chorrocho
+KEY|municipio|Osvaldo Cruz
+KEY|municipio|Vila Bela da Santissima Trindade
+KEY|municipio|Roncador
+KEY|municipio|Tres Rios
+KEY|municipio|Itatinga
+KEY|municipio|Boa Vista do Tupim
+KEY|municipio|Sao Luis
+KEY|municipio|Piripiri
+KEY|municipio|Caiabu
+KEY|municipio|NAO_EXISTE_403059
+KEY|municipio|Sao Sebastiao do Paraiso
+KEY|municipio|Sucupira do Norte
+KEY|municipio|Marechal Deodoro
+KEY|municipio|NAO_EXISTE_281175
+KEY|municipio|Alvorada
+KEY|municipio|Cajari
+KEY|municipio|Irece
+KEY|municipio|Sao Jose do Norte
+KEY|municipio|NAO_EXISTE_998888
+KEY|municipio|Ribeirao Cascalheira
+KEY|municipio|Graca
+KEY|municipio|Novo Sao Joaquim
+KEY|municipio|NAO_EXISTE_594961
+KEY|municipio|Cocalinho
+KEY|municipio|Pinhalzinho
+KEY|municipio|NAO_EXISTE_842782
+KEY|municipio|Joao Monlevade
+KEY|municipio|NAO_EXISTE_624712
+KEY|municipio|Serra Branca
+KEY|municipio|Itanhaem
+KEY|municipio|Caiaponia
+KEY|municipio|Mucurici
+KEY|municipio|Cabeceiras
+KEY|municipio|Senador Jose Porfirio
+KEY|municipio|NAO_EXISTE_968943
+KEY|municipio|Lagoa de Velhos
+KEY|municipio|Caxias do Sul
+KEY|municipio|Capistrano
+KEY|municipio|Pirenopolis
+KEY|municipio|Sao Miguel do Tocantins
+KEY|municipio|Palmeira
+KEY|municipio|NAO_EXISTE_658589
+KEY|municipio|Santa Rita do Passa Quatro
+KEY|municipio|Guaiuba
+KEY|municipio|Ilha Grande
+KEY|municipio|Joao Ramalho
+KEY|municipio|Vitoria do Jari
+KEY|municipio|Sanclerlandia
+KEY|municipio|NAO_EXISTE_626870
+KEY|municipio|Pedra Lavrada
+KEY|municipio|Nova Mutum
+KEY|municipio|Pedras de Maria da Cruz
+KEY|municipio|Itaporanga D'Ajuda
+KEY|municipio|Anchieta
+KEY|municipio|Montes Claros
+KEY|municipio|Pinheiro Machado
+KEY|municipio|Inacio Martins
+KEY|municipio|NAO_EXISTE_388842
+KEY|municipio|Colonia do Gurgueia
+KEY|municipio|Diamante do Norte
+KEY|municipio|Urucurituba
+KEY|municipio|Alto Paraguai
+KEY|municipio|Novo Horizonte
+KEY|municipio|Itamari
+KEY|municipio|Taperoa
+KEY|municipio|Juquia
+KEY|municipio|Sao Francisco do Piaui
+KEY|municipio|Luzinopolis
+KEY|municipio|Franco da Rocha
+KEY|municipio|Gaucha do Norte
+KEY|municipio|Caiaponia
+KEY|municipio|Buerarema
+KEY|municipio|Salvaterra
+KEY|municipio|Corupa
+KEY|municipio|Sao Jose do Barreiro
+KEY|municipio|Urucara
+KEY|municipio|Porto Uniao
+KEY|municipio|Jequie
+KEY|municipio|Vila Boa
+KEY|municipio|Barcelona
+KEY|municipio|Nova Friburgo
+KEY|municipio|Campina da Lagoa
+KEY|municipio|Sao Joao Batista
+KEY|municipio|Tres Passos
+KEY|municipio|Agua Boa
+KEY|municipio|Jangada
+KEY|municipio|Vila Nova dos Martirios
+KEY|municipio|NAO_EXISTE_986333
+KEY|municipio|Entre Rios do Oeste
+KEY|municipio|Paracatu
+KEY|municipio|NAO_EXISTE_536557
+KEY|municipio|Tuparetama
+KEY|municipio|Parnamirim
+KEY|municipio|Gameleira
+KEY|municipio|Aracuai
+KEY|municipio|Ubata
+KEY|municipio|NAO_EXISTE_843518
+KEY|municipio|Boa Vista do Gurupi
+KEY|municipio|Poco Verde
+KEY|municipio|Gracho Cardoso
+KEY|municipio|Jitauna
+KEY|municipio|Pitangui
+KEY|municipio|Sao Jose do Ouro
+KEY|municipio|Hidrolandia
+KEY|municipio|Bocaina
+KEY|municipio|Sao Paulo do Potengi
+KEY|municipio|Mirim Doce
+KEY|municipio|Tabatinga
+KEY|municipio|Mirandopolis
+KEY|municipio|Luzerna
+KEY|municipio|Itapaje
+KEY|municipio|Campina Grande
+KEY|municipio|Divina Pastora
+KEY|municipio|Umuarama
+KEY|municipio|Cianorte
+KEY|municipio|Torres
+KEY|municipio|Saire
+KEY|municipio|Antonio Prado
+KEY|municipio|Paranagua
+KEY|municipio|Teixeira Soares
+KEY|municipio|Aguia Branca
+KEY|municipio|Felipe Guerra
+KEY|municipio|Panambi
+KEY|municipio|Taquara
+KEY|municipio|NAO_EXISTE_985735
+KEY|municipio|Marianopolis do Tocantins
+KEY|municipio|Amarante do Maranhao
+KEY|municipio|Manoel Viana
+KEY|municipio|Pimenta Bueno
+KEY|municipio|Agua Branca
+KEY|municipio|Divinopolis
+KEY|municipio|Imperatriz
+KEY|municipio|Icem
+KEY|municipio|NAO_EXISTE_607635
+KEY|municipio|Macaiba
+KEY|municipio|Nova Bandeirantes
+KEY|municipio|Icaraima
+KEY|municipio|Pederneiras
+KEY|municipio|NAO_EXISTE_146868
+KEY|municipio|Biguacu
+KEY|municipio|Itabaiana
+KEY|municipio|Queimados
+KEY|municipio|Imbituba
+KEY|municipio|Palmeira
+KEY|municipio|Pedro do Rosario
+KEY|municipio|Vinhedo
+KEY|municipio|Olho D'Agua das Flores
+KEY|municipio|Garrafao do Norte
+KEY|municipio|Taquarituba
+KEY|municipio|Moreno
+KEY|municipio|Pombal
+KEY|municipio|Diamantino
+KEY|municipio|Monte Horebe
+KEY|municipio|Pacaja
+KEY|municipio|Japora
+KEY|municipio|Lavrinhas
+KEY|municipio|Sao Sebastiao da Boa Vista
+KEY|municipio|Sao Pedro da Aldeia
+KEY|municipio|Mirador
+KEY|municipio|Luziania
+KEY|municipio|Penapolis
+KEY|municipio|NAO_EXISTE_140111
+KEY|municipio|Landri Sales
+KEY|municipio|Anage
+KEY|municipio|Altos
+KEY|municipio|Santo Antonio do Caiua
+KEY|municipio|Boa Vista
+KEY|municipio|Tiete
+KEY|municipio|Natividade da Serra
+KEY|municipio|Camacari
+KEY|municipio|Claudio
+KEY|municipio|Aguas Belas
+KEY|municipio|Claudio
+KEY|municipio|Pao de Acucar
+KEY|municipio|Palmeira dos Indios
+KEY|municipio|Itabaiana
+KEY|municipio|Porto Estrela
+KEY|municipio|Alvorada D'Oeste
+KEY|municipio|Manga
+KEY|municipio|Ribeirao Bonito
+KEY|municipio|Sao Joao do Caru
+KEY|municipio|Santa Rita
+KEY|municipio|Chapadao do Sul
+KEY|municipio|Edeia
+KEY|municipio|Araguacu
+KEY|municipio|Rondon do Para
+KEY|municipio|Florinea
+KEY|municipio|Sao Jose da Tapera
+KEY|municipio|Sao Bernardo do Campo
+KEY|municipio|Brejo Santo
+KEY|municipio|Santana do Itarare
+KEY|municipio|Guaracai
+KEY|municipio|Quirinopolis
+KEY|municipio|Pedro Afonso
+KEY|municipio|Rio Bonito do Iguacu
+KEY|municipio|Independencia
+KEY|municipio|Monte Santo do Tocantins
+KEY|municipio|Campo Redondo
+KEY|municipio|Caxias
+KEY|municipio|Colorado do Oeste
+KEY|municipio|Ivaipora
+KEY|municipio|Ico
+KEY|municipio|Sao Joao de Meriti
+KEY|municipio|Nova Monte Verde
+KEY|municipio|Cairu
+KEY|municipio|Guaraniacu
+KEY|municipio|Uchoa
+KEY|municipio|Guaicara
+KEY|municipio|Carinhanha
+KEY|municipio|Porto Feliz
+KEY|municipio|Caetanopolis
+KEY|municipio|Corrente
+KEY|municipio|Afua
+KEY|municipio|Jundiai do Sul
+KEY|municipio|Santo Antonio do Pinhal
+KEY|municipio|Pato Branco
+KEY|municipio|Porto Maua
+KEY|municipio|Arealva
+KEY|municipio|Rio Pomba
+KEY|municipio|NAO_EXISTE_218469
+KEY|municipio|Alcantara
+KEY|municipio|Iramaia
+KEY|municipio|Bocaina
+KEY|municipio|Lajedinho
+KEY|municipio|Nova Resende
+KEY|municipio|Ipiranga do Norte
+KEY|municipio|Formoso
+KEY|municipio|Duartina
+KEY|municipio|Doverlandia
+KEY|municipio|Sorriso
+KEY|municipio|Santa Maria da Boa Vista
+KEY|municipio|Andorinha
+KEY|municipio|Camacan
+KEY|municipio|Nova Friburgo
+KEY|municipio|NAO_EXISTE_399575
+KEY|municipio|Maquine
+KEY|municipio|NAO_EXISTE_897679
+KEY|municipio|Valenca
 KEY|municipio|Pontalinda
-KEY|municipio|Joao Lisboa
-KEY|municipio|Tacaimbo
-KEY|municipio|Abaetetuba
-KEY|municipio|NAO_EXISTE_864700
-KEY|municipio|Laranjal Paulista
+KEY|municipio|Caxambu
+KEY|municipio|Campina das Missoes
+KEY|municipio|Cerro Azul
+KEY|municipio|Quilombo
+KEY|municipio|Senhora do Porto
+KEY|municipio|Capao do Cipo
+KEY|municipio|Pocao
+KEY|municipio|Pouso Alto
+KEY|municipio|Ipu
+KEY|municipio|Cariacica
+KEY|municipio|Santa Rosa do Tocantins
+KEY|municipio|Paraibano
+KEY|municipio|NAO_EXISTE_514128
+KEY|municipio|NAO_EXISTE_361090
+KEY|municipio|Passo Fundo
+KEY|municipio|Tres Ranchos
+KEY|municipio|Alto Parnaiba
+KEY|municipio|NAO_EXISTE_633206
+KEY|municipio|Wagner
+KEY|municipio|Itapebi
+KEY|municipio|Itaporanga D'Ajuda
+KEY|municipio|Peritoro
+KEY|municipio|Maravilha
+KEY|municipio|Navirai
+KEY|municipio|NAO_EXISTE_252838
+KEY|municipio|Porto de Moz
+KEY|municipio|Pocao
+KEY|municipio|NAO_EXISTE_478130
+KEY|municipio|Buriti Bravo
+KEY|municipio|Quedas do Iguacu
+KEY|municipio|Juarez Tavora
+KEY|municipio|Massape
+KEY|municipio|Alvorada D'Oeste
+KEY|municipio|NAO_EXISTE_861869
+KEY|municipio|Braganca
+KEY|municipio|Mimoso do Sul
+KEY|municipio|Joaima
+KEY|municipio|NAO_EXISTE_49842
+KEY|municipio|Buritama
+KEY|municipio|Cabrobo
+KEY|municipio|Madalena
+KEY|municipio|Ipiranga do Norte
+KEY|municipio|NAO_EXISTE_971998
+KEY|municipio|NAO_EXISTE_755854
+KEY|municipio|NAO_EXISTE_854265
+KEY|municipio|Simoes Filho
+KEY|municipio|Maurilandia do Tocantins
+KEY|municipio|Aurora
+KEY|municipio|Lagoa Vermelha
+KEY|municipio|NAO_EXISTE_402674
+KEY|municipio|Ribeiraozinho
+KEY|municipio|Ibirapua
+KEY|municipio|Sao Jeronimo
+KEY|municipio|Cairu

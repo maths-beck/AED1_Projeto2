@@ -1,100 +1,100 @@
-KEY|municipio|NAO_EXISTE_311888
-KEY|municipio|Rio Bonito
-KEY|municipio|Massaranduba
-KEY|municipio|Barra do Choca
-KEY|municipio|NAO_EXISTE_311888
-KEY|municipio|Aguiarnopolis
-KEY|municipio|Santopolis do Aguapei
-KEY|municipio|Praia Norte
-KEY|municipio|Goiatuba
-KEY|municipio|Santa Monica
-KEY|municipio|Casimiro de Abreu
-KEY|municipio|Lucianopolis
-KEY|municipio|Itarema
-KEY|municipio|Campina Grande
-KEY|municipio|Piritiba
-KEY|municipio|Florania
-KEY|municipio|Serra Caiada
-KEY|municipio|NAO_EXISTE_749901
-KEY|municipio|Pedra
-KEY|municipio|Piritiba
-KEY|municipio|Biguacu
-KEY|municipio|Casimiro de Abreu
-KEY|municipio|Antonio Almeida
-KEY|municipio|Alto Taquari
-KEY|municipio|NAO_EXISTE_232809
-KEY|municipio|Propria
-KEY|municipio|Encruzilhada do Sul
-KEY|municipio|Querencia do Norte
-KEY|municipio|Nossa Senhora das Dores
-KEY|municipio|Trairao
-KEY|municipio|Uniao
-KEY|municipio|Querencia do Norte
-KEY|municipio|Guanhaes
-KEY|municipio|Sao Goncalo
-KEY|municipio|NAO_EXISTE_397919
+KEY|municipio|Santana do Ipanema
+KEY|municipio|Timburi
+KEY|municipio|Paulino Neves
+KEY|municipio|Porto Alegre do Piaui
+KEY|municipio|Urubici
+KEY|municipio|Balneario Picarras
+KEY|municipio|Cajueiro da Praia
+KEY|municipio|Planalto da Serra
+KEY|municipio|NAO_EXISTE_797984
+KEY|municipio|Sarandi
+KEY|municipio|NAO_EXISTE_679678
+KEY|municipio|Corumbiara
+KEY|municipio|Acreuna
+KEY|municipio|Agua Clara
+KEY|municipio|Nova Ubirata
+KEY|municipio|Floriano
+KEY|municipio|Carazinho
+KEY|municipio|Alagoa Nova
+KEY|municipio|Ze Doca
+KEY|municipio|Saubara
+KEY|municipio|Jequitai
+KEY|municipio|Tres Fronteiras
+KEY|municipio|Carazinho
+KEY|municipio|Natal
+KEY|municipio|Arambare
+KEY|municipio|Madalena
+KEY|municipio|NAO_EXISTE_505767
+KEY|municipio|NAO_EXISTE_657288
+KEY|municipio|Timburi
+KEY|municipio|Santarem
+KEY|municipio|Canela
+KEY|municipio|Lafaiete Coutinho
+KEY|municipio|Simolandia
+KEY|municipio|Birigui
+KEY|municipio|Governador Edison Lobao
+KEY|municipio|Urubici
+KEY|municipio|Santa Rita
+KEY|municipio|Pedro Velho
+KEY|municipio|Sao Joao Batista do Gloria
+KEY|municipio|Aral Moreira
+KEY|municipio|Montanha
+KEY|municipio|Piripiri
 KEY|municipio|NAO_EXISTE_66790
-KEY|municipio|Uniao
+KEY|municipio|Porto Ferreira
+KEY|municipio|NAO_EXISTE_247781
+KEY|municipio|Canela
+KEY|municipio|Piripiri
+KEY|municipio|Ipanguacu
+KEY|municipio|NAO_EXISTE_397919
+KEY|municipio|Feliz
+KEY|municipio|Salvador
+KEY|municipio|Saubara
+KEY|municipio|Cacimba de Dentro
+KEY|municipio|Coronel Fabriciano
+KEY|municipio|Guamare
+KEY|municipio|Araguari
+KEY|municipio|Candeias
+KEY|municipio|Saubara
+KEY|municipio|Ruropolis
+KEY|municipio|Passos Maia
+KEY|municipio|Gurinhata
+KEY|municipio|Lajedo do Tabocal
+KEY|municipio|Luziania
+KEY|municipio|Limoeiro do Norte
+KEY|municipio|Carapicuiba
+KEY|municipio|Papanduva
+KEY|municipio|Ribeirao das Neves
+KEY|municipio|Santa Rita do Passa Quatro
+KEY|municipio|Mantena
+KEY|municipio|Corumba
 KEY|municipio|NAO_EXISTE_222705
-KEY|municipio|Monsenhor Gil
-KEY|municipio|Santa Fe do Araguaia
-KEY|municipio|Rosana
-KEY|municipio|Muribeca
-KEY|municipio|Sao Joao do Araguaia
-KEY|municipio|Grajau
-KEY|municipio|Rubiataba
-KEY|municipio|Santa Rita do Pardo
-KEY|municipio|Monte Carlo
-KEY|municipio|Buri
-KEY|municipio|Corumbaiba
-KEY|municipio|Lagoa do Sitio
-KEY|municipio|Mozarlandia
-KEY|municipio|Lajes
-KEY|municipio|Talisma
-KEY|municipio|Delfinopolis
-KEY|municipio|Guamiranga
-KEY|municipio|Porto do Mangue
-KEY|municipio|Pereiro
-KEY|municipio|Currais Novos
-KEY|municipio|Santa Monica
-KEY|municipio|NAO_EXISTE_219103
-KEY|municipio|Teofilo Otoni
-KEY|municipio|Rio Maria
-KEY|municipio|Romelandia
-KEY|municipio|Leopoldo de Bulhoes
-KEY|municipio|Uberaba
-KEY|municipio|Caetite
-KEY|municipio|NAO_EXISTE_534714
-KEY|municipio|Juruti
-KEY|municipio|Nova Ipixuna
-KEY|municipio|Querencia do Norte
-KEY|municipio|Sume
-KEY|municipio|Pacatuba
-KEY|municipio|Itaja
-KEY|municipio|Canudos
-KEY|municipio|Avare
-KEY|municipio|Novo Horizonte do Norte
-KEY|municipio|Caete
-KEY|municipio|Murici
-KEY|municipio|Guapiara
-KEY|municipio|Lontra
-KEY|municipio|Petrolandia
-KEY|municipio|Taquarituba
-KEY|municipio|NAO_EXISTE_786975
-KEY|municipio|Sao Miguel do Iguacu
-KEY|municipio|Porto Feliz
-KEY|municipio|Ubaitaba
-KEY|municipio|Canudos
-KEY|municipio|Sao Domingos do Araguaia
-KEY|municipio|Andarai
-KEY|municipio|Sao Joao da Varjota
-KEY|municipio|Gandu
-KEY|municipio|Patrocinio do Muriae
-KEY|municipio|Solonopole
-KEY|municipio|Umuarama
-KEY|municipio|Ipiranga do Piaui
-KEY|municipio|Canavieiras
-KEY|municipio|Pedro II
-KEY|municipio|Pedregulho
-KEY|municipio|Arneiroz
-KEY|municipio|Areal
+KEY|municipio|Sao Jose do Barreiro
+KEY|municipio|Jardim de Angicos
+KEY|municipio|Santo Antonio de Goias
+KEY|municipio|Jardim
+KEY|municipio|Vila Nova dos Martirios
+KEY|municipio|Candeias
+KEY|municipio|Linhares
+KEY|municipio|Silvanopolis
+KEY|municipio|NAO_EXISTE_916532
+KEY|municipio|Acreuna
+KEY|municipio|Catanduva
+KEY|municipio|Jaguarao
+KEY|municipio|NAO_EXISTE_543894
+KEY|municipio|Tibau
+KEY|municipio|Catanduva
+KEY|municipio|Camacan
+KEY|municipio|Santana do Cariri
+KEY|municipio|Sao Pedro do Sul
+KEY|municipio|Igarape-Miri
+KEY|municipio|Goioere
+KEY|municipio|Santo Antonio do Caiua
+KEY|municipio|Vale de Sao Domingos
+KEY|municipio|Inaciolandia
+KEY|municipio|Estancia Velha
+KEY|municipio|Aguas de Santa Barbara
+KEY|municipio|Areia de Baraunas
+KEY|municipio|Peruibe
+KEY|municipio|Buriti
+KEY|municipio|Santa Teresinha

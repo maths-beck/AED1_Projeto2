@@ -1,10 +1,10 @@
-KEY|municipio|Ilheus
-KEY|municipio|Coxixola
-KEY|municipio|Conselheiro Mairinck
-KEY|municipio|Sao Jose de Mipibu
-KEY|municipio|NAO_EXISTE_579930
-KEY|municipio|Bom Retiro
-KEY|municipio|Palmas
-KEY|municipio|Engenheiro Paulo de Frontin
-KEY|municipio|Claudio
-KEY|municipio|Gaspar
+KEY|municipio|Jambeiro
+KEY|municipio|Sao Joaquim da Barra
+KEY|municipio|Rorainopolis
+KEY|municipio|Sao Jose do Povo
+KEY|municipio|Conselheiro Lafaiete
+KEY|municipio|Sao Paulo de Olivenca
+KEY|municipio|Arroio do Meio
+KEY|municipio|Sao Paulo de Olivenca
+KEY|municipio|Santa Luzia
+KEY|municipio|NAO_EXISTE_48849

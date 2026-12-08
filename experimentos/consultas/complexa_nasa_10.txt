@@ -1,10 +1,10 @@
-KEY|asteroid_designation|2020 QV1
-KEY|asteroid_designation|2015 RO36
-KEY|asteroid_designation|2024 EL3
-KEY|asteroid_designation|2024 RG5
-KEY|asteroid_designation|2013 XX8
-KEY|year|2063
-KEY|asteroid_designation|2023 FO
-KEY|asteroid_designation|2024 AA6
-KEY|asteroid_designation|2020 MN3
-KEY|asteroid_designation|175729
+KEY|asteroid_designation|2021 VX7
+KEY|asteroid_designation|2021 PJ1
+KEY|asteroid_designation|2021 AR3
+KEY|asteroid_designation|2015 ER
+KEY|asteroid_designation|2014 WY119
+KEY|asteroid_designation|NAO_EXISTE_767805
+KEY|asteroid_designation|2022 WZ10
+KEY|asteroid_designation|2021 VX7
+KEY|year|2028
+KEY|asteroid_designation|2012 BK11

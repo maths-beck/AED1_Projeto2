@@ -1,6 +1,8 @@
 # Compilados
 *.o
 trabalho
+gerar_consultas
+rodar_experimentos
 
 # Índices gerados (podem ser reconstruídos a partir de dados/)
 indices/
@@ -9,3 +11,9 @@ indices/
 resultados/
 experimentos/indices/
 experimentos/resultados/
+
+# Arquivo de trava criado pelo LibreOffice enquanto a planilha está aberta
+.~lock.*#
+
+# Relatório (entregue separadamente, em PDF)
+relatorio/

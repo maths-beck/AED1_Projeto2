@@ -140,7 +140,7 @@ static bool le_real(const char *texto, double *destino, bool *presente) {
     return le_numero(texto, destino, presente);
 }
 
-// Aceita "2025" e também "2025.0" ( CSV gerado por pandas)
+// Aceita "2025" e também "2025.0" (CSV gerado pelo pandas)
 static bool le_inteiro(const char *texto, int *destino, bool *presente) {
     double v = 0.0;
 

@@ -5,8 +5,8 @@
 
 #include <stdlib.h>
 
-// Cada árvore concreta será acessada por meio destas operações.
-// main.c não precisa conhecer a implementação interna.
+// Cada árvore concreta é acessada por meio destas operações:
+// quem usa o índice não precisa conhecer a implementação interna.
 
 struct Indice {
     TipoArvore tipo;

@@ -16,6 +16,8 @@ static const struct { const char *nome; TipoArvore tipo; } ARVORES[] = {
     {"rubro_negra", ARVORE_RUBRO_NEGRA},
 };
 
+// Instante atual em ms (relógio monotônico, resolução de nanossegundos).
+// Os tempos são impressos com 6 casas: uma busca em árvore leva cerca de 1 µs
 static double agora_ms(void) {
     struct timespec t;
     clock_gettime(CLOCK_MONOTONIC, &t);
@@ -142,10 +144,10 @@ static bool executa_indexacao(const ARGS *args) {
     printf("INSERT_COMPARISONS=%lld\n", metricas.comparacoes_insercao);
     printf("ROTATIONS=%lld\n", metricas.rotacoes);
     printf("RECOLORS=%lld\n", metricas.recoloracoes);
-    printf("READ_MS=%.3f\n", read_ms);
-    printf("BUILD_MS=%.3f\n", build_ms);
-    printf("SAVE_INDEX_MS=%.3f\n", save_ms);
-    printf("TOTAL_MS=%.3f\n", agora_ms() - inicio);
+    printf("READ_MS=%.6f\n", read_ms);
+    printf("BUILD_MS=%.6f\n", build_ms);
+    printf("SAVE_INDEX_MS=%.6f\n", save_ms);
+    printf("TOTAL_MS=%.6f\n", agora_ms() - inicio);
     sucesso = true;
 
 fim:
@@ -153,14 +155,6 @@ fim:
     indice_destruir(indice);
     reader_fechar(&reader);
     return sucesso;
-}
-
-/* Modo search (P4): carregar os índices de args->index_paths com
-   persistencia_carregar, conferir cada um com persistencia_compativel,
-   executar as consultas de args->query_path e gravar os registros em
-   args->output_path. */
-static bool executa_busca(const ARGS *args) {
-    return consulta_executar(args);
 }
 
 int main(int argc, char *argv[]) {
@@ -176,7 +170,7 @@ int main(int argc, char *argv[]) {
     if (args.mode == MODO_INDEX) {
         sucesso = executa_indexacao(&args);
     } else {
-        sucesso = executa_busca(&args);
+        sucesso = consulta_executar(&args);
     }
 
     if (!sucesso) {

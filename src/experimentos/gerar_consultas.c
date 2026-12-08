@@ -5,10 +5,17 @@
 #include <string.h>
 #include <sys/stat.h>
 
+/* Gera os arquivos de consulta dos experimentos (experimentos/consultas/).
+   Em cada arquivo (ou em cada coluna, na busca complexa), as chaves seguem
+   proporções exatas: 80% existentes, sorteadas sem reposição entre os valores
+   distintos da coluna; 10% inexistentes, distintas entre si; 10% repetidas,
+   cópias de chaves existentes do mesmo sorteio. A ordem final é embaralhada.
+   A semente fixa faz o programa gerar sempre os mesmos arquivos. */
+
 #define SEMENTE 2026
 #define PASTA "experimentos/consultas"
-#define P_EXISTENTE 80     
-#define P_INEXISTENTE 10   
+#define P_INEXISTENTE 10   // porcentagem de chaves inexistentes
+#define P_REPETIDA 10      // porcentagem de chaves repetidas (o resto é existente)
 
 typedef struct {
     const char *nome;         // --reader
@@ -136,20 +143,74 @@ static char *inexistente(const LISTA *existentes, int eh_inteira) {
     return copia(buf);
 }
 
-// Sorteia n chaves (80% existentes, 10% inexistentes, 10% repetidas)
-static void sorteia(LISTA *saida, const LISTA *existentes, int eh_inteira, int n) {
-    long inicio = saida->n;   // repetidas copiam só chaves deste sorteio
-    for (int i = 0; i < n; i++) {
-        int r = rand() % 100;
-        if (saida->n > inicio && r >= P_EXISTENTE + P_INEXISTENTE) {
-            long j = inicio + rand() % (saida->n - inicio);
-            lista_adicionar(saida, copia(saida->v[j]));
-        } else if (r >= P_EXISTENTE) {
-            lista_adicionar(saida, inexistente(existentes, eh_inteira));
-        } else {
-            lista_adicionar(saida, copia(existentes->v[rand() % existentes->n]));
+// Embaralha v[0..n-1] (Fisher-Yates)
+static void embaralha(char **v, long n) {
+    for (long i = n - 1; i > 0; i--) {
+        long j = rand() % (i + 1);
+        char *t = v[i];
+        v[i] = v[j];
+        v[j] = t;
+    }
+}
+
+// Confere se a chave já foi sorteada a partir da posição 'inicio' da lista
+static int ja_sorteada(const LISTA *l, long inicio, const char *s) {
+    for (long i = inicio; i < l->n; i++) {
+        if (strcmp(l->v[i], s) == 0) {
+            return 1;
         }
     }
+    return 0;
+}
+
+// Acrescenta n chaves à lista: existentes, inexistentes e repetidas nas
+// proporções definidas no início do arquivo, em ordem embaralhada
+static void sorteia(LISTA *saida, const LISTA *existentes, int eh_inteira, int n) {
+    long inicio = saida->n;
+    int n_inexistentes = (n * P_INEXISTENTE + 50) / 100; // arredondado
+    int n_repetidas = (n * P_REPETIDA + 50) / 100;
+    int n_existentes = n - n_inexistentes - n_repetidas;
+    long *posicoes;
+
+    if (n_existentes > existentes->n) {
+        fprintf(stderr, "Erro: a coluna tem so %ld valores distintos (pedidos %d).\n",
+                existentes->n, n_existentes);
+        exit(EXIT_FAILURE);
+    }
+
+    // existentes sem reposição: Fisher-Yates parcial sobre as posições
+    posicoes = malloc(existentes->n * sizeof(long));
+    if (posicoes == NULL) {
+        fprintf(stderr, "Erro: memoria insuficiente.\n");
+        exit(EXIT_FAILURE);
+    }
+    for (long i = 0; i < existentes->n; i++) {
+        posicoes[i] = i;
+    }
+    for (int i = 0; i < n_existentes; i++) {
+        long j = i + rand() % (existentes->n - i);
+        long t = posicoes[i];
+        posicoes[i] = posicoes[j];
+        posicoes[j] = t;
+        lista_adicionar(saida, copia(existentes->v[posicoes[i]]));
+    }
+    free(posicoes);
+
+    for (int i = 0; i < n_inexistentes; i++) {
+        char *chave = inexistente(existentes, eh_inteira);
+        while (ja_sorteada(saida, inicio, chave)) {
+            free(chave);
+            chave = inexistente(existentes, eh_inteira);
+        }
+        lista_adicionar(saida, chave);
+    }
+
+    // repetidas: cópias das existentes sorteadas acima
+    for (int i = 0; i < n_repetidas; i++) {
+        lista_adicionar(saida, copia(saida->v[inicio + rand() % n_existentes]));
+    }
+
+    embaralha(saida->v + inicio, saida->n - inicio);
 }
 
 // Grava "KEY|coluna|chave"; colunas[i] diz a coluna da linha i
@@ -170,7 +231,7 @@ static void grava(const char *nome, const LISTA *chaves, const char **colunas) {
 
 int main(void) {
     srand(SEMENTE);
-    mkdir("experimentos", 0755);   // pode ja existir
+    mkdir("experimentos", 0755); // pastas que já existem não são erro
     mkdir(PASTA, 0755);
 
     for (int d = 0; d < TAM(DATASETS); d++) {
@@ -206,7 +267,7 @@ int main(void) {
             for (long i = 0; i < chaves.n; i++) {
                 colunas[i] = i < n - n2 ? c1 : c2;
             }
-// embaralhando de maneira conforme (escolhido algoritmo padrao fisher-yates)
+            // embaralha as linhas das duas colunas juntas (Fisher-Yates)
             for (long i = chaves.n - 1; i > 0; i--) {
                 long j = rand() % (i + 1);          // sorteia j em [0, i]
                 char *tc = chaves.v[i];

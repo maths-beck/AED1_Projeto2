@@ -6,7 +6,7 @@
 // Copia o valor de uma opção. Retorna false se não couber no destino
 static bool copia_valor(char *destino, size_t tamanho, const char *opcao, const char *valor) {
     if (strlen(valor) >= tamanho) {
-        fprintf(stderr, "erro: valor de %s muito longo\n", opcao);
+        fprintf(stderr, "Erro: valor de %s muito longo\n", opcao);
         return false;
     }
     strcpy(destino, valor);
@@ -19,7 +19,7 @@ static bool le_limite(const char *valor, long *limite) {
 
     *limite = strtol(valor, &fim, 10);
     if (fim == valor || *fim != '\0' || *limite < 0) {
-        fprintf(stderr, "erro: --limit deve ser um inteiro >= 0 (recebido '%s')\n", valor);
+        fprintf(stderr, "Erro: --limit deve ser um inteiro >= 0 (recebido '%s')\n", valor);
         return false;
     }
     return true;
@@ -28,7 +28,7 @@ static bool le_limite(const char *valor, long *limite) {
 // Confere se a opção obrigatória foi informada
 static bool exige(const char *valor, const char *opcao, const char *modo) {
     if (valor[0] == '\0') {
-        fprintf(stderr, "erro: --mode %s exige %s\n", modo, opcao);
+        fprintf(stderr, "Erro: --mode %s exige %s\n", modo, opcao);
         return false;
     }
     return true;
@@ -46,7 +46,7 @@ bool parse_cli_args(int argc, char *argv[], ARGS *args) {
         bool ok = true;
 
         if (i + 1 >= argc) {
-            fprintf(stderr, "erro: %s exige um valor\n", opcao);
+            fprintf(stderr, "Erro: %s exige um valor\n", opcao);
             return false;
         }
         if (strcmp(opcao, "--mode") == 0) {
@@ -56,7 +56,7 @@ bool parse_cli_args(int argc, char *argv[], ARGS *args) {
             } else if (strcmp(argv[i], "search") == 0) {
                 args->mode = MODO_SEARCH;
             } else {
-                fprintf(stderr, "erro: --mode deve ser index ou search (recebido '%s')\n", argv[i]);
+                fprintf(stderr, "Erro: --mode deve ser index ou search (recebido '%s')\n", argv[i]);
                 return false;
             }
             tem_modo = true;
@@ -71,7 +71,7 @@ bool parse_cli_args(int argc, char *argv[], ARGS *args) {
         } else if (strcmp(opcao, "--index") == 0) {
             // pode aparecer mais de uma vez (busca complexa)
             if (args->index_count == CLI_MAX_INDICES) {
-                fprintf(stderr, "erro: no maximo %d --index\n", CLI_MAX_INDICES);
+                fprintf(stderr, "Erro: no maximo %d --index\n", CLI_MAX_INDICES);
                 return false;
             }
             ok = copia_valor(args->index_paths[args->index_count++], CLI_MAX_CAMINHO, opcao, argv[++i]);
@@ -82,7 +82,7 @@ bool parse_cli_args(int argc, char *argv[], ARGS *args) {
         } else if (strcmp(opcao, "--limit") == 0) {
             ok = le_limite(argv[++i], &args->limit);
         } else {
-            fprintf(stderr, "erro: opcao desconhecida '%s'\n", opcao);
+            fprintf(stderr, "Erro: opcao desconhecida '%s'\n", opcao);
             return false;
         }
         if (!ok) {
@@ -91,7 +91,7 @@ bool parse_cli_args(int argc, char *argv[], ARGS *args) {
     }
 
     if (!tem_modo) {
-        fprintf(stderr, "erro: --mode e obrigatorio\n");
+        fprintf(stderr, "Erro: --mode e obrigatorio\n");
         return false;
     }
     if (!exige(args->reader, "--reader", args->mode == MODO_INDEX ? "index" : "search") ||
@@ -104,12 +104,12 @@ bool parse_cli_args(int argc, char *argv[], ARGS *args) {
             return false;
         }
         if (args->index_count != 1) {
-            fprintf(stderr, "erro: --mode index exige exatamente um --index\n");
+            fprintf(stderr, "Erro: --mode index exige exatamente um --index\n");
             return false;
         }
     } else {
         if (args->index_count == 0) {
-            fprintf(stderr, "erro: --mode search exige ao menos um --index\n");
+            fprintf(stderr, "Erro: --mode search exige ao menos um --index\n");
             return false;
         }
         if (!exige(args->query_path, "--query", "search") || !exige(args->output_path, "--output", "search")) {
